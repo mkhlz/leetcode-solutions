@@ -1,11 +1,10 @@
-#include <string>
-#include <vector>
+#include <bits/stdc++.h>
 using namespace std;
 
 class Solution {
 public:
     string convert(string s, int numRows) {
-        if (numRows == 1 || numRows >= static_cast<int>(s.size())) {
+        if (numRows == 1 || numRows >= (int)s.size()) {
             return s;
         }
 
@@ -15,17 +14,17 @@ public:
 
         for (char c : s) {
             rows[currRow] += c;
+            // flip direction at the top or bottom row
             if (currRow == 0 || currRow == numRows - 1) {
                 goingDown = !goingDown;
             }
             currRow += goingDown ? 1 : -1;
         }
 
-        string result;
-        result.reserve(s.size());
-        for (const string& row : rows) {
-            result += row;
+        string ans;
+        for (string& row : rows) {
+            ans += row;
         }
-        return result;
+        return ans;
     }
 };

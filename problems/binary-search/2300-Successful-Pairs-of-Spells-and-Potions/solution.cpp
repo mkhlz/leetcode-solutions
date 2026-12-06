@@ -1,0 +1,19 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+using ll = long long;
+
+class Solution {
+public:
+    vector<int> successfulPairs(vector<int>& spells, vector<int>& potions, ll success) {
+        sort(potions.begin(), potions.end());
+        vector<int> res;
+        res.reserve(spells.size());
+        for (int s : spells) {
+            ll need = (success + s - 1) / s;
+            auto it = lower_bound(potions.begin(), potions.end(), need);
+            res.push_back(potions.end() - it);
+        }
+        return res;
+    }
+};

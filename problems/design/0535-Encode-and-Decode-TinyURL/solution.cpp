@@ -1,0 +1,17 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+    vector<string> urls;
+
+public:
+    string encode(string longUrl) {
+        urls.push_back(longUrl);
+        return "http://tinyurl.com/" + to_string(urls.size() - 1);
+    }
+
+    string decode(string shortUrl) {
+        int idx = stoi(shortUrl.substr(shortUrl.rfind('/') + 1));
+        return urls[idx];
+    }
+};

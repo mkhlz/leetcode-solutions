@@ -17,7 +17,7 @@ public:
                 int base = 4 * (i * n + j);
                 char ch = grid[i][j];
                 if (ch != '/') { unite(base + 0, base + 1); unite(base + 2, base + 3); }
-                if (ch != '\') { unite(base + 0, base + 3); unite(base + 1, base + 2); }
+                if (ch != '\\') { unite(base + 0, base + 3); unite(base + 1, base + 2); }
                 if (i + 1 < n) unite(base + 2, 4 * ((i + 1) * n + j) + 0);
                 if (j + 1 < n) unite(base + 1, 4 * (i * n + j + 1) + 3);
             }

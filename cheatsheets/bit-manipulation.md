@@ -15,10 +15,10 @@
 > Use `1LL << k` when `k >= 31`!
 
 ## GCC / Clang Builtins
-- `__builtin_popcount(x)` / `__builtin_popcountll(x)` — count set bits
-- `__builtin_ctz(x)` / `__builtin_ctzll(x)` — trailing zeros (undefined for `x == 0`)
-- `__builtin_clz(x)` / `__builtin_clzll(x)` — leading zeros (undefined for `x == 0`)
-- `31 - __builtin_clz(x)` — `floor(log2(x))` for 32-bit `x > 0`
+- `__builtin_popcount(x)` / `__builtin_popcountll(x)` - count set bits
+- `__builtin_ctz(x)` / `__builtin_ctzll(x)` - trailing zeros (undefined for `x == 0`)
+- `__builtin_clz(x)` / `__builtin_clzll(x)` - leading zeros (undefined for `x == 0`)
+- `31 - __builtin_clz(x)` - `floor(log2(x))` for 32-bit `x > 0`
 
 ## Iterate All Submasks of `mask`
 Runs in `O(3^N)` total across all `mask` from `0` to `(1 << N) - 1`:

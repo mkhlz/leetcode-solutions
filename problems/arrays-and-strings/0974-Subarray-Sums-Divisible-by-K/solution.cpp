@@ -1,0 +1,19 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int subarraysDivByK(vector<int>& nums, int k) {
+        vector<int> cnt(k, 0);
+        cnt[0] = 1;
+        int rem = 0, ans = 0;
+
+        for (int x : nums) {
+            // keep remainder non-negative
+            rem = ((rem + x) % k + k) % k;
+            ans += cnt[rem];
+            cnt[rem]++;
+        }
+        return ans;
+    }
+};

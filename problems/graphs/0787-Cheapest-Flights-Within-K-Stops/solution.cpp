@@ -1,0 +1,23 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int findCheapestPrice(int n, vector<vector<int>>& flights, int src, int dst, int k) {
+        const int INF = 1e9;
+        vector<int> dist(n, INF);
+        dist[src] = 0;
+
+        // bellman-ford for at most k + 1 edges
+        for (int i = 0; i <= k; ++i) {
+            vector<int> nxt = dist;
+            for (auto& f : flights) {
+                if (dist[f[0]] < INF) {
+                    nxt[f[1]] = min(nxt[f[1]], dist[f[0]] + f[2]);
+                }
+            }
+            dist = move(nxt);
+        }
+        return dist[dst] == INF ? -1 : dist[dst];
+    }
+};

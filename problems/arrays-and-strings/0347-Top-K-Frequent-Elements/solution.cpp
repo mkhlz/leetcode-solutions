@@ -1,0 +1,26 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    vector<int> topKFrequent(vector<int>& nums, int k) {
+        unordered_map<int, int> freq;
+        for (int x : nums) freq[x]++;
+
+        // bucket[f] holds numbers appearing f times
+        int n = nums.size();
+        vector<vector<int>> bucket(n + 1);
+        for (auto& [val, cnt] : freq) {
+            bucket[cnt].push_back(val);
+        }
+
+        vector<int> res;
+        for (int f = n; f >= 1 && (int)res.size() < k; --f) {
+            for (int val : bucket[f]) {
+                res.push_back(val);
+                if ((int)res.size() == k) break;
+            }
+        }
+        return res;
+    }
+};

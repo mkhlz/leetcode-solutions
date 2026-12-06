@@ -1,0 +1,14 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+struct TreeNode { int val; TreeNode *left, *right; TreeNode(int x) : val(x), left(nullptr), right(nullptr) {} };
+
+class Solution {
+public:
+    int sumOfLeftLeaves(TreeNode* root) {
+        if (!root) return 0;
+        int ans = 0;
+        if (root->left && !root->left->left && !root->left->right) ans += root->left->val;
+        return ans + sumOfLeftLeaves(root->left) + sumOfLeftLeaves(root->right);
+    }
+};

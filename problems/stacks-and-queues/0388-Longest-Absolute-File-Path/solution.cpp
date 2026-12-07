@@ -8,10 +8,9 @@ public:
         istringstream ss(input);
         string line;
         int best = 0;
-        while (getline(ss, line, '
-')) {
+        while (getline(ss, line, '\n')) {
             int depth = 0;
-            while (depth < (int)line.size() && line[depth] == '	') ++depth;
+            while (depth < (int)line.size() && line[depth] == '\t') ++depth;
             int nameLen = (int)line.size() - depth;
             if (depth + 1 >= (int)depthLen.size()) depthLen.resize(depth + 2, 0);
             int curLen = depthLen[depth] + nameLen + 1;

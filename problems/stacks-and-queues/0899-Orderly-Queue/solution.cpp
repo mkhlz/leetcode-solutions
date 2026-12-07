@@ -1,0 +1,17 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    string orderlyQueue(string s, int k) {
+        if (k > 1) {
+            sort(s.begin(), s.end());
+            return s;
+        }
+        string best = s;
+        for (int i = 1; i < (int)s.size(); ++i) {
+            best = min(best, s.substr(i) + s.substr(0, i));
+        }
+        return best;
+    }
+};

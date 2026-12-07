@@ -1,3 +1,4 @@
+// potd: 2023-11-06
 #include <bits/stdc++.h>
 using namespace std;
 class SeatManager {

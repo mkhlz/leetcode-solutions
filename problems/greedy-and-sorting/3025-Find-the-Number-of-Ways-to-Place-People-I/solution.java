@@ -1,3 +1,4 @@
+// potd: 2025-09-02
 import java.util.*;
 
 class Solution {

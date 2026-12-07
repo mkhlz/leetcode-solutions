@@ -1,3 +1,4 @@
+// potd: 2024-05-15, 2026-07-01 (2x)
 #include <bits/stdc++.h>
 using namespace std;
 class Solution {

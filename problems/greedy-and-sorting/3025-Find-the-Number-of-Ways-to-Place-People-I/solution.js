@@ -1,3 +1,4 @@
+// potd: 2025-09-02
 var numberOfPairs = function(points) {
     points.sort((a, b) => (a[0] === b[0]) ? b[1] - a[1] : a[0] - b[0]);
     let n = points.length, ans = 0;

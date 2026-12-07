@@ -1,3 +1,4 @@
+// potd: 2021-04-14, 2022-07-22, 2023-08-15 (3x)
 struct ListNode
 {
     int val;

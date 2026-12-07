@@ -1,3 +1,4 @@
+// potd: 2023-05-27, 2026-08-03 (2x)
 #include <bits/stdc++.h>
 using namespace std;
 

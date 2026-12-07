@@ -1,3 +1,4 @@
+// potd: 2020-12-24, 2022-02-16, 2023-05-16 (3x)
 
 // Definition for singly-linked list.
 struct ListNode

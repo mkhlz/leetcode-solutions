@@ -1,3 +1,4 @@
+# potd: 2021-05-10
 from sympy import primerange  # imports a function to generate primes in a range
 
 def countPrimes(n: int) -> int:

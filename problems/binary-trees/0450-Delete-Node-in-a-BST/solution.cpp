@@ -1,4 +1,6 @@
 // potd: 2020-08-31, 2021-11-22 (2x)
+// lists: leetcode-75
+// meta: difficulty=medium, ac=55.8%, tags=tree, binary-search-tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

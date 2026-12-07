@@ -1,4 +1,5 @@
 // potd: 2023-05-29
+// meta: difficulty=easy, ac=87.2%, tags=design, simulation, counting
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2021-01-20, 2022-03-13, 2023-04-10, 2026-10-01 (4x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=easy, ac=45.5%, tags=string, stack, bracket-sequences
 #include <bits/stdc++.h>
 using namespace std;
 

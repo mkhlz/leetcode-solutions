@@ -1,4 +1,6 @@
 // potd: 2020-06-05
+// lists: binary-search
+// meta: difficulty=medium, ac=49.4%, tags=array, math, binary-search, prefix-sum, randomized
 #include <bits/stdc++.h>
 using namespace std;
 

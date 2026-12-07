@@ -1,4 +1,5 @@
 // potd: 2020-12-29, 2022-09-14, 2024-01-24 (3x)
+// meta: difficulty=medium, ac=68.4%, tags=bit-manipulation, tree, depth-first-search, breadth-first-search, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2020-06-21, 2021-10-02 (2x)
+// meta: difficulty=hard, ac=42.8%, tags=array, dynamic-programming, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

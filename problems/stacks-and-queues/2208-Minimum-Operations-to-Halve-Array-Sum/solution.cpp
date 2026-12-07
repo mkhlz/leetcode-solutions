@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=50.7%, tags=array, greedy, heap-priority-queue
 #include <bits/stdc++.h>
 using namespace std;
 class Solution {

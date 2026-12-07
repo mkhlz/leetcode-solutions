@@ -1,4 +1,6 @@
 // potd: 2023-05-21
+// lists: graph-theory
+// meta: difficulty=medium, ac=59.9%, tags=array, depth-first-search, breadth-first-search, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

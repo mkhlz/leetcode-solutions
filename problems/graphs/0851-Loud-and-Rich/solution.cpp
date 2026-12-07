@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=64.4%, tags=array, depth-first-search, graph, topological-sort, directed-acyclic-graph
 #include <bits/stdc++.h>
 using namespace std;
 

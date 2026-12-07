@@ -1,4 +1,6 @@
 // potd: 2021-06-29
+// lists: leetcode-75
+// meta: difficulty=medium, ac=68.7%, tags=array, binary-search, sliding-window, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2021-03-05, 2022-09-02 (2x)
+// lists: top-interview-150
+// meta: difficulty=easy, ac=75.3%, tags=tree, depth-first-search, breadth-first-search, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

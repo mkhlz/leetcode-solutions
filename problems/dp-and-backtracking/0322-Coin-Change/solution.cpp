@@ -1,4 +1,6 @@
 // potd: 2021-03-11, 2022-05-21 (2x)
+// lists: top-interview-150, top-100-liked, dynamic-programming
+// meta: difficulty=medium, ac=49.5%, tags=array, dynamic-programming, breadth-first-search, knapsack-problem, complete-knapsack
 #include <bits/stdc++.h>
 using namespace std;
 

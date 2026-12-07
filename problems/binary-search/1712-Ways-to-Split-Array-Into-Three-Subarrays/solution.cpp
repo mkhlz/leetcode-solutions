@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=34.8%, tags=array, two-pointers, binary-search, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;

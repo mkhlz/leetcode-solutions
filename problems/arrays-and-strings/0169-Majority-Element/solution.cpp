@@ -1,4 +1,6 @@
 // potd: 2020-05-06, 2022-02-21, 2024-02-12 (3x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=easy, ac=66.6%, tags=array, hash-table, divide-and-conquer, sorting, counting, boyer-moore-majority-vote-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

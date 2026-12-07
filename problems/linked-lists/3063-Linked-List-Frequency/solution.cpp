@@ -1,3 +1,4 @@
+// meta: difficulty=easy, ac=85.4%, tags=hash-table, linked-list, counting
 #include <bits/stdc++.h>
 using namespace std;
 

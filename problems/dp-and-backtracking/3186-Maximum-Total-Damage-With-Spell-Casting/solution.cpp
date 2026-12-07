@@ -1,4 +1,5 @@
 // potd: 2025-10-11
+// meta: difficulty=medium, ac=45.0%, tags=array, hash-table, two-pointers, binary-search, dynamic-programming, sorting, counting
 #include <bits/stdc++.h>
 using namespace std;
 

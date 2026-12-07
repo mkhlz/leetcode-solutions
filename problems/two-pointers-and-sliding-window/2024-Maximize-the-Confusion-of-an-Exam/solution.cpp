@@ -1,4 +1,5 @@
 // potd: 2023-07-07
+// meta: difficulty=medium, ac=70.7%, tags=string, binary-search, sliding-window, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

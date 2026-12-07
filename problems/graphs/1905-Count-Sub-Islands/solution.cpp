@@ -1,4 +1,5 @@
 // potd: 2024-08-28
+// meta: difficulty=medium, ac=73.2%, tags=array, depth-first-search, breadth-first-search, union-find, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

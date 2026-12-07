@@ -1,4 +1,5 @@
 // potd: 2021-06-20, 2025-10-06 (2x)
+// meta: difficulty=hard, ac=68.4%, tags=array, binary-search, depth-first-search, breadth-first-search, union-find, minimax-algorithm, heap-priority-queue, matrix, dijkstra
 #include <bits/stdc++.h>
 using namespace std;
 

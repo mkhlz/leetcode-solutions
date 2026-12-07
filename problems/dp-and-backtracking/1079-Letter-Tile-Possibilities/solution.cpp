@@ -1,4 +1,5 @@
 // potd: 2025-02-17
+// meta: difficulty=medium, ac=83.5%, tags=hash-table, string, backtracking, counting
 #include <bits/stdc++.h>
 using namespace std;
 

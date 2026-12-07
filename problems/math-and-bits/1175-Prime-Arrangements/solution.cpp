@@ -1,3 +1,4 @@
+// meta: difficulty=easy, ac=64.0%, tags=math, primality-test, sieve-theory, prime-number-sieve
 #include <bits/stdc++.h>
 using namespace std;
 

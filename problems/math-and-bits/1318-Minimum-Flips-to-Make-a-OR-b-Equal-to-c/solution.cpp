@@ -1,4 +1,6 @@
 // potd: 2023-06-07
+// lists: leetcode-75
+// meta: difficulty=medium, ac=72.2%, tags=bit-manipulation
 #include <bits/stdc++.h>
 using namespace std;
 

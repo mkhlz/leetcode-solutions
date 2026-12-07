@@ -1,4 +1,5 @@
 // potd: 2021-07-08, 2022-09-20 (2x)
+// meta: difficulty=medium, ac=51.7%, tags=array, binary-search, dynamic-programming, sliding-window, rolling-hash, hash-function
 #include <bits/stdc++.h>
 using namespace std;
 

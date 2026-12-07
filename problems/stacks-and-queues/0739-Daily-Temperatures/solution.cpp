@@ -1,4 +1,6 @@
 // potd: 2021-11-13, 2022-12-18, 2024-01-31 (3x)
+// lists: leetcode-75, top-100-liked
+// meta: difficulty=medium, ac=69.4%, tags=array, stack, monotonic-stack
 #include <bits/stdc++.h>
 using namespace std;
 

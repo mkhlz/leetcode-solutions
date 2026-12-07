@@ -1,4 +1,6 @@
 // potd: 2020-12-18, 2022-10-11 (2x)
+// lists: leetcode-75
+// meta: difficulty=medium, ac=39.8%, tags=array, greedy, longest-increasing-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

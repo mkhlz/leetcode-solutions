@@ -1,4 +1,6 @@
 // potd: 2021-01-11, 2022-06-07 (2x)
+// lists: top-interview-150
+// meta: difficulty=easy, ac=56.1%, tags=array, two-pointers, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

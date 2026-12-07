@@ -1,4 +1,5 @@
 // potd: 2024-05-16
+// meta: difficulty=easy, ac=82.4%, tags=tree, depth-first-search, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

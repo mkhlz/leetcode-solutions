@@ -1,4 +1,6 @@
 // potd: 2020-04-26, 2021-10-01, 2022-12-15, 2024-01-25 (4x)
+// lists: leetcode-75, top-100-liked, dynamic-programming
+// meta: difficulty=medium, ac=59.8%, tags=string, dynamic-programming, longest-common-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

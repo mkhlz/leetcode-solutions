@@ -1,4 +1,5 @@
 // potd: 2020-10-26, 2022-03-04, 2023-09-24, 2026-02-14 (4x)
+// meta: difficulty=medium, ac=63.8%, tags=dynamic-programming
 #include <bits/stdc++.h>
 using namespace std;
 

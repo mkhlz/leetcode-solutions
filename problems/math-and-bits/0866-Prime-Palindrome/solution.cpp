@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=28.8%, tags=math, number-theory, primality-test
 #include <bits/stdc++.h>
 using namespace std;
 

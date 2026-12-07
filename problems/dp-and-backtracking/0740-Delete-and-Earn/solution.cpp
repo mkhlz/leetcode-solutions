@@ -1,4 +1,6 @@
 // potd: 2022-03-05
+// lists: dynamic-programming
+// meta: difficulty=medium, ac=57.7%, tags=array, hash-table, dynamic-programming
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2021-03-21, 2022-08-26, 2025-08-10 (3x)
+// meta: difficulty=medium, ac=65.8%, tags=hash-table, math, sorting, counting, enumeration
 #include <bits/stdc++.h>
 using namespace std;
 

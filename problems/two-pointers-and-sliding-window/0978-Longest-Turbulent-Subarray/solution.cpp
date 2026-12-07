@@ -1,4 +1,5 @@
 // potd: 2021-09-15
+// meta: difficulty=medium, ac=49.7%, tags=array, dynamic-programming, sliding-window
 #include <bits/stdc++.h>
 using namespace std;
 

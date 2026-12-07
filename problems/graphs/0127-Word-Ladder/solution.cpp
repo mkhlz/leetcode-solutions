@@ -1,4 +1,6 @@
 // potd: 2021-01-09, 2022-02-12 (2x)
+// lists: top-interview-150, graph-theory
+// meta: difficulty=hard, ac=47.0%, tags=hash-table, string, breadth-first-search, bidirectional-search
 #include <bits/stdc++.h>
 using namespace std;
 

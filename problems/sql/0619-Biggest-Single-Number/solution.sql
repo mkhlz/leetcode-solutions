@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=easy, ac=72.7%, tags=database
 SELECT MAX(num) AS num
 FROM (
     SELECT num

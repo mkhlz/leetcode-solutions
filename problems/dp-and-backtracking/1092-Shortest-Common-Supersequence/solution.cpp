@@ -1,4 +1,5 @@
 // potd: 2025-02-28
+// meta: difficulty=hard, ac=62.4%, tags=string, dynamic-programming, longest-common-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=55.5%, tags=array, dynamic-programming, greedy, tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2020-12-21
+// meta: difficulty=medium, ac=38.6%, tags=array, math, greedy, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

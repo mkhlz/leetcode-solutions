@@ -1,4 +1,5 @@
 // potd: 2024-06-11
+// meta: difficulty=easy, ac=75.6%, tags=array, hash-table, sorting, counting-sort, quicksort, bubble-sort
 #include <bits/stdc++.h>
 using namespace std;
 

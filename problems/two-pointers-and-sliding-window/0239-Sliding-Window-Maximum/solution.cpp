@@ -1,4 +1,6 @@
 // potd: 2020-11-28, 2023-08-16 (2x)
+// lists: top-100-liked
+// meta: difficulty=hard, ac=49.5%, tags=array, queue, sliding-window, heap-priority-queue, monotonic-queue, range-minimum-maximum-query
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2026-11-07
+// meta: difficulty=medium, ac=52.7%, tags=array, heap-priority-queue
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;

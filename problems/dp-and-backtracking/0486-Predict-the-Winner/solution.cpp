@@ -1,4 +1,5 @@
 // potd: 2023-07-28, 2026-08-01 (2x)
+// meta: difficulty=medium, ac=60.1%, tags=array, math, dynamic-programming, recursion, minimax-algorithm, game-theory, zero-sum-game
 #include <bits/stdc++.h>
 using namespace std;
 

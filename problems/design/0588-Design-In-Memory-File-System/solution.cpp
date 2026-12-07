@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=48.4%, tags=hash-table, string, design, trie, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

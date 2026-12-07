@@ -1,4 +1,6 @@
 // potd: 2020-12-14, 2022-01-05, 2023-01-22, 2024-05-22 (4x)
+// lists: top-100-liked
+// meta: difficulty=medium, ac=74.9%, tags=string, dynamic-programming, backtracking
 #include <bits/stdc++.h>
 using namespace std;
 

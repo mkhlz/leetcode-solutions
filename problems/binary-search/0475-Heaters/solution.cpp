@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=43.1%, tags=array, two-pointers, binary-search, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

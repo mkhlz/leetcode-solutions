@@ -1,4 +1,6 @@
 // potd: 2020-05-19, 2022-11-09 (2x)
+// lists: leetcode-75
+// meta: difficulty=medium, ac=70.1%, tags=stack, design, monotonic-stack, data-stream
 #include <bits/stdc++.h>
 using namespace std;
 

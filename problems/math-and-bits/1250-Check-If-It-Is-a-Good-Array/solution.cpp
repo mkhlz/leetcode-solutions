@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=66.1%, tags=array, math, number-theory, bezouts-lemma, euclidean-algorithm, greatest-common-divisor, extended-euclidean-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

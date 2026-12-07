@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=35.8%, tags=array, dynamic-programming, backtracking, bit-manipulation, bitmask
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2020-09-22, 2023-10-05 (2x)
+// meta: difficulty=medium, ac=57.0%, tags=array, hash-table, sorting, counting, boyer-moore-majority-vote-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

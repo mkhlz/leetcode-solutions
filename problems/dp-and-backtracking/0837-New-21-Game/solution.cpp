@@ -1,4 +1,5 @@
 // potd: 2023-05-25, 2025-08-17 (2x)
+// meta: difficulty=medium, ac=51.9%, tags=math, dynamic-programming, sliding-window, probability-and-statistics
 #include <bits/stdc++.h>
 using namespace std;
 

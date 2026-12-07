@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=easy, ac=55.9%, tags=database
 SELECT
     query_name,
     ROUND(AVG(rating / position), 2) AS quality,

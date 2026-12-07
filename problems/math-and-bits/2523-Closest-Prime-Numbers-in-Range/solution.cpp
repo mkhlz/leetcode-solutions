@@ -1,4 +1,5 @@
 // potd: 2025-03-07
+// meta: difficulty=medium, ac=52.3%, tags=math, number-theory, primality-test, sieve-theory, prime-number-sieve
 #include <bits/stdc++.h>
 using namespace std;
 

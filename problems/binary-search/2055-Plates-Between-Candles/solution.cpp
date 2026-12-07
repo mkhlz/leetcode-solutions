@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=47.9%, tags=array, string, binary-search, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 class Solution {

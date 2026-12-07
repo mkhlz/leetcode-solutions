@@ -1,3 +1,4 @@
+// meta: difficulty=easy, ac=57.9%, tags=linked-list
 struct ListNode
 {
     int val;

@@ -1,4 +1,5 @@
 // potd: 2020-05-27, 2022-12-21 (2x)
+// meta: difficulty=medium, ac=53.3%, tags=depth-first-search, breadth-first-search, union-find, graph, graph-coloring, bipartite-graph
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2021-07-09, 2022-08-08, 2024-01-05 (3x)
+// lists: top-interview-150, top-100-liked, dynamic-programming, binary-search
+// meta: difficulty=medium, ac=60.2%, tags=array, binary-search, dynamic-programming, longest-increasing-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

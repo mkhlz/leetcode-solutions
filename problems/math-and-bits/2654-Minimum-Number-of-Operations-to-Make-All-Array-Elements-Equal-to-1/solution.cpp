@@ -1,4 +1,5 @@
 // potd: 2025-11-12
+// meta: difficulty=medium, ac=54.1%, tags=array, math, number-theory, euclidean-algorithm, greatest-common-divisor
 #include <bits/stdc++.h>
 using namespace std;
 

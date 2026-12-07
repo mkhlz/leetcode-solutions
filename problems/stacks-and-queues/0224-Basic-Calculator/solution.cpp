@@ -1,4 +1,6 @@
 // potd: 2021-09-11, 2022-11-20 (2x)
+// lists: top-interview-150
+// meta: difficulty=hard, ac=47.4%, tags=math, string, stack, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

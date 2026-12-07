@@ -1,3 +1,4 @@
+-- meta: difficulty=easy, ac=66.9%, tags=database
 SELECT name
 FROM SalesPerson
 WHERE sales_id NOT IN (

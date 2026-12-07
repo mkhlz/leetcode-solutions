@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=32.2%, tags=math, dynamic-programming, bit-manipulation, memoization, game-theory, bitmask
 #include <bits/stdc++.h>
 using namespace std;
 

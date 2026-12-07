@@ -1,4 +1,6 @@
 // potd: 2020-09-04, 2022-03-21, 2025-03-30 (3x)
+// lists: top-100-liked
+// meta: difficulty=medium, ac=82.1%, tags=hash-table, two-pointers, string, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

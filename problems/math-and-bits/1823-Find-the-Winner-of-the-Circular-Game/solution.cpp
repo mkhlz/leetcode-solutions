@@ -1,4 +1,5 @@
 // potd: 2024-07-08
+// meta: difficulty=medium, ac=82.4%, tags=array, math, recursion, queue, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

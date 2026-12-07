@@ -1,4 +1,5 @@
 // potd: 2025-03-08
+// meta: difficulty=easy, ac=69.2%, tags=string, sliding-window
 #include <bits/stdc++.h>
 using namespace std;
 

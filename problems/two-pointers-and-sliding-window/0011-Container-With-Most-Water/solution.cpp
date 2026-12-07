@@ -1,4 +1,6 @@
 // potd: 2021-02-17, 2022-04-05, 2025-10-04 (3x)
+// lists: top-interview-150, leetcode-75, top-100-liked
+// meta: difficulty=medium, ac=61.2%, tags=array, two-pointers, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

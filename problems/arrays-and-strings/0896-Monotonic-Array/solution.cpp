@@ -1,4 +1,6 @@
 // potd: 2023-09-29
+// lists: programming-skills
+// meta: difficulty=easy, ac=62.8%, tags=array
 #include <bits/stdc++.h>
 using namespace std;
 

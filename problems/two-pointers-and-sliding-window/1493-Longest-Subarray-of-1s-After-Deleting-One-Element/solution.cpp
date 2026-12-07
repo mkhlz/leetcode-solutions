@@ -1,4 +1,6 @@
 // potd: 2023-07-05, 2025-08-24 (2x)
+// lists: leetcode-75
+// meta: difficulty=medium, ac=71.7%, tags=array, dynamic-programming, sliding-window
 #include <bits/stdc++.h>
 using namespace std;
 

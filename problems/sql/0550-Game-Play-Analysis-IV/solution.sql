@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=medium, ac=43.2%, tags=database
 SELECT
     ROUND(
         COUNT(a.player_id) * 1.0 / COUNT(fl.player_id),

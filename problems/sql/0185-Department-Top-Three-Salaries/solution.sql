@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=hard, ac=62.5%, tags=database
 SELECT Department, Employee, Salary
 FROM (
     SELECT

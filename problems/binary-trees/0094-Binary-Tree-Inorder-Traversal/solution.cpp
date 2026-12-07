@@ -1,4 +1,6 @@
 // potd: 2022-09-08, 2023-12-09 (2x)
+// lists: top-100-liked
+// meta: difficulty=easy, ac=80.9%, tags=stack, tree, depth-first-search, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

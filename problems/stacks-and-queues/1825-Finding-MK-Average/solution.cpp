@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=39.2%, tags=design, queue, heap-priority-queue, data-stream, ordered-set, treap
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;

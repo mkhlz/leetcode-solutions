@@ -1,4 +1,6 @@
 // potd: 2021-11-07
+// lists: programming-skills
+// meta: difficulty=medium, ac=45.0%, tags=math, string, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

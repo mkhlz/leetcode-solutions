@@ -1,4 +1,5 @@
 // potd: 2025-09-02
+// meta: difficulty=medium, ac=63.7%, tags=array, math, geometry, sorting, enumeration
 var numberOfPairs = function(points) {
     points.sort((a, b) => (a[0] === b[0]) ? b[1] - a[1] : a[0] - b[0]);
     let n = points.length, ans = 0;

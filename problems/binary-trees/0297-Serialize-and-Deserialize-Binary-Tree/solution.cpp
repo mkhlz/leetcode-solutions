@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=61.4%, tags=string, tree, depth-first-search, breadth-first-search, design, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2020-11-25, 2021-12-30, 2025-11-25 (3x)
+// meta: difficulty=medium, ac=54.1%, tags=hash-table, math, pigeonhole-principle
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2024-11-28
+// meta: difficulty=hard, ac=71.3%, tags=array, breadth-first-search, graph, heap-priority-queue, matrix, shortest-path, 0-1-bfs, dijkstra
 #include <bits/stdc++.h>
 using namespace std;
 

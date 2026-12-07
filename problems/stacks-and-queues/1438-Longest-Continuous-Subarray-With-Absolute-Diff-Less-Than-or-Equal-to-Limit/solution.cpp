@@ -1,4 +1,5 @@
 // potd: 2024-06-23
+// meta: difficulty=medium, ac=58.3%, tags=array, queue, sliding-window, heap-priority-queue, ordered-set, monotonic-queue
 #include <bits/stdc++.h>
 using namespace std;
 

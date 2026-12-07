@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=47.3%, tags=math, string, simulation, linear-algebra
 #include <bits/stdc++.h>
 using namespace std;
 

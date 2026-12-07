@@ -1,4 +1,6 @@
 // potd: 2020-06-27, 2021-10-14, 2022-11-22, 2024-02-08 (4x)
+// lists: top-100-liked, dynamic-programming
+// meta: difficulty=medium, ac=57.1%, tags=math, dynamic-programming, breadth-first-search, knapsack-problem, complete-knapsack
 #include <bits/stdc++.h>
 using namespace std;
 

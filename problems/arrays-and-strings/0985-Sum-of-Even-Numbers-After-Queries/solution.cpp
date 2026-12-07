@@ -1,4 +1,5 @@
 // potd: 2022-09-21
+// meta: difficulty=medium, ac=69.2%, tags=array, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

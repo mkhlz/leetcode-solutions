@@ -1,4 +1,5 @@
 // potd: 2025-02-14, 2026-11-23 (2x)
+// meta: difficulty=medium, ac=66.6%, tags=array, math, design, data-stream, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

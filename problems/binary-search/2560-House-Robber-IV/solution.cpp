@@ -1,4 +1,5 @@
 // potd: 2025-03-15
+// meta: difficulty=medium, ac=64.5%, tags=array, binary-search, dynamic-programming, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

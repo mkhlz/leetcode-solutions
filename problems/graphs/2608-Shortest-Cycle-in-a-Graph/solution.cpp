@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=41.0%, tags=breadth-first-search, graph
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,5 @@
+// lists: graph-theory
+// meta: difficulty=hard, ac=37.4%, tags=array, string, depth-first-search, breadth-first-search, graph, topological-sort, directed-acyclic-graph
 #include <bits/stdc++.h>
 using namespace std;
 

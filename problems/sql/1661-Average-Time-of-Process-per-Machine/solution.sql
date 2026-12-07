@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=easy, ac=67.2%, tags=database
 SELECT
     a.machine_id,
     ROUND(AVG(b.timestamp - a.timestamp), 3) AS processing_time

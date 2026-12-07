@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=41.2%, tags=array, stack, monotonic-stack, prefix-sum, cartesian-tree
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;

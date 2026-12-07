@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=41.7%, tags=array, dynamic-programming, stack, sorting, monotonic-stack, ordered-set
 #include <bits/stdc++.h>
 using namespace std;
 

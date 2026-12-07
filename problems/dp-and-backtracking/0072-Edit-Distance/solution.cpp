@@ -1,4 +1,6 @@
 // potd: 2020-05-31, 2023-02-26 (2x)
+// lists: top-interview-150, leetcode-75, top-100-liked, dynamic-programming
+// meta: difficulty=medium, ac=61.6%, tags=string, dynamic-programming
 #include <bits/stdc++.h>
 using namespace std;
 

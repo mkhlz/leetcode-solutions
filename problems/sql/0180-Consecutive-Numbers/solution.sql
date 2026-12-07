@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=medium, ac=50.0%, tags=database
 SELECT DISTINCT l1.num AS ConsecutiveNums
 FROM Logs l1
 JOIN Logs l2 ON l1.id = l2.id - 1 AND l1.num = l2.num

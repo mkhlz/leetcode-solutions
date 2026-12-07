@@ -1,4 +1,6 @@
 // potd: 2020-06-24, 2021-11-08 (2x)
+// lists: dynamic-programming
+// meta: difficulty=medium, ac=64.5%, tags=math, dynamic-programming, tree, binary-search-tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

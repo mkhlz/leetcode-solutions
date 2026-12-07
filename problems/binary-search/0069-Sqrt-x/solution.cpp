@@ -1,3 +1,5 @@
+// lists: top-interview-150, binary-search
+// meta: difficulty=easy, ac=42.5%, tags=math, binary-search, newtons-method
 #include <bits/stdc++.h>
 using namespace std;
 

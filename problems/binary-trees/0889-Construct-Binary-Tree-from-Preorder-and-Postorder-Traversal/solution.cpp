@@ -1,4 +1,5 @@
 // potd: 2025-02-23
+// meta: difficulty=medium, ac=78.1%, tags=array, hash-table, divide-and-conquer, tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

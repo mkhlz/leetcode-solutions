@@ -1,4 +1,5 @@
 // potd: 2020-09-28, 2024-03-27 (2x)
+// meta: difficulty=medium, ac=55.0%, tags=array, binary-search, sliding-window, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

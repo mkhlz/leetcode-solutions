@@ -1,4 +1,5 @@
 // potd: 2022-08-19
+// meta: difficulty=medium, ac=52.7%, tags=array, hash-table, greedy, heap-priority-queue
 #include <bits/stdc++.h>
 using namespace std;
 class Solution {

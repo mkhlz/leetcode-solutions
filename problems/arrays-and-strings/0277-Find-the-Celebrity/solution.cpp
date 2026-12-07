@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=49.1%, tags=two-pointers, graph, interactive
 #include <bits/stdc++.h>
 using namespace std;
 

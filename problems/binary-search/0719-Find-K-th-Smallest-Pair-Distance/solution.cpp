@@ -1,4 +1,5 @@
 // potd: 2024-08-14
+// meta: difficulty=hard, ac=47.0%, tags=array, two-pointers, binary-search, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2020-11-23, 2021-12-05 (2x)
+// lists: dynamic-programming
+// meta: difficulty=medium, ac=56.6%, tags=dynamic-programming, tree, depth-first-search, binary-tree, dp-on-trees
 #include <bits/stdc++.h>
 using namespace std;
 

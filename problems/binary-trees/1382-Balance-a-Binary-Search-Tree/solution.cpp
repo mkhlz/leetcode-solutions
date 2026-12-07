@@ -1,4 +1,5 @@
 // potd: 2024-06-26, 2026-02-09 (2x)
+// meta: difficulty=medium, ac=86.3%, tags=divide-and-conquer, greedy, tree, depth-first-search, binary-search-tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

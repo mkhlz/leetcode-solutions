@@ -1,4 +1,6 @@
 // potd: 2021-07-26, 2022-08-10 (2x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=easy, ac=76.4%, tags=array, divide-and-conquer, tree, binary-search-tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

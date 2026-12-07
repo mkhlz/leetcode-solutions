@@ -1,4 +1,5 @@
 // potd: 2020-08-26
+// meta: difficulty=easy, ac=76.1%, tags=math, string, simulation
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

@@ -1,4 +1,5 @@
 // potd: 2025-01-11
+// meta: difficulty=medium, ac=68.5%, tags=hash-table, string, greedy, counting
 #include <bits/stdc++.h>
 using namespace std;
 

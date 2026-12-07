@@ -1,4 +1,5 @@
 // potd: 2023-06-28, 2024-08-31 (2x)
+// meta: difficulty=medium, ac=65.9%, tags=array, graph, heap-priority-queue, shortest-path, dijkstra
 #include <bits/stdc++.h>
 using namespace std;
 

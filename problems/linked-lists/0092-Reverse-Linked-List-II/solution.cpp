@@ -1,4 +1,6 @@
 // potd: 2021-06-23, 2022-07-21, 2023-09-07 (3x)
+// lists: top-interview-150
+// meta: difficulty=medium, ac=52.9%, tags=linked-list
 struct ListNode
 {
     int val;

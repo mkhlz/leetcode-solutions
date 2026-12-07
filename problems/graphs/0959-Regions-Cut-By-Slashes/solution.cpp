@@ -1,4 +1,5 @@
 // potd: 2024-08-10
+// meta: difficulty=medium, ac=77.5%, tags=array, hash-table, depth-first-search, breadth-first-search, union-find, matrix, planar-graph
 #include <bits/stdc++.h>
 using namespace std;
 

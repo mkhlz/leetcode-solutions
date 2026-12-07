@@ -1,4 +1,5 @@
 // potd: 2025-09-02
+// meta: difficulty=medium, ac=63.7%, tags=array, math, geometry, sorting, enumeration
 import java.util.*;
 
 class Solution {

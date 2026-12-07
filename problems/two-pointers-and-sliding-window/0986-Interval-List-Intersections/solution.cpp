@@ -1,4 +1,5 @@
 // potd: 2020-05-23, 2021-11-24 (2x)
+// meta: difficulty=medium, ac=73.3%, tags=array, two-pointers, sweep-line
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2020-10-13, 2022-02-24 (2x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=medium, ac=65.8%, tags=linked-list, two-pointers, divide-and-conquer, sorting, merge-sort
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=easy, ac=62.4%, tags=database
 SELECT
     st.student_id,
     st.student_name,

@@ -1,4 +1,5 @@
 // potd: 2025-09-20
+// meta: difficulty=medium, ac=38.8%, tags=array, hash-table, binary-search, design, queue, ordered-set
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

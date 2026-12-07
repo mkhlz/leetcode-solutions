@@ -1,4 +1,5 @@
 // potd: 2023-06-17
+// meta: difficulty=hard, ac=58.3%, tags=array, binary-search, dynamic-programming, sorting, longest-increasing-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

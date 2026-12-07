@@ -1,4 +1,5 @@
 // potd: 2022-10-26, 2024-06-08 (2x)
+// meta: difficulty=medium, ac=31.8%, tags=array, hash-table, math, prefix-sum, pigeonhole-principle
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=46.9%, tags=math, depth-first-search, breadth-first-search, bezouts-lemma, euclidean-algorithm, greatest-common-divisor, extended-euclidean-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

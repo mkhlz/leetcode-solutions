@@ -1,4 +1,6 @@
 // potd: 2021-08-02, 2024-08-27 (2x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=easy, ac=58.2%, tags=array, hash-table
 #include <iostream>
 #include <vector>
 #include <unordered_map>

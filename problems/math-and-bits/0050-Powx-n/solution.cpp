@@ -1,4 +1,6 @@
 // potd: 2020-07-17, 2023-07-24 (2x)
+// lists: top-interview-150, programming-skills
+// meta: difficulty=medium, ac=39.0%, tags=math, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

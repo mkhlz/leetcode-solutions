@@ -1,4 +1,6 @@
 // potd: 2022-11-21
+// lists: leetcode-75, graph-theory
+// meta: difficulty=medium, ac=49.4%, tags=array, breadth-first-search, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

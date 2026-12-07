@@ -1,4 +1,6 @@
 // potd: 2020-09-12, 2022-05-10 (2x)
+// lists: leetcode-75
+// meta: difficulty=medium, ac=74.0%, tags=array, backtracking
 #include <bits/stdc++.h>
 using namespace std;
 

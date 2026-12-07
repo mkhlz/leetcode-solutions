@@ -1,3 +1,4 @@
+-- meta: difficulty=hard, ac=30.4%, tags=database
 -- recursive split on spaces and hyphens to title-case each token
 WITH RECURSIVE chars AS (
     SELECT content_id, content_text, 1 AS pos,

@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=45.8%, tags=design, segment-tree, ordered-set
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2024-10-07
+// meta: difficulty=easy, ac=76.6%, tags=string, stack, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

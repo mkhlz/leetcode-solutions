@@ -1,4 +1,5 @@
 // potd: 2020-06-03, 2022-03-25 (2x)
+// meta: difficulty=medium, ac=69.2%, tags=array, greedy, sorting, hungarian-algorithm, successive-shortest-path-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

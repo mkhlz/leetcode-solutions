@@ -1,4 +1,6 @@
 // potd: 2020-05-28, 2022-03-01, 2023-09-01 (3x)
+// lists: leetcode-75
+// meta: difficulty=easy, ac=80.8%, tags=dynamic-programming, bit-manipulation
 #include <bits/stdc++.h>
 using namespace std;
 

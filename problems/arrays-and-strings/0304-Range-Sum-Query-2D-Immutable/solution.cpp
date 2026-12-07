@@ -1,4 +1,5 @@
 // potd: 2021-05-12, 2022-06-03 (2x)
+// meta: difficulty=medium, ac=59.4%, tags=array, design, matrix, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

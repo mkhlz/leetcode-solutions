@@ -1,4 +1,6 @@
 // potd: 2021-08-13, 2025-05-21 (2x)
+// lists: top-interview-150, top-100-liked, programming-skills
+// meta: difficulty=medium, ac=63.9%, tags=array, hash-table, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

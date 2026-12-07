@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=49.8%, tags=hash-table, graph
 #include <bits/stdc++.h>
 using namespace std;
 

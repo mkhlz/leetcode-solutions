@@ -1,4 +1,5 @@
 // potd: 2024-09-28
+// meta: difficulty=medium, ac=65.3%, tags=array, linked-list, design, queue
 #include <bits/stdc++.h>
 using namespace std;
 

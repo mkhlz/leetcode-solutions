@@ -1,4 +1,5 @@
 // potd: 2026-01-03
+// meta: difficulty=hard, ac=80.6%, tags=dynamic-programming, graph-coloring
 #include <bits/stdc++.h>
 using namespace std;
 

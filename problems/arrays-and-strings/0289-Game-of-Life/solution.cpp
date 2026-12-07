@@ -1,4 +1,6 @@
 // potd: 2020-12-30, 2022-04-12 (2x)
+// lists: top-interview-150
+// meta: difficulty=medium, ac=73.2%, tags=array, matrix, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

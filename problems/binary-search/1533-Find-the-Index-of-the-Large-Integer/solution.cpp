@@ -1,3 +1,5 @@
+// lists: binary-search
+// meta: difficulty=medium, ac=56.7%, tags=array, binary-search, interactive
 #include <bits/stdc++.h>
 using namespace std;
 

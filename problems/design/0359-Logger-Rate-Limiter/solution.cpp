@@ -1,3 +1,4 @@
+// meta: difficulty=easy, ac=76.9%, tags=hash-table, design, data-stream
 #include <bits/stdc++.h>
 using namespace std;
 

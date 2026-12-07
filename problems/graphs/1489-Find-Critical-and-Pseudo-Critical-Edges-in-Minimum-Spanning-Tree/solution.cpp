@@ -1,4 +1,5 @@
 // potd: 2023-08-19
+// meta: difficulty=hard, ac=66.9%, tags=union-find, graph, sorting, minimum-spanning-tree, strongly-connected-component, prims-algorithm, kruskals-algorithm, boruvkas-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

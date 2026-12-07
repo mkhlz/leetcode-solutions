@@ -1,4 +1,5 @@
 // potd: 2025-04-12
+// meta: difficulty=hard, ac=69.2%, tags=hash-table, math, combinatorics, enumeration
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2020-11-04, 2021-12-16, 2024-04-23 (3x)
+// meta: difficulty=medium, ac=43.0%, tags=depth-first-search, breadth-first-search, graph, topological-sort
 #include <bits/stdc++.h>
 using namespace std;
 

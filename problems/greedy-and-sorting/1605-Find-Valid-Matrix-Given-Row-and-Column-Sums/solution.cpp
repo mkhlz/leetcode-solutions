@@ -1,4 +1,5 @@
 // potd: 2024-07-20
+// meta: difficulty=medium, ac=82.5%, tags=array, greedy, matrix, flow-network
 #include <bits/stdc++.h>
 using namespace std;
 

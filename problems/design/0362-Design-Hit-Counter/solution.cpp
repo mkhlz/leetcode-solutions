@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=69.8%, tags=array, binary-search, design, queue, data-stream
 #include <bits/stdc++.h>
 using namespace std;
 

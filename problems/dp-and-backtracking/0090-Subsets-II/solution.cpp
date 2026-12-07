@@ -1,4 +1,5 @@
 // potd: 2021-08-03
+// meta: difficulty=medium, ac=62.3%, tags=array, backtracking, bit-manipulation
 #include <bits/stdc++.h>
 using namespace std;
 

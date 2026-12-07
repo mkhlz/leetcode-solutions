@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=easy, ac=52.2%, tags=database
 SELECT
     activity_date AS day,
     COUNT(DISTINCT user_id) AS active_users

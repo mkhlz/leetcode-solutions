@@ -1,4 +1,5 @@
 // potd: 2020-10-17
+// meta: difficulty=medium, ac=54.3%, tags=hash-table, string, bit-manipulation, sliding-window, rolling-hash, hash-function, z-algorithm, boyer-moore-string-search-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

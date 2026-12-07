@@ -1,4 +1,6 @@
 // potd: 2021-07-18
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=hard, ac=67.8%, tags=linked-list, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2020-05-01
+// lists: binary-search
+// meta: difficulty=easy, ac=47.9%, tags=binary-search, interactive
 #include <bits/stdc++.h>
 using namespace std;
 

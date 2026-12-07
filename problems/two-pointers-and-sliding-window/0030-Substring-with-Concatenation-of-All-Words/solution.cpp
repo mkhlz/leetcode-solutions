@@ -1,4 +1,6 @@
 // potd: 2022-08-13
+// lists: top-interview-150
+// meta: difficulty=hard, ac=35.8%, tags=hash-table, string, sliding-window
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2021-02-12, 2022-05-27 (2x)
+// meta: difficulty=easy, ac=85.9%, tags=math, bit-manipulation
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

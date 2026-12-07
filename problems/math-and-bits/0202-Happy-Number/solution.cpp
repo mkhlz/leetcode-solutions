@@ -1,4 +1,6 @@
 // potd: 2020-04-02
+// lists: top-interview-150
+// meta: difficulty=easy, ac=60.6%, tags=hash-table, math, two-pointers, floyds-cycle-finding-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

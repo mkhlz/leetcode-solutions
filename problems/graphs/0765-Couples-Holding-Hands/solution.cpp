@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=60.0%, tags=greedy, depth-first-search, breadth-first-search, union-find, graph
 #include <bits/stdc++.h>
 using namespace std;
 

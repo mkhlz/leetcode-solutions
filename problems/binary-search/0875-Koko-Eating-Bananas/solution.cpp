@@ -1,4 +1,6 @@
 // potd: 2022-01-20, 2023-03-08 (2x)
+// lists: leetcode-75
+// meta: difficulty=medium, ac=50.9%, tags=array, binary-search
 #include <bits/stdc++.h>
 using namespace std;
 

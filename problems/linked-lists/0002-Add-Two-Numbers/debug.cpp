@@ -1,4 +1,6 @@
 // potd: 2021-01-12, 2022-03-10 (2x)
+// lists: top-interview-150, top-100-liked, programming-skills
+// meta: difficulty=medium, ac=49.8%, tags=linked-list, math, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

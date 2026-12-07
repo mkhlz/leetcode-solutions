@@ -1,4 +1,5 @@
 // potd: 2020-12-02, 2022-01-07, 2023-03-10 (3x)
+// meta: difficulty=medium, ac=65.5%, tags=linked-list, math, reservoir-sampling, randomized
 #include <bits/stdc++.h>
 using namespace std;
 

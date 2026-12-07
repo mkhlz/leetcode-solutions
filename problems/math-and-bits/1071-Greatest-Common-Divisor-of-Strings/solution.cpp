@@ -1,4 +1,6 @@
 // potd: 2023-02-01
+// lists: leetcode-75
+// meta: difficulty=easy, ac=54.7%, tags=math, string, euclidean-algorithm, greatest-common-divisor
 #include <bits/stdc++.h>
 using namespace std;
 

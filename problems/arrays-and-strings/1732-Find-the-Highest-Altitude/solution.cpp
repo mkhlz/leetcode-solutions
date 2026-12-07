@@ -1,4 +1,6 @@
 // potd: 2023-06-19, 2026-06-19 (2x)
+// lists: leetcode-75
+// meta: difficulty=easy, ac=84.6%, tags=array, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

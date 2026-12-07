@@ -1,4 +1,6 @@
 // potd: 2023-02-03
+// lists: top-interview-150
+// meta: difficulty=medium, ac=55.6%, tags=string
 #include <bits/stdc++.h>
 using namespace std;
 

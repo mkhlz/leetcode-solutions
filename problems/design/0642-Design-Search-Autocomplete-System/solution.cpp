@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=50.2%, tags=string, depth-first-search, design, trie, sorting, heap-priority-queue, data-stream
 #include <bits/stdc++.h>
 using namespace std;
 

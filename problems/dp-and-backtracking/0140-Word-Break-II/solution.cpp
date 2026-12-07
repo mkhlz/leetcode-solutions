@@ -1,4 +1,5 @@
 // potd: 2020-07-31, 2024-05-25 (2x)
+// meta: difficulty=hard, ac=56.6%, tags=array, hash-table, string, dynamic-programming, backtracking, trie, memoization
 #include <bits/stdc++.h>
 using namespace std;
 

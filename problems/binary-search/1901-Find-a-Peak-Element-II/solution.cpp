@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=55.9%, tags=array, binary-search, matrix
 #include <bits/stdc++.h>
 using namespace std;
 class Solution {

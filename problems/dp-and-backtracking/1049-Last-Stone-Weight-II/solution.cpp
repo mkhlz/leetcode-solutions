@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=61.6%, tags=array, dynamic-programming, knapsack-problem, 0-1-knapsack
 #include <bits/stdc++.h>
 using namespace std;
 

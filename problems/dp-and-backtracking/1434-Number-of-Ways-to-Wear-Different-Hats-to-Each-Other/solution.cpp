@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=47.2%, tags=array, dynamic-programming, bit-manipulation, bitmask, bipartite-graph, matching-graph, perfect-matching
 #include <bits/stdc++.h>
 using namespace std;
 

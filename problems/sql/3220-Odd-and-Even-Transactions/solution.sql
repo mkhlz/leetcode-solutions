@@ -1,3 +1,4 @@
+-- meta: difficulty=medium, ac=68.7%, tags=database
 SELECT
     transaction_date,
     SUM(CASE WHEN amount % 2 = 1 THEN amount ELSE 0 END) AS odd_sum,

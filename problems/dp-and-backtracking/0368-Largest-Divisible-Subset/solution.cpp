@@ -1,4 +1,5 @@
 // potd: 2020-06-13, 2021-11-15, 2024-02-09, 2025-04-06 (4x)
+// meta: difficulty=medium, ac=50.3%, tags=array, math, dynamic-programming, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2023-06-26
+// lists: leetcode-75
+// meta: difficulty=medium, ac=44.0%, tags=array, two-pointers, heap-priority-queue, simulation
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;

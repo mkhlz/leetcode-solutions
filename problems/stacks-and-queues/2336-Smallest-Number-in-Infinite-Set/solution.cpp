@@ -1,4 +1,6 @@
 // potd: 2023-04-25
+// lists: leetcode-75
+// meta: difficulty=medium, ac=70.7%, tags=hash-table, design, heap-priority-queue, ordered-set
 #include <bits/stdc++.h>
 using namespace std;
 class SmallestInfiniteSet {

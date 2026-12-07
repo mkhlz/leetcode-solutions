@@ -1,3 +1,4 @@
+// meta: difficulty=easy, ac=30.7%, tags=array, hash-table, math, counting, number-theory, euclidean-algorithm, greatest-common-divisor
 #include <bits/stdc++.h>
 using namespace std;
 

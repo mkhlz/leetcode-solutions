@@ -1,4 +1,6 @@
 // potd: 2020-12-01, 2022-02-14, 2023-02-16 (3x)
+// lists: top-interview-150, leetcode-75, top-100-liked
+// meta: difficulty=easy, ac=78.8%, tags=tree, depth-first-search, breadth-first-search, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

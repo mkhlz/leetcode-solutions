@@ -1,4 +1,6 @@
 // potd: 2020-06-10, 2021-11-26, 2023-02-20 (3x)
+// lists: top-interview-150, top-100-liked, binary-search
+// meta: difficulty=easy, ac=52.7%, tags=array, binary-search
 #include <bits/stdc++.h>
 using namespace std;
 

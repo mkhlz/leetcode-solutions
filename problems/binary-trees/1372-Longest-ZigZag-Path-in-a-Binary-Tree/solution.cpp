@@ -1,4 +1,6 @@
 // potd: 2023-04-19
+// lists: leetcode-75
+// meta: difficulty=medium, ac=67.5%, tags=dynamic-programming, tree, depth-first-search, binary-tree, dp-on-trees
 #include <bits/stdc++.h>
 using namespace std;
 

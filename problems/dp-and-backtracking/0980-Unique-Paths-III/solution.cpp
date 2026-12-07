@@ -1,4 +1,5 @@
 // potd: 2020-09-20, 2021-11-02, 2022-12-31 (3x)
+// meta: difficulty=hard, ac=83.1%, tags=array, backtracking, bit-manipulation, matrix, hamiltonian-path
 #include <bits/stdc++.h>
 using namespace std;
 

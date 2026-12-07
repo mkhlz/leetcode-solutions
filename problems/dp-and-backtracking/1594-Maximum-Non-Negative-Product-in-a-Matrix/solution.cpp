@@ -1,4 +1,5 @@
 // potd: 2026-03-23
+// meta: difficulty=medium, ac=51.7%, tags=array, dynamic-programming, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

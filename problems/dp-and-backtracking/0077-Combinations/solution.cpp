@@ -1,4 +1,6 @@
 // potd: 2023-08-01
+// lists: top-interview-150
+// meta: difficulty=medium, ac=75.5%, tags=backtracking
 #include <bits/stdc++.h>
 using namespace std;
 

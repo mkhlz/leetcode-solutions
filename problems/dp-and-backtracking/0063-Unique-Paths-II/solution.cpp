@@ -1,4 +1,6 @@
 // potd: 2021-04-28, 2022-05-20, 2023-08-12 (3x)
+// lists: top-interview-150, dynamic-programming
+// meta: difficulty=medium, ac=45.4%, tags=array, dynamic-programming, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

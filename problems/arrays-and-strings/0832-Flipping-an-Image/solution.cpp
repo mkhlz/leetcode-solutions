@@ -1,4 +1,5 @@
 // potd: 2020-11-10
+// meta: difficulty=easy, ac=84.1%, tags=array, two-pointers, bit-manipulation, matrix, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

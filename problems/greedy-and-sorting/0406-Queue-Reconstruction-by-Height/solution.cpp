@@ -1,4 +1,5 @@
 // potd: 2020-06-06, 2022-06-29 (2x)
+// meta: difficulty=medium, ac=75.2%, tags=array, binary-indexed-tree, segment-tree, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

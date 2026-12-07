@@ -1,4 +1,6 @@
 // potd: 2021-09-02, 2023-08-05 (2x)
+// lists: dynamic-programming
+// meta: difficulty=medium, ac=63.8%, tags=dynamic-programming, backtracking, tree, binary-search-tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

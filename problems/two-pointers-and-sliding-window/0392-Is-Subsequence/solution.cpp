@@ -1,4 +1,6 @@
 // potd: 2020-06-09, 2022-03-02, 2023-09-22 (3x)
+// lists: top-interview-150, leetcode-75
+// meta: difficulty=easy, ac=49.6%, tags=two-pointers, string, dynamic-programming
 #include <bits/stdc++.h>
 using namespace std;
 

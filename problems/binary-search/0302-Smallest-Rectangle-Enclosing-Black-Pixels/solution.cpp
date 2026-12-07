@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=61.0%, tags=array, binary-search, depth-first-search, breadth-first-search, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=medium, ac=45.1%, tags=database
 (
     SELECT u.name AS results
     FROM Users u

@@ -1,4 +1,6 @@
 // potd: 2020-11-29, 2021-12-09, 2026-05-17 (3x)
+// lists: graph-theory
+// meta: difficulty=medium, ac=70.6%, tags=array, depth-first-search, breadth-first-search
 #include <bits/stdc++.h>
 using namespace std;
 

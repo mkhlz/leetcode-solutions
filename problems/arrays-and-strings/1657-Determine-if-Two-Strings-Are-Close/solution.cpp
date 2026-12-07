@@ -1,4 +1,6 @@
 // potd: 2021-01-22, 2022-12-02, 2024-01-14 (3x)
+// lists: leetcode-75
+// meta: difficulty=medium, ac=54.5%, tags=hash-table, string, sorting, counting
 #include <bits/stdc++.h>
 using namespace std;
 

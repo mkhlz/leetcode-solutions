@@ -1,4 +1,5 @@
 // potd: 2024-07-23
+// meta: difficulty=easy, ac=81.1%, tags=array, hash-table, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

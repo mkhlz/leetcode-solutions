@@ -1,4 +1,6 @@
 // potd: 2020-09-11, 2021-12-03 (2x)
+// lists: top-100-liked
+// meta: difficulty=medium, ac=37.4%, tags=array, dynamic-programming
 #include <bits/stdc++.h>
 using namespace std;
 

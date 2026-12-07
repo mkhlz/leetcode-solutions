@@ -1,4 +1,5 @@
 // potd: 2024-02-18, 2025-07-11, 2025-12-27 (3x)
+// meta: difficulty=hard, ac=51.3%, tags=array, hash-table, sorting, heap-priority-queue, simulation
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;

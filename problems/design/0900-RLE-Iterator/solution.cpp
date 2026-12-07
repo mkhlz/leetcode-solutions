@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=59.8%, tags=array, design, counting, iterator
 #include <bits/stdc++.h>
 using namespace std;
 

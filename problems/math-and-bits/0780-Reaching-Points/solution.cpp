@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=35.0%, tags=math, euclidean-algorithm, greatest-common-divisor
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2024-06-27
+// meta: difficulty=easy, ac=86.6%, tags=graph
 #include <bits/stdc++.h>
 using namespace std;
 

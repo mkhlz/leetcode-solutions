@@ -1,3 +1,4 @@
+-- meta: difficulty=easy, ac=28.6%, tags=database
 SELECT product_id, product_name, description
 FROM products
 WHERE REGEXP_LIKE(description, '(^|[^A-Za-z0-9])SN[0-9]{4}-[0-9]{4}([^0-9]|$)', 'c')

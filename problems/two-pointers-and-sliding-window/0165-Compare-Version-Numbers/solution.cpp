@@ -1,4 +1,5 @@
 // potd: 2020-09-09, 2022-02-25, 2024-05-03, 2025-09-23 (4x)
+// meta: difficulty=medium, ac=47.3%, tags=two-pointers, string
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

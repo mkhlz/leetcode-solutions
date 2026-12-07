@@ -1,4 +1,6 @@
 // potd: 2020-05-15, 2023-01-18 (2x)
+// lists: top-interview-150
+// meta: difficulty=medium, ac=52.0%, tags=array, divide-and-conquer, dynamic-programming, queue, monotonic-queue
 #include <bits/stdc++.h>
 using namespace std;
 

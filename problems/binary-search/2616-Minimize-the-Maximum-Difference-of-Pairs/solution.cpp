@@ -1,4 +1,5 @@
 // potd: 2023-08-09, 2025-06-13 (2x)
+// meta: difficulty=medium, ac=50.6%, tags=array, binary-search, dynamic-programming, greedy, sorting
 #include <bits/stdc++.h>
 using namespace std;
 class Solution {

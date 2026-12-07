@@ -1,4 +1,5 @@
 // potd: 2023-12-12, 2026-07-27 (2x)
+// meta: difficulty=easy, ac=85.0%, tags=array, sorting, heap-priority-queue
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2020-05-12, 2021-11-20, 2023-02-21 (3x)
+// lists: binary-search
+// meta: difficulty=medium, ac=59.5%, tags=array, binary-search
 #include <bits/stdc++.h>
 using namespace std;
 

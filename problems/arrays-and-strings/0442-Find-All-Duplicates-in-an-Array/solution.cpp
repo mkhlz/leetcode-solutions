@@ -1,4 +1,5 @@
 // potd: 2020-08-06, 2021-10-06, 2024-03-25 (3x)
+// meta: difficulty=medium, ac=77.3%, tags=array, hash-table, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

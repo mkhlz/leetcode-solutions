@@ -1,4 +1,6 @@
 // potd: 2021-04-24, 2022-05-18 (2x)
+// lists: graph-theory
+// meta: difficulty=hard, ac=61.0%, tags=depth-first-search, graph, biconnected-component, bridge-graph
 #include <bits/stdc++.h>
 using namespace std;
 

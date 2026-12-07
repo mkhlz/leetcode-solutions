@@ -1,4 +1,5 @@
 // potd: 2025-04-11
+// meta: difficulty=easy, ac=82.5%, tags=math, enumeration
 #include <bits/stdc++.h>
 using namespace std;
 

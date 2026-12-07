@@ -1,4 +1,6 @@
 // potd: 2022-11-11
+// lists: top-interview-150
+// meta: difficulty=easy, ac=64.2%, tags=array, two-pointers
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

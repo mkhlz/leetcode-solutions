@@ -1,4 +1,5 @@
 // potd: 2021-08-01, 2025-01-31 (2x)
+// meta: difficulty=hard, ac=57.4%, tags=array, depth-first-search, breadth-first-search, union-find, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

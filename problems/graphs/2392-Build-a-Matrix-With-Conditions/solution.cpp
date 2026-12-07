@@ -1,4 +1,5 @@
 // potd: 2024-07-21
+// meta: difficulty=hard, ac=79.4%, tags=array, graph, topological-sort, matrix, directed-acyclic-graph
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2024-08-04
+// meta: difficulty=medium, ac=63.0%, tags=array, two-pointers, binary-search, sorting, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;

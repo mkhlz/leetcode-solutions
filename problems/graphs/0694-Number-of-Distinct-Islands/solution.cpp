@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=63.1%, tags=array, hash-table, depth-first-search, breadth-first-search, union-find, sorting, matrix, hash-function
 #include <bits/stdc++.h>
 using namespace std;
 

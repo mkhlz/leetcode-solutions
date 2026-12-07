@@ -1,4 +1,5 @@
 // potd: 2021-02-28, 2022-03-19 (2x)
+// meta: difficulty=hard, ac=67.3%, tags=hash-table, stack, design, ordered-set
 #include <bits/stdc++.h>
 using namespace std;
 

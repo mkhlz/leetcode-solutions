@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=43.4%, tags=math, enumeration
 #include <bits/stdc++.h>
 using namespace std;
 

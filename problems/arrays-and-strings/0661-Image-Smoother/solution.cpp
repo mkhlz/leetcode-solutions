@@ -1,4 +1,5 @@
 // potd: 2023-12-19
+// meta: difficulty=easy, ac=70.1%, tags=array, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

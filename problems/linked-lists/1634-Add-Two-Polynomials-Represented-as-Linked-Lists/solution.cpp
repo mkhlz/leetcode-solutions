@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=61.1%, tags=linked-list, math, two-pointers
 #include <bits/stdc++.h>
 using namespace std;
 

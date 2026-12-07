@@ -1,4 +1,5 @@
 // potd: 2025-09-05
+// meta: difficulty=medium, ac=58.0%, tags=bit-manipulation, brainteaser, enumeration
 #include <bits/stdc++.h>
 using namespace std;
 

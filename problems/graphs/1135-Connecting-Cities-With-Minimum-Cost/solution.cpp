@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=63.7%, tags=union-find, graph, heap-priority-queue, minimum-spanning-tree
 #include <bits/stdc++.h>
 using namespace std;
 

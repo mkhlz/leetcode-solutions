@@ -1,4 +1,6 @@
 // potd: 2020-10-30, 2023-07-21 (2x)
+// lists: dynamic-programming
+// meta: difficulty=medium, ac=53.0%, tags=array, dynamic-programming, binary-indexed-tree, segment-tree, longest-increasing-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

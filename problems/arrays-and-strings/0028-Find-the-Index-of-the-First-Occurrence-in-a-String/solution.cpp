@@ -1,4 +1,6 @@
 // potd: 2023-03-03
+// lists: top-interview-150, programming-skills
+// meta: difficulty=easy, ac=47.6%, tags=two-pointers, string, string-matching, z-algorithm, knuth-morris-pratt-algorithm, boyer-moore-string-search-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

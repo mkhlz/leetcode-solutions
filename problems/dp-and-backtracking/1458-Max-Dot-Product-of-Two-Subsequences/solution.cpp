@@ -1,4 +1,5 @@
 // potd: 2023-10-08, 2026-01-08 (2x)
+// meta: difficulty=hard, ac=69.4%, tags=array, dynamic-programming, longest-common-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2020-12-05, 2022-01-18, 2023-03-20 (3x)
+// lists: leetcode-75
+// meta: difficulty=easy, ac=29.4%, tags=array, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

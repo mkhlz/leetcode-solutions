@@ -1,4 +1,5 @@
 // potd: 2024-04-09
+// meta: difficulty=easy, ac=73.7%, tags=array, queue, simulation
 #include <bits/stdc++.h>
 using namespace std;
 class Solution {

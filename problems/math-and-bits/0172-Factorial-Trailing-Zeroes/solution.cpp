@@ -1,3 +1,5 @@
+// lists: top-interview-150
+// meta: difficulty=medium, ac=48.0%, tags=math
 #include <bits/stdc++.h>
 using namespace std;
 

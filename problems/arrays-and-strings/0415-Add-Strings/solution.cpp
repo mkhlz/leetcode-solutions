@@ -1,4 +1,5 @@
 // potd: 2021-08-09
+// meta: difficulty=easy, ac=52.3%, tags=math, string, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

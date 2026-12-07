@@ -1,4 +1,5 @@
 // potd: 2025-09-18
+// meta: difficulty=medium, ac=48.7%, tags=hash-table, design, heap-priority-queue, ordered-set
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,5 @@
+// lists: leetcode-75
+// meta: difficulty=easy, ac=64.3%, tags=array, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

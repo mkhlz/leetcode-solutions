@@ -1,4 +1,6 @@
 // potd: 2021-07-31, 2022-09-18, 2024-04-12 (3x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=hard, ac=68.6%, tags=array, two-pointers, dynamic-programming, stack, monotonic-stack
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2023-08-24
+// lists: top-interview-150
+// meta: difficulty=hard, ac=52.7%, tags=array, string, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

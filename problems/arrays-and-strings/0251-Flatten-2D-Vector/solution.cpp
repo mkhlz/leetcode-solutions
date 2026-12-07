@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=50.6%, tags=array, two-pointers, design, iterator
 #include <bits/stdc++.h>
 using namespace std;
 

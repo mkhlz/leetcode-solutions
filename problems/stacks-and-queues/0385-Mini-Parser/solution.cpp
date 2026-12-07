@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=44.4%, tags=string, stack, depth-first-search
 #include <bits/stdc++.h>
 using namespace std;
 

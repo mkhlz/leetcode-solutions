@@ -1,4 +1,6 @@
 // potd: 2020-04-24, 2023-07-18 (2x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=medium, ac=48.5%, tags=hash-table, linked-list, design, doubly-linked-list
 #include <bits/stdc++.h>
 using namespace std;
 

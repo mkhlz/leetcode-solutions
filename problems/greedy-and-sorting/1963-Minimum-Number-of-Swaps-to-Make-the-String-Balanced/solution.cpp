@@ -1,4 +1,5 @@
 // potd: 2024-10-08
+// meta: difficulty=medium, ac=78.1%, tags=two-pointers, string, stack, greedy, bracket-sequences
 #include <bits/stdc++.h>
 using namespace std;
 

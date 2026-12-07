@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=54.0%, tags=math, dynamic-programming, minimax-algorithm, game-theory
 #include <bits/stdc++.h>
 using namespace std;
 

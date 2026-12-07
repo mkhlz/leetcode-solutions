@@ -1,4 +1,5 @@
 // potd: 2020-07-21, 2021-11-12 (2x)
+// meta: difficulty=easy, ac=56.0%, tags=linked-list, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

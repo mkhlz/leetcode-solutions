@@ -1,4 +1,6 @@
 // potd: 2020-09-15, 2024-04-01 (2x)
+// lists: top-interview-150, programming-skills
+// meta: difficulty=easy, ac=60.1%, tags=string
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2020-10-27, 2022-01-19, 2023-03-09 (3x)
+// lists: top-100-liked
+// meta: difficulty=medium, ac=59.7%, tags=hash-table, linked-list, two-pointers, floyds-cycle-finding-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

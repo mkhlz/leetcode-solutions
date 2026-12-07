@@ -1,4 +1,6 @@
 // potd: 2021-06-06, 2022-07-05 (2x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=medium, ac=47.3%, tags=array, hash-table, union-find
 #include <bits/stdc++.h>
 using namespace std;
 

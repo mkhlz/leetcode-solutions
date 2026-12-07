@@ -1,4 +1,5 @@
 // potd: 2020-06-20
+// meta: difficulty=hard, ac=54.9%, tags=math, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

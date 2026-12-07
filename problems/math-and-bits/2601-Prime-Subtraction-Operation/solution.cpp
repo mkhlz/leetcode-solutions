@@ -1,4 +1,5 @@
 // potd: 2024-11-11
+// meta: difficulty=medium, ac=55.3%, tags=array, math, binary-search, greedy, number-theory
 #include <bits/stdc++.h>
 using namespace std;
 

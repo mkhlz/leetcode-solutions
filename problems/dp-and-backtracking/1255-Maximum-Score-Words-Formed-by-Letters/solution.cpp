@@ -1,4 +1,5 @@
 // potd: 2024-05-24
+// meta: difficulty=hard, ac=81.5%, tags=array, hash-table, string, dynamic-programming, backtracking, bit-manipulation, counting, bitmask
 #include <bits/stdc++.h>
 using namespace std;
 

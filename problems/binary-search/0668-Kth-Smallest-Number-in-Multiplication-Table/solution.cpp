@@ -1,4 +1,5 @@
 // potd: 2021-11-16
+// meta: difficulty=hard, ac=55.4%, tags=math, binary-search
 #include <bits/stdc++.h>
 using namespace std;
 

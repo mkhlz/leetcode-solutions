@@ -1,4 +1,6 @@
 // potd: 2023-05-06, 2025-06-29 (2x)
+// lists: binary-search
+// meta: difficulty=medium, ac=48.9%, tags=array, two-pointers, binary-search, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

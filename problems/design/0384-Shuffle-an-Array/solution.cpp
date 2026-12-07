@@ -1,4 +1,5 @@
 // potd: 2021-07-20
+// meta: difficulty=medium, ac=60.2%, tags=array, math, design, randomized
 #include <bits/stdc++.h>
 using namespace std;
 

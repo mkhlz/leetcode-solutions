@@ -1,4 +1,5 @@
 // potd: 2024-09-10
+// meta: difficulty=medium, ac=91.3%, tags=linked-list, math, number-theory
 #include <bits/stdc++.h>
 using namespace std;
 

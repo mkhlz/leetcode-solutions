@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=easy, ac=38.2%, tags=database
 SELECT
     p.product_id,
     IFNULL(ROUND(SUM(p.price * u.units) / SUM(u.units), 2), 0) AS average_price

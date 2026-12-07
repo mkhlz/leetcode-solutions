@@ -1,4 +1,6 @@
 // potd: 2020-07-18, 2022-04-09, 2023-05-22 (3x)
+// lists: top-100-liked
+// meta: difficulty=medium, ac=67.8%, tags=array, hash-table, divide-and-conquer, sorting, heap-priority-queue, bucket-sort, counting, quickselect
 #include <bits/stdc++.h>
 using namespace std;
 

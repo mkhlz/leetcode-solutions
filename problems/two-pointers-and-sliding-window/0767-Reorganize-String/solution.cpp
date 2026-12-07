@@ -1,4 +1,5 @@
 // potd: 2023-08-23
+// meta: difficulty=medium, ac=57.8%, tags=hash-table, string, greedy, sorting, heap-priority-queue, counting
 #include <bits/stdc++.h>
 using namespace std;
 

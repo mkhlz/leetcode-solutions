@@ -1,4 +1,5 @@
 // potd: 2023-06-02
+// meta: difficulty=medium, ac=50.6%, tags=array, math, depth-first-search, breadth-first-search, graph, geometry
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2022-04-02
+// meta: difficulty=easy, ac=45.0%, tags=two-pointers, string, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

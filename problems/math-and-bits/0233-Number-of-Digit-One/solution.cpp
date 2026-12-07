@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=40.7%, tags=math, dynamic-programming, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

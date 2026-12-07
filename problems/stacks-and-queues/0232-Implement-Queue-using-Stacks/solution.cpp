@@ -1,4 +1,5 @@
 // potd: 2022-12-16, 2024-01-29 (2x)
+// meta: difficulty=easy, ac=70.4%, tags=stack, design, queue
 #include <bits/stdc++.h>
 using namespace std;
 

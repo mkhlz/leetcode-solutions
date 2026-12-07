@@ -1,4 +1,5 @@
 // potd: 2023-03-26
+// meta: difficulty=hard, ac=51.4%, tags=depth-first-search, breadth-first-search, graph, topological-sort, kosarajus-algorithm, tarjans-scc-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

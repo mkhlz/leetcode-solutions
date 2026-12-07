@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=56.6%, tags=math, dynamic-programming, backtracking
 #include <bits/stdc++.h>
 using namespace std;
 

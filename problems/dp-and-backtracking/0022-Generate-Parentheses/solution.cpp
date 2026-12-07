@@ -1,4 +1,6 @@
 // potd: 2021-06-16, 2026-10-02 (2x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=medium, ac=79.8%, tags=string, dynamic-programming, backtracking, bracket-sequences
 #include <bits/stdc++.h>
 using namespace std;
 

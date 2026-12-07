@@ -1,3 +1,4 @@
+-- meta: difficulty=easy, ac=65.1%, tags=database
 SELECT customer_number
 FROM Orders
 GROUP BY customer_number

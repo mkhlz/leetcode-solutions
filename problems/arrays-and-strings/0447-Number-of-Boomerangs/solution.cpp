@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=58.5%, tags=array, hash-table, math
 #include <bits/stdc++.h>
 using namespace std;
 

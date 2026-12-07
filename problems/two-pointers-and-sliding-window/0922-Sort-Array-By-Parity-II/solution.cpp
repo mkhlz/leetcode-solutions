@@ -1,4 +1,5 @@
 // potd: 2021-09-28
+// meta: difficulty=easy, ac=71.4%, tags=array, two-pointers, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

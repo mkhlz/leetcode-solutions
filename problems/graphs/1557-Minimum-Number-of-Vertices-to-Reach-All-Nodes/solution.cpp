@@ -1,4 +1,6 @@
 // potd: 2023-05-18
+// lists: graph-theory
+// meta: difficulty=medium, ac=81.8%, tags=graph, directed-acyclic-graph
 #include <bits/stdc++.h>
 using namespace std;
 

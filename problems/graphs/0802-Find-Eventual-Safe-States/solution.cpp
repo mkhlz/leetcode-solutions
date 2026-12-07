@@ -1,4 +1,6 @@
 // potd: 2023-07-12, 2025-01-24 (2x)
+// lists: graph-theory
+// meta: difficulty=medium, ac=71.8%, tags=depth-first-search, breadth-first-search, graph, topological-sort, kosarajus-algorithm, tarjans-scc-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

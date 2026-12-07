@@ -1,4 +1,6 @@
 // potd: 2020-08-15, 2023-07-19 (2x)
+// lists: leetcode-75
+// meta: difficulty=medium, ac=58.1%, tags=array, dynamic-programming, greedy, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

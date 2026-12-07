@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=52.9%, tags=array, two-pointers, greedy, sorting, heap-priority-queue, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

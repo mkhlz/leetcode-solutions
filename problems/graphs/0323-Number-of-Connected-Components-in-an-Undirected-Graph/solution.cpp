@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=65.2%, tags=depth-first-search, breadth-first-search, union-find, graph
 #include <bits/stdc++.h>
 using namespace std;
 

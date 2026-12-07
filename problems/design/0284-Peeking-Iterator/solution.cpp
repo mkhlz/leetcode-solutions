@@ -1,4 +1,5 @@
 // potd: 2021-02-08, 2022-04-25 (2x)
+// meta: difficulty=medium, ac=62.2%, tags=array, design, iterator
 #include <bits/stdc++.h>
 using namespace std;
 

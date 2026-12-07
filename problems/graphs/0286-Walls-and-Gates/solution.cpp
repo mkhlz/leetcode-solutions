@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=64.3%, tags=array, breadth-first-search, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

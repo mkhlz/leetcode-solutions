@@ -1,4 +1,6 @@
 // potd: 2024-08-15
+// lists: programming-skills
+// meta: difficulty=easy, ac=59.6%, tags=array, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

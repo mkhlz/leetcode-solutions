@@ -1,4 +1,6 @@
 // potd: 2021-05-22, 2022-06-04 (2x)
+// lists: top-100-liked
+// meta: difficulty=hard, ac=76.9%, tags=array, backtracking, algorithm-x
 #include <bits/stdc++.h>
 using namespace std;
 

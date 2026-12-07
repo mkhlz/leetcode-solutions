@@ -1,4 +1,6 @@
 // potd: 2020-04-29, 2022-12-11 (2x)
+// lists: top-interview-150, top-100-liked, dynamic-programming
+// meta: difficulty=hard, ac=43.0%, tags=dynamic-programming, tree, depth-first-search, binary-tree, dp-on-trees
 #include <bits/stdc++.h>
 using namespace std;
 

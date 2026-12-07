@@ -1,4 +1,5 @@
 // potd: 2024-09-09
+// meta: difficulty=medium, ac=82.4%, tags=array, linked-list, matrix, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

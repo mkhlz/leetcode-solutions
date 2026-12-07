@@ -1,4 +1,6 @@
 // potd: 2021-09-24, 2023-01-30, 2024-04-24 (3x)
+// lists: leetcode-75, dynamic-programming
+// meta: difficulty=easy, ac=63.0%, tags=math, dynamic-programming, memoization
 #include <bits/stdc++.h>
 using namespace std;
 

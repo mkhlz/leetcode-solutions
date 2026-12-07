@@ -1,4 +1,6 @@
 // potd: 2020-06-23, 2021-10-24, 2022-11-15 (3x)
+// lists: top-interview-150
+// meta: difficulty=medium, ac=71.8%, tags=binary-search, bit-manipulation, tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

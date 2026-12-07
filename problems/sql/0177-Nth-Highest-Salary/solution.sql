@@ -1,3 +1,4 @@
+-- meta: difficulty=medium, ac=40.7%, tags=database
 CREATE FUNCTION getNthHighestSalary(N INT) RETURNS INT
 BEGIN
   DECLARE off INT;

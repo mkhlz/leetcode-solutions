@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=medium, ac=75.3%, tags=database
 SELECT
     CASE
         WHEN id % 2 = 1 AND id = (SELECT COUNT(*) FROM Seat) THEN id

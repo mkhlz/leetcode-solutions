@@ -1,4 +1,6 @@
 // potd: 2020-08-27
+// lists: binary-search
+// meta: difficulty=medium, ac=57.1%, tags=array, binary-search, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

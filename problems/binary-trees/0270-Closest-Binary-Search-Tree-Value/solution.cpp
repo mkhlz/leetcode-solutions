@@ -1,3 +1,4 @@
+// meta: difficulty=easy, ac=49.1%, tags=binary-search, tree, depth-first-search, binary-search-tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

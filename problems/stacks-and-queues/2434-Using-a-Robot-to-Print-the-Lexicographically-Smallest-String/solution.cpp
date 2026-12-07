@@ -1,4 +1,5 @@
 // potd: 2025-06-06
+// meta: difficulty=medium, ac=62.1%, tags=hash-table, string, stack, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2021-06-27, 2022-07-04, 2023-09-13, 2025-06-02 (4x)
+// lists: top-interview-150
+// meta: difficulty=hard, ac=49.6%, tags=array, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

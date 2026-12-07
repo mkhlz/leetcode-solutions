@@ -1,4 +1,6 @@
 // potd: 2023-07-06
+// lists: top-interview-150
+// meta: difficulty=medium, ac=53.4%, tags=array, binary-search, sliding-window, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

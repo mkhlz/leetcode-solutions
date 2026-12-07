@@ -1,4 +1,5 @@
 // potd: 2021-05-03, 2022-06-01 (2x)
+// meta: difficulty=easy, ac=87.1%, tags=array, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

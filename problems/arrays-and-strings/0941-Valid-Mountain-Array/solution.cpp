@@ -1,4 +1,5 @@
 // potd: 2020-12-10, 2022-01-25 (2x)
+// meta: difficulty=easy, ac=36.0%, tags=array
 #include <bits/stdc++.h>
 using namespace std;
 

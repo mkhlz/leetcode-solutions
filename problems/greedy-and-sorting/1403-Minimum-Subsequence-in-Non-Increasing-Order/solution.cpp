@@ -1,3 +1,4 @@
+// meta: difficulty=easy, ac=74.3%, tags=array, greedy, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

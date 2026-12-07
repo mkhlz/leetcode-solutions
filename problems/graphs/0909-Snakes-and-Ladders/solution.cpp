@@ -1,4 +1,6 @@
 // potd: 2023-01-24, 2025-05-31 (2x)
+// lists: top-interview-150
+// meta: difficulty=medium, ac=48.3%, tags=array, breadth-first-search, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

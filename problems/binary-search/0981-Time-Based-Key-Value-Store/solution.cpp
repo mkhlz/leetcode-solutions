@@ -1,4 +1,6 @@
 // potd: 2022-10-06
+// lists: binary-search
+// meta: difficulty=medium, ac=50.3%, tags=hash-table, string, binary-search, design
 #include <bits/stdc++.h>
 using namespace std;
 

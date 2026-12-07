@@ -1,4 +1,6 @@
 // potd: 2020-08-03
+// lists: top-interview-150
+// meta: difficulty=easy, ac=54.8%, tags=two-pointers, string
 #include <bits/stdc++.h>
 using namespace std;
 

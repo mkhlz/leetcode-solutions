@@ -1,4 +1,5 @@
 // potd: 2024-05-15, 2026-07-01 (2x)
+// meta: difficulty=medium, ac=57.3%, tags=array, binary-search, breadth-first-search, union-find, heap-priority-queue, matrix
 #include <bits/stdc++.h>
 using namespace std;
 class Solution {

@@ -1,4 +1,5 @@
 // potd: 2021-01-14, 2022-06-11, 2023-09-20, 2026-09-23 (4x)
+// meta: difficulty=medium, ac=45.1%, tags=array, hash-table, binary-search, sliding-window, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

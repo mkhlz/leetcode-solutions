@@ -1,4 +1,5 @@
 // potd: 2021-08-21, 2025-08-31 (2x)
+// meta: difficulty=hard, ac=65.6%, tags=array, hash-table, backtracking, matrix, algorithm-x, dancing-links
 #include <bits/stdc++.h>
 using namespace std;
 

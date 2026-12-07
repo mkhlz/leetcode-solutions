@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=medium, ac=57.6%, tags=database
 SELECT ROUND(AVG(order_date = customer_pref_delivery_date) * 100, 2) AS immediate_percentage
 FROM Delivery
 WHERE (customer_id, order_date) IN (

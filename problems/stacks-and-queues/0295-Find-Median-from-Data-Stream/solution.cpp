@@ -1,4 +1,6 @@
 // potd: 2021-07-11, 2022-11-12 (2x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=hard, ac=55.3%, tags=two-pointers, design, sorting, heap-priority-queue, data-stream
 #include <bits/stdc++.h>
 using namespace std;
 

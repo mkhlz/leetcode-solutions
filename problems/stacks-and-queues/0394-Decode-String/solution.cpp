@@ -1,4 +1,6 @@
 // potd: 2020-11-19, 2021-12-19 (2x)
+// lists: leetcode-75, top-100-liked
+// meta: difficulty=medium, ac=63.5%, tags=string, stack, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

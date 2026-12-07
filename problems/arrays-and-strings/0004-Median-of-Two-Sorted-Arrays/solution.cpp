@@ -1,4 +1,6 @@
 // potd: 2023-09-21
+// lists: top-interview-150, top-100-liked, binary-search
+// meta: difficulty=hard, ac=48.0%, tags=array, binary-search, divide-and-conquer
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2020-07-25, 2021-11-28, 2022-12-30 (3x)
+// lists: graph-theory
+// meta: difficulty=medium, ac=83.9%, tags=backtracking, depth-first-search, breadth-first-search, graph, directed-acyclic-graph
 #include <bits/stdc++.h>
 using namespace std;
 

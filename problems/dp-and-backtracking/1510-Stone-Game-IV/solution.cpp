@@ -1,4 +1,5 @@
 // potd: 2020-10-25, 2022-01-22, 2026-08-10 (3x)
+// meta: difficulty=hard, ac=65.1%, tags=math, dynamic-programming, minimax-algorithm, game-theory, nim-game, sprague-grundy-theorem, zero-sum-game
 #include <bits/stdc++.h>
 using namespace std;
 

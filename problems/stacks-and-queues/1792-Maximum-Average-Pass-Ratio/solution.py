@@ -1,4 +1,5 @@
 # potd: 2024-12-15, 2025-09-01 (2x)
+# meta: difficulty=medium, ac=74.1%, tags=array, greedy, heap-priority-queue
 from typing import List
 import heapq
 

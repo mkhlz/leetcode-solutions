@@ -1,4 +1,6 @@
 // potd: 2020-04-04
+// lists: leetcode-75, top-100-liked, programming-skills
+// meta: difficulty=easy, ac=64.6%, tags=array, two-pointers
 #include <bits/stdc++.h>
 using namespace std;
 

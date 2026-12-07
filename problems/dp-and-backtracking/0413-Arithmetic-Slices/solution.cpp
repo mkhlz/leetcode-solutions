@@ -1,4 +1,5 @@
 // potd: 2021-02-18, 2022-03-03 (2x)
+// meta: difficulty=medium, ac=65.0%, tags=array, dynamic-programming, sliding-window
 #include <bits/stdc++.h>
 using namespace std;
 

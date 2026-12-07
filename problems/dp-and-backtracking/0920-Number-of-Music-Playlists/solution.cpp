@@ -1,4 +1,5 @@
 // potd: 2023-08-06
+// meta: difficulty=hard, ac=60.2%, tags=math, dynamic-programming, combinatorics
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2021-03-10, 2022-10-20 (2x)
+// lists: top-interview-150
+// meta: difficulty=medium, ac=72.0%, tags=hash-table, math, string
 #include <bits/stdc++.h>
 using namespace std;
 

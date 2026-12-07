@@ -1,4 +1,5 @@
 // potd: 2026-12-01
+// meta: difficulty=medium, ac=45.2%, tags=math, binary-search, combinatorics, number-theory, least-common-multiple, euclidean-algorithm, greatest-common-divisor, inclusion-exclusion-principle
 #include <bits/stdc++.h>
 using namespace std;
 

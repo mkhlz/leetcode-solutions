@@ -1,4 +1,5 @@
 // potd: 2020-12-04
+// meta: difficulty=medium, ac=70.9%, tags=math, number-theory, prime-factorization
 #include <bits/stdc++.h>
 using namespace std;
 

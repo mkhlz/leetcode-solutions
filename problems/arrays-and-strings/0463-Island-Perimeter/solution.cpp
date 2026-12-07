@@ -1,4 +1,5 @@
 // potd: 2020-07-08, 2021-10-04, 2024-04-18 (3x)
+// meta: difficulty=easy, ac=74.2%, tags=array, depth-first-search, breadth-first-search, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

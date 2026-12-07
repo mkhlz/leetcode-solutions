@@ -1,4 +1,6 @@
 // potd: 2021-02-23, 2022-07-24 (2x)
+// lists: top-100-liked
+// meta: difficulty=medium, ac=58.4%, tags=array, binary-search, divide-and-conquer, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=60.0%, tags=math, backtracking, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

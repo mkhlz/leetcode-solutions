@@ -1,4 +1,6 @@
 // potd: 2021-01-24, 2022-02-05, 2023-03-12 (3x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=hard, ac=61.0%, tags=linked-list, divide-and-conquer, heap-priority-queue, merge-sort, tournament-sort
 #include <bits/stdc++.h>
 using namespace std;
 

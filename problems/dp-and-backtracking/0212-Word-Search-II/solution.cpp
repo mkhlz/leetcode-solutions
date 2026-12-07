@@ -1,4 +1,6 @@
 // potd: 2020-06-30, 2021-10-09, 2022-11-05 (3x)
+// lists: top-interview-150
+// meta: difficulty=hard, ac=39.2%, tags=array, string, backtracking, trie, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2025-01-15
+// meta: difficulty=medium, ac=62.2%, tags=greedy, bit-manipulation
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2023-02-23, 2024-06-15 (2x)
+// lists: top-interview-150
+// meta: difficulty=hard, ac=54.0%, tags=array, greedy, sorting, heap-priority-queue
 #include <bits/stdc++.h>
 using namespace std;
 

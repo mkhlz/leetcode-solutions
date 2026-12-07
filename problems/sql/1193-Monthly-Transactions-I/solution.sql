@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=medium, ac=60.4%, tags=database
 SELECT
     DATE_FORMAT(trans_date, '%Y-%m') AS month,
     country,

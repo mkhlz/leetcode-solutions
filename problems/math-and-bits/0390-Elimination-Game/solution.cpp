@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=46.5%, tags=math, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

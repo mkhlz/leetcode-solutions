@@ -1,4 +1,5 @@
 // potd: 2025-04-13
+// meta: difficulty=medium, ac=58.4%, tags=math, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

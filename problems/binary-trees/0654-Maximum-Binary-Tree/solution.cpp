@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=85.9%, tags=array, divide-and-conquer, stack, tree, monotonic-stack, binary-tree, cartesian-tree
 #include <bits/stdc++.h>
 using namespace std;
 

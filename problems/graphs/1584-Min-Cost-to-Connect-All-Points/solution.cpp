@@ -1,4 +1,5 @@
 // potd: 2022-04-26, 2023-09-15 (2x)
+// meta: difficulty=medium, ac=72.1%, tags=array, union-find, graph, minimum-spanning-tree, prims-algorithm, kruskals-algorithm, boruvkas-algorithm
 #include <bits/stdc++.h>
 using namespace std;
 

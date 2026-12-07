@@ -1,4 +1,5 @@
 // potd: 2024-10-10
+// meta: difficulty=medium, ac=56.0%, tags=array, two-pointers, stack, monotonic-stack
 #include <bits/stdc++.h>
 using namespace std;
 

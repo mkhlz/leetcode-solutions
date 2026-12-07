@@ -1,4 +1,6 @@
 // potd: 2020-07-19, 2021-12-23 (2x)
+// lists: top-interview-150, graph-theory
+// meta: difficulty=medium, ac=56.6%, tags=depth-first-search, breadth-first-search, graph, topological-sort
 #include <bits/stdc++.h>
 using namespace std;
 

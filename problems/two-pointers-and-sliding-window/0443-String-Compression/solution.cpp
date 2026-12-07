@@ -1,4 +1,6 @@
 // potd: 2023-03-02
+// lists: leetcode-75
+// meta: difficulty=medium, ac=61.1%, tags=two-pointers, string
 #include <bits/stdc++.h>
 using namespace std;
 

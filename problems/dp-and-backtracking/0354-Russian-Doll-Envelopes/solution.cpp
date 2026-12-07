@@ -1,4 +1,6 @@
 // potd: 2021-03-30, 2022-05-25 (2x)
+// lists: dynamic-programming, binary-search
+// meta: difficulty=hard, ac=38.4%, tags=array, binary-search, dynamic-programming, sorting, longest-increasing-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

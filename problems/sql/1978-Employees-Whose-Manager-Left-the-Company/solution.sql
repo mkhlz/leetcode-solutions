@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=easy, ac=49.3%, tags=database
 SELECT employee_id
 FROM Employees
 WHERE salary < 30000

@@ -1,4 +1,6 @@
 // potd: 2021-04-02, 2022-05-23, 2025-11-11 (3x)
+// lists: dynamic-programming
+// meta: difficulty=medium, ac=54.1%, tags=array, string, dynamic-programming, knapsack-problem, 0-1-knapsack
 #include <bits/stdc++.h>
 using namespace std;
 

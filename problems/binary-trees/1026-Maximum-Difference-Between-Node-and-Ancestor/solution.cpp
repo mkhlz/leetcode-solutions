@@ -1,4 +1,5 @@
 // potd: 2020-11-09, 2021-12-31, 2022-12-09, 2024-01-11 (4x)
+// meta: difficulty=medium, ac=78.3%, tags=tree, depth-first-search, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

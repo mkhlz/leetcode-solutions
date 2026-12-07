@@ -1,4 +1,6 @@
 // potd: 2020-11-07, 2023-07-17 (2x)
+// lists: programming-skills
+// meta: difficulty=medium, ac=63.0%, tags=linked-list, math, stack
 #include <bits/stdc++.h>
 using namespace std;
 

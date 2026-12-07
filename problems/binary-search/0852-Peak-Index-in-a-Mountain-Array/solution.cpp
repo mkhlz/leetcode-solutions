@@ -1,4 +1,6 @@
 // potd: 2023-07-25
+// lists: binary-search
+// meta: difficulty=medium, ac=66.6%, tags=array, binary-search, ternary-search
 #include <bits/stdc++.h>
 using namespace std;
 

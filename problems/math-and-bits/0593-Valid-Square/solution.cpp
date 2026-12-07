@@ -1,4 +1,5 @@
 // potd: 2020-11-11
+// meta: difficulty=medium, ac=45.8%, tags=math, geometry
 #include <bits/stdc++.h>
 using namespace std;
 

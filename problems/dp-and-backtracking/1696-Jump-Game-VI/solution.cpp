@@ -1,4 +1,5 @@
 // potd: 2021-06-09, 2022-07-09 (2x)
+// meta: difficulty=medium, ac=46.7%, tags=array, dynamic-programming, queue, heap-priority-queue, monotonic-queue
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2020-07-05, 2024-08-18 (2x)
+// meta: difficulty=medium, ac=49.9%, tags=hash-table, math, dynamic-programming, heap-priority-queue
 #include <bits/stdc++.h>
 using namespace std;
 

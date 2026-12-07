@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=easy, ac=78.6%, tags=database
 SELECT
     sell_date,
     COUNT(DISTINCT product) AS num_sold,

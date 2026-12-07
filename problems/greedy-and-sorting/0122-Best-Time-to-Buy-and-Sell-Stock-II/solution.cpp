@@ -1,4 +1,6 @@
 // potd: 2020-04-05, 2021-11-10 (2x)
+// lists: top-interview-150
+// meta: difficulty=medium, ac=71.9%, tags=array, dynamic-programming, greedy
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

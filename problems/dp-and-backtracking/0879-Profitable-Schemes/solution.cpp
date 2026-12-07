@@ -1,4 +1,5 @@
 // potd: 2023-04-21
+// meta: difficulty=hard, ac=48.8%, tags=array, dynamic-programming, knapsack-problem, 0-1-knapsack
 #include <bits/stdc++.h>
 using namespace std;
 

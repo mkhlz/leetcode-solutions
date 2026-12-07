@@ -1,4 +1,5 @@
 // potd: 2024-06-29
+// meta: difficulty=medium, ac=62.4%, tags=depth-first-search, breadth-first-search, graph, topological-sort, directed-acyclic-graph
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,4 @@
+// meta: difficulty=hard, ac=26.7%, tags=array, binary-search, dynamic-programming, binary-indexed-tree, segment-tree
 #include <bits/stdc++.h>
 using namespace std;
 

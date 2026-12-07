@@ -1,4 +1,6 @@
 // potd: 2021-04-08, 2022-05-09, 2023-08-03 (3x)
+// lists: top-interview-150, leetcode-75, top-100-liked
+// meta: difficulty=medium, ac=67.2%, tags=hash-table, string, backtracking
 #include <bits/stdc++.h>
 using namespace std;
 

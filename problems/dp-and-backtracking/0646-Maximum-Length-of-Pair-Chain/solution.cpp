@@ -1,4 +1,6 @@
 // potd: 2023-08-26
+// lists: dynamic-programming
+// meta: difficulty=medium, ac=62.4%, tags=array, dynamic-programming, greedy, sorting, longest-increasing-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2021-11-30, 2024-04-13, 2026-01-11 (3x)
+// meta: difficulty=hard, ac=60.3%, tags=array, dynamic-programming, stack, matrix, monotonic-stack
 #include <bits/stdc++.h>
 using namespace std;
 

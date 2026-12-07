@@ -1,4 +1,5 @@
 // potd: 2025-09-29
+// meta: difficulty=medium, ac=67.8%, tags=array, dynamic-programming, triangulation, polygons
 #include <bits/stdc++.h>
 using namespace std;
 

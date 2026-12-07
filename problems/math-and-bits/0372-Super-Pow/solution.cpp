@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=38.2%, tags=math, divide-and-conquer, eulers-totient-function, eulers-theorem
 #include <bits/stdc++.h>
 using namespace std;
 

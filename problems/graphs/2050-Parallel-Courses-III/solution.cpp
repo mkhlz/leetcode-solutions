@@ -1,4 +1,5 @@
 // potd: 2023-10-18
+// meta: difficulty=hard, ac=66.8%, tags=array, dynamic-programming, graph, topological-sort, directed-acyclic-graph
 #include <bits/stdc++.h>
 using namespace std;
 

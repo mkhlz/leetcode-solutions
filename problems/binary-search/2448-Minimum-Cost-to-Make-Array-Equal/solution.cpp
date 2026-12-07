@@ -1,4 +1,5 @@
 // potd: 2023-06-21
+// meta: difficulty=hard, ac=47.0%, tags=array, binary-search, greedy, sorting, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 using ll = long long;

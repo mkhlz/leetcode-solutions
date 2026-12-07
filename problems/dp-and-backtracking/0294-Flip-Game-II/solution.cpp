@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=52.4%, tags=math, dynamic-programming, backtracking, memoization, minimax-algorithm, game-theory, sprague-grundy-theorem, impartial-game
 #include <bits/stdc++.h>
 using namespace std;
 

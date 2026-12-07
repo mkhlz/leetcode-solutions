@@ -1,4 +1,6 @@
 // potd: 2020-06-17, 2021-11-01 (2x)
+// lists: top-interview-150
+// meta: difficulty=medium, ac=46.7%, tags=array, depth-first-search, breadth-first-search, union-find, matrix
 #include <bits/stdc++.h>
 using namespace std;
 

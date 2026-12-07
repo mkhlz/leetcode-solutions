@@ -1,4 +1,5 @@
 // potd: 2023-11-06
+// meta: difficulty=medium, ac=67.6%, tags=design, heap-priority-queue
 #include <bits/stdc++.h>
 using namespace std;
 class SeatManager {

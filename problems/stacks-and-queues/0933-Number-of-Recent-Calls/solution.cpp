@@ -1,4 +1,6 @@
 // potd: 2020-10-01
+// lists: leetcode-75
+// meta: difficulty=easy, ac=79.3%, tags=design, queue, data-stream
 #include <bits/stdc++.h>
 using namespace std;
 

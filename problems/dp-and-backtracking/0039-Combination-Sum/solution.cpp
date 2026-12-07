@@ -1,4 +1,6 @@
 // potd: 2020-10-02, 2022-02-17 (2x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=medium, ac=77.4%, tags=array, backtracking
 #include <bits/stdc++.h>
 using namespace std;
 

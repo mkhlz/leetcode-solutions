@@ -1,4 +1,5 @@
 // potd: 2024-10-20
+// meta: difficulty=hard, ac=69.9%, tags=string, stack, recursion
 #include <bits/stdc++.h>
 using namespace std;
 

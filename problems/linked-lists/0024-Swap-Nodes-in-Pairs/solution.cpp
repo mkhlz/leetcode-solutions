@@ -1,4 +1,6 @@
 // potd: 2020-12-24, 2022-02-16, 2023-05-16 (3x)
+// lists: top-100-liked
+// meta: difficulty=medium, ac=70.6%, tags=linked-list, recursion
 
 // Definition for singly-linked list.
 struct ListNode

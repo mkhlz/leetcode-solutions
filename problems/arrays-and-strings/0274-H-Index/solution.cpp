@@ -1,4 +1,6 @@
 // potd: 2020-08-11
+// lists: top-interview-150
+// meta: difficulty=medium, ac=42.1%, tags=array, sorting, counting-sort
 #include <bits/stdc++.h>
 using namespace std;
 

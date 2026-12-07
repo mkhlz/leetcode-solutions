@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=50.0%, tags=array, dynamic-programming, queue, heap-priority-queue, monotonic-queue
 #include <bits/stdc++.h>
 using namespace std;
 

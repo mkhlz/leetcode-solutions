@@ -1,4 +1,5 @@
 // potd: 2023-03-22, 2026-07-04 (2x)
+// meta: difficulty=medium, ac=66.3%, tags=depth-first-search, breadth-first-search, union-find, graph
 #include <bits/stdc++.h>
 using namespace std;
 

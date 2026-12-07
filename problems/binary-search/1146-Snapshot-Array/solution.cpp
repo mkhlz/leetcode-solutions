@@ -1,4 +1,6 @@
 // potd: 2023-06-11
+// lists: binary-search
+// meta: difficulty=medium, ac=36.8%, tags=array, hash-table, binary-search, design, persistent-data-structure
 #include <bits/stdc++.h>
 using namespace std;
 

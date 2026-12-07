@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=41.9%, tags=string, sliding-window
 #include <bits/stdc++.h>
 using namespace std;
 

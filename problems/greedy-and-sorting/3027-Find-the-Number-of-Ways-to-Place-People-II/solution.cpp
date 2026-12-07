@@ -1,4 +1,5 @@
 // potd: 2025-09-03
+// meta: difficulty=hard, ac=64.2%, tags=array, math, geometry, sorting, enumeration
 #include <bits/stdc++.h>
 using namespace std;
 

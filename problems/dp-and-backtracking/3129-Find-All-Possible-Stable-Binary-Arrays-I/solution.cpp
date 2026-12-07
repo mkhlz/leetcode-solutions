@@ -1,4 +1,5 @@
 // potd: 2026-03-09
+// meta: difficulty=medium, ac=53.4%, tags=dynamic-programming, prefix-sum
 #include <bits/stdc++.h>
 using namespace std;
 

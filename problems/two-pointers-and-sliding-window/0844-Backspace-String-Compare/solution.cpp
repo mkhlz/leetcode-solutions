@@ -1,4 +1,5 @@
 // potd: 2020-04-09, 2022-05-01, 2023-10-19 (3x)
+// meta: difficulty=easy, ac=50.4%, tags=two-pointers, string, stack, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,6 @@
 // potd: 2022-10-14, 2026-06-15 (2x)
+// lists: leetcode-75
+// meta: difficulty=medium, ac=60.9%, tags=linked-list, two-pointers
 #include <bits/stdc++.h>
 using namespace std;
 

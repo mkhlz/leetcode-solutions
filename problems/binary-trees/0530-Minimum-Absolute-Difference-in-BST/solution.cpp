@@ -1,4 +1,6 @@
 // potd: 2023-06-14
+// lists: top-interview-150
+// meta: difficulty=easy, ac=59.9%, tags=tree, depth-first-search, breadth-first-search, binary-search-tree, binary-tree
 #include <bits/stdc++.h>
 using namespace std;
 

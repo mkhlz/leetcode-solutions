@@ -1,3 +1,4 @@
+-- meta: difficulty=medium, ac=51.8%, tags=database
 WITH ranked AS (
     SELECT
         student_id,

@@ -1,4 +1,5 @@
 // potd: 2023-03-18
+// meta: difficulty=medium, ac=78.6%, tags=array, linked-list, stack, design, doubly-linked-list, data-stream
 #include <bits/stdc++.h>
 using namespace std;
 

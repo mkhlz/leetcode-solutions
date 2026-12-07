@@ -1,4 +1,5 @@
 # potd: 2021-05-10
+# meta: difficulty=medium, ac=35.8%, tags=array, math, enumeration, number-theory, primality-test, sieve-theory, prime-number-sieve
 from sympy import primerange  # imports a function to generate primes in a range
 
 def countPrimes(n: int) -> int:

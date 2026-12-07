@@ -1,4 +1,6 @@
 // potd: 2023-05-04
+// lists: leetcode-75
+// meta: difficulty=medium, ac=50.9%, tags=string, greedy, queue
 #include <bits/stdc++.h>
 using namespace std;
 

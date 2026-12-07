@@ -1,4 +1,6 @@
 // potd: 2022-06-09
+// lists: top-interview-150
+// meta: difficulty=medium, ac=66.2%, tags=array, two-pointers, binary-search
 #include <bits/stdc++.h>
 using namespace std;
 

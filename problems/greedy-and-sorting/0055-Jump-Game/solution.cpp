@@ -1,4 +1,6 @@
 // potd: 2020-04-25, 2021-10-03, 2022-12-26 (3x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=medium, ac=41.8%, tags=array, dynamic-programming, greedy
 #include <bits/stdc++.h>
 using namespace std;
 

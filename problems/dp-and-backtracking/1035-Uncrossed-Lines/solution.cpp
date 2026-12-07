@@ -1,4 +1,6 @@
 // potd: 2020-05-25, 2023-05-11 (2x)
+// lists: dynamic-programming
+// meta: difficulty=medium, ac=65.8%, tags=array, dynamic-programming, longest-common-subsequence
 #include <bits/stdc++.h>
 using namespace std;
 

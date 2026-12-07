@@ -1,4 +1,6 @@
 // potd: 2023-03-24
+// lists: leetcode-75, graph-theory
+// meta: difficulty=medium, ac=66.3%, tags=depth-first-search, breadth-first-search, graph
 #include <bits/stdc++.h>
 using namespace std;
 

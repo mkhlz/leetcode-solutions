@@ -1,4 +1,5 @@
 // potd: 2024-05-23
+// meta: difficulty=medium, ac=50.6%, tags=array, hash-table, math, dynamic-programming, backtracking, sorting, combinatorics
 #include <bits/stdc++.h>
 using namespace std;
 

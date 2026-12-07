@@ -1,4 +1,5 @@
 // potd: 2021-06-04, 2024-04-22 (2x)
+// meta: difficulty=medium, ac=61.7%, tags=array, hash-table, string, breadth-first-search, bidirectional-search
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2023-01-29
+// meta: difficulty=hard, ac=50.8%, tags=hash-table, linked-list, design, doubly-linked-list
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,4 +1,5 @@
 // potd: 2025-03-23
+// meta: difficulty=medium, ac=37.9%, tags=dynamic-programming, graph, topological-sort, shortest-path, dijkstra
 #include <bits/stdc++.h>
 using namespace std;
 

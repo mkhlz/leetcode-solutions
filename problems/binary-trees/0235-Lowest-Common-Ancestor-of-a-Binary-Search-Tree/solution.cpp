@@ -1,4 +1,5 @@
 // potd: 2021-07-19, 2022-08-12 (2x)
+// meta: difficulty=medium, ac=71.7%, tags=tree, depth-first-search, binary-search-tree, binary-tree, binary-lifting, lowest-common-ancestor
 #include <bits/stdc++.h>
 using namespace std;
 

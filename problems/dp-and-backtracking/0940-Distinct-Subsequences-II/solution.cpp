@@ -1,4 +1,5 @@
 // potd: 2026-09-07
+// meta: difficulty=hard, ac=56.7%, tags=string, dynamic-programming
 #include <bits/stdc++.h>
 using namespace std;
 

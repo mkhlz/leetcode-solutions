@@ -1,4 +1,5 @@
 // potd: 2024-07-14
+// meta: difficulty=hard, ac=65.3%, tags=hash-table, string, stack, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

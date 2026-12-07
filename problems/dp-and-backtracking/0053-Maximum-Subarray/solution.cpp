@@ -1,4 +1,6 @@
 // potd: 2020-04-03, 2021-11-25 (2x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=medium, ac=54.1%, tags=array, divide-and-conquer, dynamic-programming
 #include <bits/stdc++.h>
 using namespace std;
 

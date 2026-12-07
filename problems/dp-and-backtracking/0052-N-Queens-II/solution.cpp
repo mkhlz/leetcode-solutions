@@ -1,4 +1,6 @@
 // potd: 2021-05-29, 2022-06-05 (2x)
+// lists: top-interview-150
+// meta: difficulty=hard, ac=79.7%, tags=backtracking, algorithm-x
 #include <bits/stdc++.h>
 using namespace std;
 

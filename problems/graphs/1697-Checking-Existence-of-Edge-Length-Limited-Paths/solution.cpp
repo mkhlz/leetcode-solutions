@@ -1,4 +1,5 @@
 // potd: 2023-04-29
+// meta: difficulty=hard, ac=63.8%, tags=array, two-pointers, union-find, graph, sorting
 #include <bits/stdc++.h>
 using namespace std;
 

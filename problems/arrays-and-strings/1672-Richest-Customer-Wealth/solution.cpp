@@ -1,4 +1,6 @@
 // potd: 2022-01-31
+// lists: programming-skills
+// meta: difficulty=easy, ac=88.9%, tags=array, matrix
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

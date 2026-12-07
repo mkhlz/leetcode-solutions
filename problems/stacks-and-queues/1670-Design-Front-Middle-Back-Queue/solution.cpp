@@ -1,3 +1,4 @@
+// meta: difficulty=medium, ac=59.2%, tags=array, linked-list, design, queue, doubly-linked-list, data-stream
 #include <bits/stdc++.h>
 using namespace std;
 class FrontMiddleBackQueue {

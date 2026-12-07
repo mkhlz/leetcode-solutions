@@ -1,3 +1,5 @@
+-- lists: top-sql-50
+-- meta: difficulty=medium, ac=60.6%, tags=database
 SELECT
     visited_on,
     amount,

@@ -1,4 +1,6 @@
 // potd: 2023-01-08
+// lists: top-interview-150
+// meta: difficulty=hard, ac=31.8%, tags=array, hash-table, math, geometry, euclidean-algorithm, greatest-common-divisor
 #include <bits/stdc++.h>
 using namespace std;
 

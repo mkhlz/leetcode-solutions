@@ -1,4 +1,6 @@
 // potd: 2021-04-18, 2022-09-28, 2024-03-03 (3x)
+// lists: top-interview-150, top-100-liked
+// meta: difficulty=medium, ac=53.1%, tags=linked-list, two-pointers
 #include <bits/stdc++.h>
 using namespace std;
 

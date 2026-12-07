@@ -1,4 +1,5 @@
 // potd: 2025-09-16
+// meta: difficulty=hard, ac=57.6%, tags=array, math, stack, number-theory, least-common-multiple, greatest-common-divisor
 #include <bits/stdc++.h>
 using namespace std;
 

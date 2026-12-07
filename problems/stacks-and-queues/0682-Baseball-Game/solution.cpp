@@ -1,4 +1,6 @@
 // potd: 2022-04-10
+// lists: programming-skills
+// meta: difficulty=easy, ac=81.4%, tags=array, stack, simulation
 #include <bits/stdc++.h>
 using namespace std;
 

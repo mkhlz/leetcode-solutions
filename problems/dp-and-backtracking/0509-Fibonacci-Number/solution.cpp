@@ -1,4 +1,6 @@
 // potd: 2021-04-15, 2022-07-06 (2x)
+// lists: dynamic-programming
+// meta: difficulty=easy, ac=74.8%, tags=math, dynamic-programming, recursion, memoization
 #include <bits/stdc++.h>
 using namespace std;
 

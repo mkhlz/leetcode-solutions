@@ -1,0 +1,23 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+struct TreeNode { int val; TreeNode *left, *right; TreeNode(int x) : val(x), left(nullptr), right(nullptr) {} };
+
+class Solution {
+public:
+    bool isCompleteTree(TreeNode* root) {
+        queue<TreeNode*> q;
+        q.push(root);
+        bool seenNull = false;
+        while (!q.empty()) {
+            TreeNode* u = q.front(); q.pop();
+            if (!u) seenNull = true;
+            else {
+                if (seenNull) return false;
+                q.push(u->left);
+                q.push(u->right);
+            }
+        }
+        return true;
+    }
+};

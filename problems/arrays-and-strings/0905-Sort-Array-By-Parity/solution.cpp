@@ -1,0 +1,15 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    vector<int> sortArrayByParity(vector<int>& nums) {
+        int l = 0, r = (int)nums.size() - 1;
+        while (l < r) {
+            if ((nums[l] & 1) > (nums[r] & 1)) swap(nums[l], nums[r]);
+            if ((nums[l] & 1) == 0) ++l;
+            if ((nums[r] & 1) == 1) --r;
+        }
+        return nums;
+    }
+};

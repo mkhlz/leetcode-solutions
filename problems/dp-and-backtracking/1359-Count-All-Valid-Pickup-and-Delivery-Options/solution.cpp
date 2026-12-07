@@ -1,0 +1,16 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+using ll = long long;
+
+class Solution {
+public:
+    int countOrders(int n) {
+        const ll MOD = 1e9 + 7;
+        ll ans = 1;
+        for (int i = 2; i <= n; ++i) {
+            ans = ans * i % MOD * (2 * i - 1) % MOD;
+        }
+        return ans;
+    }
+};

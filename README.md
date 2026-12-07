@@ -1,6 +1,6 @@
 # LeetCode & Competitive Programming Hub
 
-A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use **C++ templates**, and **CP cheatsheets** to help solve problems faster.
+A clean, topic-organized collection of **1005 LeetCode solutions**, ready-to-use **C++ templates**, and **CP cheatsheets** to help solve problems faster.
 
 ## CP Toolkit & Cheatsheets
 
@@ -21,25 +21,25 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 
 | Topic | Problems | Folder |
 | --- | :---: | --- |
-| Arrays & Strings | 119 | [`problems/arrays-and-strings/`](problems/arrays-and-strings) |
-| Two Pointers & Sliding Window | 59 | [`problems/two-pointers-and-sliding-window/`](problems/two-pointers-and-sliding-window) |
-| Binary Search | 61 | [`problems/binary-search/`](problems/binary-search) |
-| Linked Lists | 49 | [`problems/linked-lists/`](problems/linked-lists) |
-| Stacks, Queues & Heaps | 65 | [`problems/stacks-and-queues/`](problems/stacks-and-queues) |
-| Binary Trees & DFS | 80 | [`problems/binary-trees/`](problems/binary-trees) |
-| Graphs | 75 | [`problems/graphs/`](problems/graphs) |
-| Dynamic Programming & Backtracking | 142 | [`problems/dp-and-backtracking/`](problems/dp-and-backtracking) |
-| Greedy & Intervals | 59 | [`problems/greedy-and-sorting/`](problems/greedy-and-sorting) |
-| Math & Bit Manipulation | 73 | [`problems/math-and-bits/`](problems/math-and-bits) |
+| Arrays & Strings | 139 | [`problems/arrays-and-strings/`](problems/arrays-and-strings) |
+| Two Pointers & Sliding Window | 69 | [`problems/two-pointers-and-sliding-window/`](problems/two-pointers-and-sliding-window) |
+| Binary Search | 71 | [`problems/binary-search/`](problems/binary-search) |
+| Linked Lists | 54 | [`problems/linked-lists/`](problems/linked-lists) |
+| Stacks, Queues & Heaps | 80 | [`problems/stacks-and-queues/`](problems/stacks-and-queues) |
+| Binary Trees & DFS | 95 | [`problems/binary-trees/`](problems/binary-trees) |
+| Graphs | 90 | [`problems/graphs/`](problems/graphs) |
+| Dynamic Programming & Backtracking | 172 | [`problems/dp-and-backtracking/`](problems/dp-and-backtracking) |
+| Greedy & Intervals | 69 | [`problems/greedy-and-sorting/`](problems/greedy-and-sorting) |
+| Math & Bit Manipulation | 83 | [`problems/math-and-bits/`](problems/math-and-bits) |
 | Design | 35 | [`problems/design/`](problems/design) |
-| SQL | 38 | [`problems/sql/`](problems/sql) |
+| SQL | 48 | [`problems/sql/`](problems/sql) |
 
-**Total:** 855 problems (215 Easy, 533 Medium, 107 Hard).
+**Total:** 1005 problems (264 Easy, 613 Medium, 128 Hard).
 
 ## Problem Index
 
 <details>
-<summary>Arrays & Strings (119)</summary>
+<summary>Arrays & Strings (139)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -147,10 +147,30 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 867 | [Transpose Matrix](problems/arrays-and-strings/0867-Transpose-Matrix) | Easy | [C++](problems/arrays-and-strings/0867-Transpose-Matrix/solution.cpp) |
 | 896 | [Monotonic Array](problems/arrays-and-strings/0896-Monotonic-Array) | Easy | [C++](problems/arrays-and-strings/0896-Monotonic-Array/solution.cpp) |
 | 905 | [Sort Array By Parity](problems/arrays-and-strings/0905-Sort-Array-By-Parity) | Easy | [C++](problems/arrays-and-strings/0905-Sort-Array-By-Parity/solution.cpp) |
+| 929 | [Unique Email Addresses](problems/arrays-and-strings/0929-Unique-Email-Addresses) | Easy | [C++](problems/arrays-and-strings/0929-Unique-Email-Addresses/solution.cpp) |
+| 941 | [Valid Mountain Array](problems/arrays-and-strings/0941-Valid-Mountain-Array) | Easy | [C++](problems/arrays-and-strings/0941-Valid-Mountain-Array/solution.cpp) |
+| 953 | [Verifying an Alien Dictionary](problems/arrays-and-strings/0953-Verifying-an-Alien-Dictionary) | Easy | [C++](problems/arrays-and-strings/0953-Verifying-an-Alien-Dictionary/solution.cpp) |
 | 966 | [Vowel Spellchecker](problems/arrays-and-strings/0966-Vowel-Spellchecker) | Medium | [C++](problems/arrays-and-strings/0966-Vowel-Spellchecker/solution.cpp), [Notes](problems/arrays-and-strings/0966-Vowel-Spellchecker/readme.md) |
 | 974 | [Subarray Sums Divisible by K](problems/arrays-and-strings/0974-Subarray-Sums-Divisible-by-K) | Medium | [C++](problems/arrays-and-strings/0974-Subarray-Sums-Divisible-by-K/solution.cpp) |
+| 985 | [Sum of Even Numbers After Queries](problems/arrays-and-strings/0985-Sum-of-Even-Numbers-After-Queries) | Medium | [C++](problems/arrays-and-strings/0985-Sum-of-Even-Numbers-After-Queries/solution.cpp) |
+| 989 | [Add to Array Form of Integer](problems/arrays-and-strings/0989-Add-to-Array-Form-of-Integer) | Easy | [C++](problems/arrays-and-strings/0989-Add-to-Array-Form-of-Integer/solution.cpp) |
+| 1002 | [Find Common Characters](problems/arrays-and-strings/1002-Find-Common-Characters) | Easy | [C++](problems/arrays-and-strings/1002-Find-Common-Characters/solution.cpp) |
+| 1013 | [Partition Array Into Three Parts With Equal Sum](problems/arrays-and-strings/1013-Partition-Array-Into-Three-Parts-With-Equal-Sum) | Easy | [C++](problems/arrays-and-strings/1013-Partition-Array-Into-Three-Parts-With-Equal-Sum/solution.cpp) |
+| 1089 | [Duplicate Zeros](problems/arrays-and-strings/1089-Duplicate-Zeros) | Easy | [C++](problems/arrays-and-strings/1089-Duplicate-Zeros/solution.cpp) |
+| 1122 | [Relative Sort Array](problems/arrays-and-strings/1122-Relative-Sort-Array) | Easy | [C++](problems/arrays-and-strings/1122-Relative-Sort-Array/solution.cpp) |
+| 1128 | [Number of Equivalent Domino Pairs](problems/arrays-and-strings/1128-Number-of-Equivalent-Domino-Pairs) | Easy | [C++](problems/arrays-and-strings/1128-Number-of-Equivalent-Domino-Pairs/solution.cpp) |
+| 1160 | [Find Words That Can Be Formed by Characters](problems/arrays-and-strings/1160-Find-Words-That-Can-Be-Formed-by-Characters) | Easy | [C++](problems/arrays-and-strings/1160-Find-Words-That-Can-Be-Formed-by-Characters/solution.cpp) |
+| 1184 | [Distance Between Bus Stops](problems/arrays-and-strings/1184-Distance-Between-Bus-Stops) | Easy | [C++](problems/arrays-and-strings/1184-Distance-Between-Bus-Stops/solution.cpp) |
+| 1200 | [Minimum Absolute Difference](problems/arrays-and-strings/1200-Minimum-Absolute-Difference) | Easy | [C++](problems/arrays-and-strings/1200-Minimum-Absolute-Difference/solution.cpp) |
 | 1207 | [Unique Number of Occurrences](problems/arrays-and-strings/1207-Unique-Number-of-Occurrences) | Easy | [C++](problems/arrays-and-strings/1207-Unique-Number-of-Occurrences/solution.cpp) |
+| 1260 | [Shift 2D Grid](problems/arrays-and-strings/1260-Shift-2D-Grid) | Easy | [C++](problems/arrays-and-strings/1260-Shift-2D-Grid/solution.cpp) |
+| 1287 | [Element Appearing More Than 25 In Sorted Array](problems/arrays-and-strings/1287-Element-Appearing-More-Than-25-In-Sorted-Array) | Easy | [C++](problems/arrays-and-strings/1287-Element-Appearing-More-Than-25-In-Sorted-Array/solution.cpp) |
 | 1295 | [Find Numbers with Even Number of Digits](problems/arrays-and-strings/1295-Find-Numbers-with-Even-Number-of-Digits) | Easy | [C++](problems/arrays-and-strings/1295-Find-Numbers-with-Even-Number-of-Digits/solution.cpp) |
+| 1304 | [Find N Unique Integers Sum up to Zero](problems/arrays-and-strings/1304-Find-N-Unique-Integers-Sum-up-to-Zero) | Easy | [C++](problems/arrays-and-strings/1304-Find-N-Unique-Integers-Sum-up-to-Zero/solution.cpp) |
+| 1313 | [Decompress Run Length Encoded List](problems/arrays-and-strings/1313-Decompress-Run-Length-Encoded-List) | Easy | [C++](problems/arrays-and-strings/1313-Decompress-Run-Length-Encoded-List/solution.cpp) |
+| 1331 | [Rank Transform of an Array](problems/arrays-and-strings/1331-Rank-Transform-of-an-Array) | Easy | [C++](problems/arrays-and-strings/1331-Rank-Transform-of-an-Array/solution.cpp) |
+| 1346 | [Check If N and Its Double Exist](problems/arrays-and-strings/1346-Check-If-N-and-Its-Double-Exist) | Easy | [C++](problems/arrays-and-strings/1346-Check-If-N-and-Its-Double-Exist/solution.cpp) |
+| 1365 | [How Many Numbers Are Smaller Than the Current Number](problems/arrays-and-strings/1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number) | Easy | [C++](problems/arrays-and-strings/1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number/solution.cpp) |
 | 1480 | [Running Sum of 1d Array](problems/arrays-and-strings/1480-Running-Sum-of-1d-Array) | Easy | [C++](problems/arrays-and-strings/1480-Running-Sum-of-1d-Array/solution.cpp) |
 | 1657 | [Determine if Two Strings Are Close](problems/arrays-and-strings/1657-Determine-if-Two-Strings-Are-Close) | Medium | [C++](problems/arrays-and-strings/1657-Determine-if-Two-Strings-Are-Close/solution.cpp) |
 | 1672 | [Richest Customer Wealth](problems/arrays-and-strings/1672-Richest-Customer-Wealth) | Easy | [C++](problems/arrays-and-strings/1672-Richest-Customer-Wealth/solution.cpp) |
@@ -166,7 +186,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 </details>
 
 <details>
-<summary>Two Pointers & Sliding Window (59)</summary>
+<summary>Two Pointers & Sliding Window (69)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -226,14 +246,24 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1234 | [Replace the Substring for Balanced String](problems/two-pointers-and-sliding-window/1234-Replace-the-Substring-for-Balanced-String) | Medium | [C++](problems/two-pointers-and-sliding-window/1234-Replace-the-Substring-for-Balanced-String/solution.cpp) |
 | 1248 | [Count Number of Nice Subarrays](problems/two-pointers-and-sliding-window/1248-Count-Number-of-Nice-Subarrays) | Medium | [C++](problems/two-pointers-and-sliding-window/1248-Count-Number-of-Nice-Subarrays/solution.cpp) |
 | 1358 | [Number of Substrings Containing All Three Characters](problems/two-pointers-and-sliding-window/1358-Number-of-Substrings-Containing-All-Three-Characters) | Medium | [C++](problems/two-pointers-and-sliding-window/1358-Number-of-Substrings-Containing-All-Three-Characters/solution.cpp) |
+| 1423 | [Maximum Points You Can Obtain from Cards](problems/two-pointers-and-sliding-window/1423-Maximum-Points-You-Can-Obtain-from-Cards) | Medium | [C++](problems/two-pointers-and-sliding-window/1423-Maximum-Points-You-Can-Obtain-from-Cards/solution.cpp) |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](problems/two-pointers-and-sliding-window/1456-Maximum-Number-of-Vowels-in-a-Substring-of-Given-Length) | Medium | [C++](problems/two-pointers-and-sliding-window/1456-Maximum-Number-of-Vowels-in-a-Substring-of-Given-Length/solution.cpp) |
 | 1493 | [Longest Subarray of 1s After Deleting One Element](problems/two-pointers-and-sliding-window/1493-Longest-Subarray-of-1s-After-Deleting-One-Element) | Medium | [C++](problems/two-pointers-and-sliding-window/1493-Longest-Subarray-of-1s-After-Deleting-One-Element/solution.cpp) |
+| 1498 | [Number of Subsequences That Satisfy the Given Sum Condition](problems/two-pointers-and-sliding-window/1498-Number-of-Subsequences-That-Satisfy-the-Given-Sum-Condition) | Medium | [C++](problems/two-pointers-and-sliding-window/1498-Number-of-Subsequences-That-Satisfy-the-Given-Sum-Condition/solution.cpp) |
+| 1574 | [Shortest Subarray to be Removed to Make Array Sorted](problems/two-pointers-and-sliding-window/1574-Shortest-Subarray-to-be-Removed-to-Make-Array-Sorted) | Medium | [C++](problems/two-pointers-and-sliding-window/1574-Shortest-Subarray-to-be-Removed-to-Make-Array-Sorted/solution.cpp) |
+| 1658 | [Minimum Operations to Reduce X to Zero](problems/two-pointers-and-sliding-window/1658-Minimum-Operations-to-Reduce-X-to-Zero) | Medium | [C++](problems/two-pointers-and-sliding-window/1658-Minimum-Operations-to-Reduce-X-to-Zero/solution.cpp) |
 | 1679 | [Max Number of K Sum Pairs](problems/two-pointers-and-sliding-window/1679-Max-Number-of-K-Sum-Pairs) | Medium | [C++ (2)](problems/two-pointers-and-sliding-window/1679-Max-Number-of-K-Sum-Pairs) |
+| 1695 | [Maximum Erasure Value](problems/two-pointers-and-sliding-window/1695-Maximum-Erasure-Value) | Medium | [C++](problems/two-pointers-and-sliding-window/1695-Maximum-Erasure-Value/solution.cpp) |
+| 1750 | [Minimum Length of String After Deleting Similar Ends](problems/two-pointers-and-sliding-window/1750-Minimum-Length-of-String-After-Deleting-Similar-Ends) | Medium | [C++](problems/two-pointers-and-sliding-window/1750-Minimum-Length-of-String-After-Deleting-Similar-Ends/solution.cpp) |
+| 1838 | [Frequency of the Most Frequent Element](problems/two-pointers-and-sliding-window/1838-Frequency-of-the-Most-Frequent-Element) | Medium | [C++](problems/two-pointers-and-sliding-window/1838-Frequency-of-the-Most-Frequent-Element/solution.cpp) |
+| 2024 | [Maximize the Confusion of an Exam](problems/two-pointers-and-sliding-window/2024-Maximize-the-Confusion-of-an-Exam) | Medium | [C++](problems/two-pointers-and-sliding-window/2024-Maximize-the-Confusion-of-an-Exam/solution.cpp) |
+| 2090 | [K Radius Subarray Averages](problems/two-pointers-and-sliding-window/2090-K-Radius-Subarray-Averages) | Medium | [C++](problems/two-pointers-and-sliding-window/2090-K-Radius-Subarray-Averages/solution.cpp) |
+| 2461 | [Maximum Sum of Distinct Subarrays With Length K](problems/two-pointers-and-sliding-window/2461-Maximum-Sum-of-Distinct-Subarrays-With-Length-K) | Medium | [C++](problems/two-pointers-and-sliding-window/2461-Maximum-Sum-of-Distinct-Subarrays-With-Length-K/solution.cpp) |
 
 </details>
 
 <details>
-<summary>Binary Search (61)</summary>
+<summary>Binary Search (71)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -260,6 +290,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 540 | [Single Element in a Sorted Array](problems/binary-search/0540-Single-Element-in-a-Sorted-Array) | Medium | [C++](problems/binary-search/0540-Single-Element-in-a-Sorted-Array/solution.cpp) |
 | 658 | [Find K Closest Elements](problems/binary-search/0658-Find-K-Closest-Elements) | Medium | [C++](problems/binary-search/0658-Find-K-Closest-Elements/solution.cpp) |
 | 668 | [Kth Smallest Number in Multiplication Table](problems/binary-search/0668-Kth-Smallest-Number-in-Multiplication-Table) | Hard | [C++](problems/binary-search/0668-Kth-Smallest-Number-in-Multiplication-Table/solution.cpp) |
+| 702 | [Search in a Sorted Array of Unknown Size](problems/binary-search/0702-Search-in-a-Sorted-Array-of-Unknown-Size) | Medium | [C++](problems/binary-search/0702-Search-in-a-Sorted-Array-of-Unknown-Size/solution.cpp) |
 | 704 | [Binary Search](problems/binary-search/0704-Binary-Search) | Easy | [C++](problems/binary-search/0704-Binary-Search/solution.cpp) |
 | 719 | [Find K th Smallest Pair Distance](problems/binary-search/0719-Find-K-th-Smallest-Pair-Distance) | Hard | [C++](problems/binary-search/0719-Find-K-th-Smallest-Pair-Distance/solution.cpp) |
 | 744 | [Find Smallest Letter Greater Than Target](problems/binary-search/0744-Find-Smallest-Letter-Greater-Than-Target) | Easy | [C++](problems/binary-search/0744-Find-Smallest-Letter-Greater-Than-Target/solution.cpp) |
@@ -272,37 +303,46 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 981 | [Time Based Key Value Store](problems/binary-search/0981-Time-Based-Key-Value-Store) | Medium | [C++](problems/binary-search/0981-Time-Based-Key-Value-Store/solution.cpp) |
 | 1011 | [Capacity To Ship Packages Within D Days](problems/binary-search/1011-Capacity-To-Ship-Packages-Within-D-Days) | Medium | [C++](problems/binary-search/1011-Capacity-To-Ship-Packages-Within-D-Days/solution.cpp) |
 | 1060 | [Missing Element in Sorted Array](problems/binary-search/1060-Missing-Element-in-Sorted-Array) | Medium | [C++](problems/binary-search/1060-Missing-Element-in-Sorted-Array/solution.cpp) |
+| 1064 | [Fixed Point](problems/binary-search/1064-Fixed-Point) | Easy | [C++](problems/binary-search/1064-Fixed-Point/solution.cpp) |
 | 1095 | [Find in Mountain Array](problems/binary-search/1095-Find-in-Mountain-Array) | Hard | [C++](problems/binary-search/1095-Find-in-Mountain-Array/solution.cpp) |
 | 1146 | [Snapshot Array](problems/binary-search/1146-Snapshot-Array) | Medium | [C++](problems/binary-search/1146-Snapshot-Array/solution.cpp) |
 | 1150 | [Check If a Number Is Majority Element in a Sorted Array](problems/binary-search/1150-Check-If-a-Number-Is-Majority-Element-in-a-Sorted-Array) | Easy | [C++](problems/binary-search/1150-Check-If-a-Number-Is-Majority-Element-in-a-Sorted-Array/solution.cpp) |
 | 1201 | [Ugly Number III](problems/binary-search/1201-Ugly-Number-III) | Medium | [C++](problems/binary-search/1201-Ugly-Number-III/solution.cpp) |
+| 1213 | [Intersection of Three Sorted Arrays](problems/binary-search/1213-Intersection-of-Three-Sorted-Arrays) | Easy | [C++](problems/binary-search/1213-Intersection-of-Three-Sorted-Arrays/solution.cpp) |
 | 1231 | [Divide Chocolate](problems/binary-search/1231-Divide-Chocolate) | Hard | [C++](problems/binary-search/1231-Divide-Chocolate/solution.cpp) |
 | 1283 | [Find the Smallest Divisor Given a Threshold](problems/binary-search/1283-Find-the-Smallest-Divisor-Given-a-Threshold) | Medium | [C++](problems/binary-search/1283-Find-the-Smallest-Divisor-Given-a-Threshold/solution.cpp) |
 | 1300 | [Sum of Mutated Array Closest to Target](problems/binary-search/1300-Sum-of-Mutated-Array-Closest-to-Target) | Medium | [C++](problems/binary-search/1300-Sum-of-Mutated-Array-Closest-to-Target/solution.cpp) |
+| 1337 | [The K Weakest Rows in a Matrix](problems/binary-search/1337-The-K-Weakest-Rows-in-a-Matrix) | Easy | [C++](problems/binary-search/1337-The-K-Weakest-Rows-in-a-Matrix/solution.cpp) |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](problems/binary-search/1351-Count-Negative-Numbers-in-a-Sorted-Matrix) | Easy | [C++](problems/binary-search/1351-Count-Negative-Numbers-in-a-Sorted-Matrix/solution.cpp) |
+| 1385 | [Find the Distance Value Between Two Arrays](problems/binary-search/1385-Find-the-Distance-Value-Between-Two-Arrays) | Easy | [C++](problems/binary-search/1385-Find-the-Distance-Value-Between-Two-Arrays/solution.cpp) |
 | 1428 | [Leftmost Column with at Least a One](problems/binary-search/1428-Leftmost-Column-with-at-Least-a-One) | Medium | [C++](problems/binary-search/1428-Leftmost-Column-with-at-Least-a-One/solution.cpp) |
 | 1482 | [Minimum Number of Days to Make m Bouquets](problems/binary-search/1482-Minimum-Number-of-Days-to-Make-m-Bouquets) | Medium | [C++](problems/binary-search/1482-Minimum-Number-of-Days-to-Make-m-Bouquets/solution.cpp) |
+| 1533 | [Find the Index of the Large Integer](problems/binary-search/1533-Find-the-Index-of-the-Large-Integer) | Hard | [C++](problems/binary-search/1533-Find-the-Index-of-the-Large-Integer/solution.cpp) |
 | 1539 | [Kth Missing Positive Number](problems/binary-search/1539-Kth-Missing-Positive-Number) | Easy | [C++](problems/binary-search/1539-Kth-Missing-Positive-Number/solution.cpp) |
 | 1552 | [Magnetic Force Between Two Balls](problems/binary-search/1552-Magnetic-Force-Between-Two-Balls) | Medium | [C++](problems/binary-search/1552-Magnetic-Force-Between-Two-Balls/solution.cpp) |
 | 1608 | [Special Array With X Elements Greater Than or Equal X](problems/binary-search/1608-Special-Array-With-X-Elements-Greater-Than-or-Equal-X) | Easy | [C++](problems/binary-search/1608-Special-Array-With-X-Elements-Greater-Than-or-Equal-X/solution.cpp) |
 | 1760 | [Minimum Limit of Balls in a Bag](problems/binary-search/1760-Minimum-Limit-of-Balls-in-a-Bag) | Medium | [C++](problems/binary-search/1760-Minimum-Limit-of-Balls-in-a-Bag/solution.cpp) |
 | 1802 | [Maximum Value at a Given Index in a Bounded Array](problems/binary-search/1802-Maximum-Value-at-a-Given-Index-in-a-Bounded-Array) | Medium | [C++](problems/binary-search/1802-Maximum-Value-at-a-Given-Index-in-a-Bounded-Array/solution.cpp) |
+| 1855 | [Maximum Distance Between a Pair of Values](problems/binary-search/1855-Maximum-Distance-Between-a-Pair-of-Values) | Medium | [C++](problems/binary-search/1855-Maximum-Distance-Between-a-Pair-of-Values/solution.cpp) |
 | 1870 | [Minimum Speed to Arrive on Time](problems/binary-search/1870-Minimum-Speed-to-Arrive-on-Time) | Medium | [C++](problems/binary-search/1870-Minimum-Speed-to-Arrive-on-Time/solution.cpp) |
 | 1898 | [Maximum Number of Removable Characters](problems/binary-search/1898-Maximum-Number-of-Removable-Characters) | Medium | [C++](problems/binary-search/1898-Maximum-Number-of-Removable-Characters/solution.cpp) |
 | 2064 | [Minimized Maximum of Products Distributed to Any Store](problems/binary-search/2064-Minimized-Maximum-of-Products-Distributed-to-Any-Store) | Medium | [C++](problems/binary-search/2064-Minimized-Maximum-of-Products-Distributed-to-Any-Store/solution.cpp) |
 | 2070 | [Most Beautiful Item for Each Query](problems/binary-search/2070-Most-Beautiful-Item-for-Each-Query) | Medium | [C++](problems/binary-search/2070-Most-Beautiful-Item-for-Each-Query/solution.cpp) |
+| 2089 | [Find Target Indices After Sorting Array](problems/binary-search/2089-Find-Target-Indices-After-Sorting-Array) | Easy | [C++](problems/binary-search/2089-Find-Target-Indices-After-Sorting-Array/solution.cpp) |
 | 2187 | [Minimum Time to Complete Trips](problems/binary-search/2187-Minimum-Time-to-Complete-Trips) | Medium | [C++](problems/binary-search/2187-Minimum-Time-to-Complete-Trips/solution.cpp) |
 | 2226 | [Maximum Candies Allocated to K Children](problems/binary-search/2226-Maximum-Candies-Allocated-to-K-Children) | Medium | [C++](problems/binary-search/2226-Maximum-Candies-Allocated-to-K-Children/solution.cpp) |
 | 2300 | [Successful Pairs of Spells and Potions](problems/binary-search/2300-Successful-Pairs-of-Spells-and-Potions) | Medium | [C++](problems/binary-search/2300-Successful-Pairs-of-Spells-and-Potions/solution.cpp) |
+| 2389 | [Longest Subsequence With Limited Sum](problems/binary-search/2389-Longest-Subsequence-With-Limited-Sum) | Easy | [C++](problems/binary-search/2389-Longest-Subsequence-With-Limited-Sum/solution.cpp) |
 | 2439 | [Minimize Maximum of Array](problems/binary-search/2439-Minimize-Maximum-of-Array) | Medium | [C++](problems/binary-search/2439-Minimize-Maximum-of-Array/solution.cpp) |
 | 2517 | [Maximum Tastiness of Candy Basket](problems/binary-search/2517-Maximum-Tastiness-of-Candy-Basket) | Medium | [C++](problems/binary-search/2517-Maximum-Tastiness-of-Candy-Basket/solution.cpp) |
+| 2529 | [Maximum Count of Positive Integer and Negative Integer](problems/binary-search/2529-Maximum-Count-of-Positive-Integer-and-Negative-Integer) | Easy | [C++](problems/binary-search/2529-Maximum-Count-of-Positive-Integer-and-Negative-Integer/solution.cpp) |
 | 2560 | [House Robber IV](problems/binary-search/2560-House-Robber-IV) | Medium | [C++](problems/binary-search/2560-House-Robber-IV/solution.cpp) |
 | 2594 | [Minimum Time to Repair Cars](problems/binary-search/2594-Minimum-Time-to-Repair-Cars) | Medium | [C++](problems/binary-search/2594-Minimum-Time-to-Repair-Cars/solution.cpp) |
 
 </details>
 
 <details>
-<summary>Linked Lists (49)</summary>
+<summary>Linked Lists (54)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -343,8 +383,11 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1171 | [Remove Zero Sum Consecutive Nodes from Linked List](problems/linked-lists/1171-Remove-Zero-Sum-Consecutive-Nodes-from-Linked-List) | Medium | [C++](problems/linked-lists/1171-Remove-Zero-Sum-Consecutive-Nodes-from-Linked-List/solution.cpp) |
 | 1290 | [Convert Binary Number in a Linked List to Integer](problems/linked-lists/1290-Convert-Binary-Number-in-a-Linked-List-to-Integer) | Easy | [C++](problems/linked-lists/1290-Convert-Binary-Number-in-a-Linked-List-to-Integer/solution.cpp) |
 | 1474 | [Delete N Nodes After M Nodes of a Linked List](problems/linked-lists/1474-Delete-N-Nodes-After-M-Nodes-of-a-Linked-List) | Medium | [C++](problems/linked-lists/1474-Delete-N-Nodes-After-M-Nodes-of-a-Linked-List/solution.cpp) |
+| 1634 | [Add Two Polynomials Represented as Linked Lists](problems/linked-lists/1634-Add-Two-Polynomials-Represented-as-Linked-Lists) | Medium | [C++](problems/linked-lists/1634-Add-Two-Polynomials-Represented-as-Linked-Lists/solution.cpp) |
 | 1669 | [Merge In Between Linked Lists](problems/linked-lists/1669-Merge-In-Between-Linked-Lists) | Medium | [C++](problems/linked-lists/1669-Merge-In-Between-Linked-Lists/solution.cpp) |
 | 1721 | [Swapping Nodes in a Linked List](problems/linked-lists/1721-Swapping-Nodes-in-a-Linked-List) | Medium | [C++](problems/linked-lists/1721-Swapping-Nodes-in-a-Linked-List/solution.cpp) |
+| 1836 | [Remove Duplicates From an Unsorted Linked List](problems/linked-lists/1836-Remove-Duplicates-From-an-Unsorted-Linked-List) | Medium | [C++](problems/linked-lists/1836-Remove-Duplicates-From-an-Unsorted-Linked-List/solution.cpp) |
+| 2046 | [Sort Linked List Already Sorted Using Absolute Values](problems/linked-lists/2046-Sort-Linked-List-Already-Sorted-Using-Absolute-Values) | Medium | [C++](problems/linked-lists/2046-Sort-Linked-List-Already-Sorted-Using-Absolute-Values/solution.cpp) |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](problems/linked-lists/2058-Find-the-Minimum-and-Maximum-Number-of-Nodes-Between-Critical-Points) | Medium | [C++](problems/linked-lists/2058-Find-the-Minimum-and-Maximum-Number-of-Nodes-Between-Critical-Points/solution.cpp) |
 | 2074 | [Reverse Nodes in Even Length Groups](problems/linked-lists/2074-Reverse-Nodes-in-Even-Length-Groups) | Medium | [C++](problems/linked-lists/2074-Reverse-Nodes-in-Even-Length-Groups/solution.cpp) |
 | 2095 | [Delete the Middle Node of a Linked List](problems/linked-lists/2095-Delete-the-Middle-Node-of-a-Linked-List) | Medium | [C++](problems/linked-lists/2095-Delete-the-Middle-Node-of-a-Linked-List/solution.cpp) |
@@ -354,12 +397,14 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 2487 | [Remove Nodes From Linked List](problems/linked-lists/2487-Remove-Nodes-From-Linked-List) | Medium | [C++](problems/linked-lists/2487-Remove-Nodes-From-Linked-List/solution.cpp) |
 | 2807 | [Insert Greatest Common Divisors in Linked List](problems/linked-lists/2807-Insert-Greatest-Common-Divisors-in-Linked-List) | Medium | [C++](problems/linked-lists/2807-Insert-Greatest-Common-Divisors-in-Linked-List/solution.cpp) |
 | 2816 | [Double a Number Represented as a Linked List](problems/linked-lists/2816-Double-a-Number-Represented-as-a-Linked-List) | Medium | [C++](problems/linked-lists/2816-Double-a-Number-Represented-as-a-Linked-List/solution.cpp) |
+| 3062 | [Winner of the Linked List Game](problems/linked-lists/3062-Winner-of-the-Linked-List-Game) | Easy | [C++](problems/linked-lists/3062-Winner-of-the-Linked-List-Game/solution.cpp) |
+| 3063 | [Linked List Frequency](problems/linked-lists/3063-Linked-List-Frequency) | Easy | [C++](problems/linked-lists/3063-Linked-List-Frequency/solution.cpp) |
 | 3217 | [Delete Nodes From Linked List Present in Array](problems/linked-lists/3217-Delete-Nodes-From-Linked-List-Present-in-Array) | Medium | [C++](problems/linked-lists/3217-Delete-Nodes-From-Linked-List-Present-in-Array/solution.cpp) |
 
 </details>
 
 <details>
-<summary>Stacks, Queues & Heaps (65)</summary>
+<summary>Stacks, Queues & Heaps (80)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -375,8 +420,10 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 232 | [Implement Queue using Stacks](problems/stacks-and-queues/0232-Implement-Queue-using-Stacks) | Easy | [C++](problems/stacks-and-queues/0232-Implement-Queue-using-Stacks/solution.cpp) |
 | 295 | [Find Median from Data Stream](problems/stacks-and-queues/0295-Find-Median-from-Data-Stream) | Hard | [C++](problems/stacks-and-queues/0295-Find-Median-from-Data-Stream/solution.cpp) |
 | 316 | [Remove Duplicate Letters](problems/stacks-and-queues/0316-Remove-Duplicate-Letters) | Medium | [C++](problems/stacks-and-queues/0316-Remove-Duplicate-Letters/solution.cpp) |
+| 331 | [Verify Preorder Serialization of a Binary Tree](problems/stacks-and-queues/0331-Verify-Preorder-Serialization-of-a-Binary-Tree) | Medium | [C++](problems/stacks-and-queues/0331-Verify-Preorder-Serialization-of-a-Binary-Tree/solution.cpp) |
 | 346 | [Moving Average from Data Stream](problems/stacks-and-queues/0346-Moving-Average-from-Data-Stream) | Easy | [C++](problems/stacks-and-queues/0346-Moving-Average-from-Data-Stream/solution.cpp) |
 | 378 | [Kth Smallest Element in a Sorted Matrix](problems/stacks-and-queues/0378-Kth-Smallest-Element-in-a-Sorted-Matrix) | Medium | [C++](problems/stacks-and-queues/0378-Kth-Smallest-Element-in-a-Sorted-Matrix/solution.cpp) |
+| 385 | [Mini Parser](problems/stacks-and-queues/0385-Mini-Parser) | Medium | [C++](problems/stacks-and-queues/0385-Mini-Parser/solution.cpp) |
 | 388 | [Longest Absolute File Path](problems/stacks-and-queues/0388-Longest-Absolute-File-Path) | Medium | [C++](problems/stacks-and-queues/0388-Longest-Absolute-File-Path/solution.cpp) |
 | 394 | [Decode String](problems/stacks-and-queues/0394-Decode-String) | Medium | [C++](problems/stacks-and-queues/0394-Decode-String/solution.cpp) |
 | 402 | [Remove K Digits](problems/stacks-and-queues/0402-Remove-K-Digits) | Medium | [C++](problems/stacks-and-queues/0402-Remove-K-Digits/solution.cpp) |
@@ -399,6 +446,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 845 | [Longest Mountain in Array](problems/stacks-and-queues/0845-Longest-Mountain-in-Array) | Medium | [C++](problems/stacks-and-queues/0845-Longest-Mountain-in-Array/solution.cpp) |
 | 853 | [Car Fleet](problems/stacks-and-queues/0853-Car-Fleet) | Medium | [C++](problems/stacks-and-queues/0853-Car-Fleet/solution.cpp) |
 | 856 | [Score of Parentheses](problems/stacks-and-queues/0856-Score-of-Parentheses) | Medium | [C++](problems/stacks-and-queues/0856-Score-of-Parentheses/solution.cpp) |
+| 862 | [Shortest Subarray with Sum at Least K](problems/stacks-and-queues/0862-Shortest-Subarray-with-Sum-at-Least-K) | Hard | [C++](problems/stacks-and-queues/0862-Shortest-Subarray-with-Sum-at-Least-K/solution.cpp) |
 | 895 | [Maximum Frequency Stack](problems/stacks-and-queues/0895-Maximum-Frequency-Stack) | Medium | [C++](problems/stacks-and-queues/0895-Maximum-Frequency-Stack/solution.cpp) |
 | 899 | [Orderly Queue](problems/stacks-and-queues/0899-Orderly-Queue) | Medium | [C++](problems/stacks-and-queues/0899-Orderly-Queue/solution.cpp) |
 | 901 | [Online Stock Span](problems/stacks-and-queues/0901-Online-Stock-Span) | Medium | [C++](problems/stacks-and-queues/0901-Online-Stock-Span/solution.cpp) |
@@ -410,8 +458,10 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 973 | [K Closest Points to Origin](problems/stacks-and-queues/0973-K-Closest-Points-to-Origin) | Medium | [C++](problems/stacks-and-queues/0973-K-Closest-Points-to-Origin/solution.cpp) |
 | 1003 | [Check If Word Is Valid After Substitutions](problems/stacks-and-queues/1003-Check-If-Word-Is-Valid-After-Substitutions) | Medium | [C++](problems/stacks-and-queues/1003-Check-If-Word-Is-Valid-After-Substitutions/solution.cpp) |
 | 1006 | [Clumsy Factorial](problems/stacks-and-queues/1006-Clumsy-Factorial) | Medium | [C++](problems/stacks-and-queues/1006-Clumsy-Factorial/solution.cpp) |
+| 1021 | [Remove Outermost Parentheses](problems/stacks-and-queues/1021-Remove-Outermost-Parentheses) | Easy | [C++](problems/stacks-and-queues/1021-Remove-Outermost-Parentheses/solution.cpp) |
 | 1046 | [Last Stone Weight](problems/stacks-and-queues/1046-Last-Stone-Weight) | Easy | [C++](problems/stacks-and-queues/1046-Last-Stone-Weight/solution.cpp) |
 | 1047 | [Remove All Adjacent Duplicates In String](problems/stacks-and-queues/1047-Remove-All-Adjacent-Duplicates-In-String) | Easy | [C++](problems/stacks-and-queues/1047-Remove-All-Adjacent-Duplicates-In-String/solution.cpp) |
+| 1081 | [Smallest Subsequence of Distinct Characters](problems/stacks-and-queues/1081-Smallest-Subsequence-of-Distinct-Characters) | Medium | [C++](problems/stacks-and-queues/1081-Smallest-Subsequence-of-Distinct-Characters/solution.cpp) |
 | 1106 | [Parsing A Boolean Expression](problems/stacks-and-queues/1106-Parsing-A-Boolean-Expression) | Medium | [C++](problems/stacks-and-queues/1106-Parsing-A-Boolean-Expression/solution.cpp) |
 | 1124 | [Longest Well Performing Interval](problems/stacks-and-queues/1124-Longest-Well-Performing-Interval) | Medium | [C++](problems/stacks-and-queues/1124-Longest-Well-Performing-Interval/solution.cpp) |
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](problems/stacks-and-queues/1190-Reverse-Substrings-Between-Each-Pair-of-Parentheses) | Medium | [C++](problems/stacks-and-queues/1190-Reverse-Substrings-Between-Each-Pair-of-Parentheses/solution.cpp) |
@@ -419,20 +469,30 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1249 | [Minimum Remove to Make Valid Parentheses](problems/stacks-and-queues/1249-Minimum-Remove-to-Make-Valid-Parentheses) | Medium | [C++](problems/stacks-and-queues/1249-Minimum-Remove-to-Make-Valid-Parentheses/solution.cpp) |
 | 1381 | [Design a Stack With Increment Operation](problems/stacks-and-queues/1381-Design-a-Stack-With-Increment-Operation) | Medium | [C++](problems/stacks-and-queues/1381-Design-a-Stack-With-Increment-Operation/solution.cpp) |
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](problems/stacks-and-queues/1438-Longest-Continuous-Subarray-With-Absolute-Diff-Less-Than-or-Equal-to-Limit) | Medium | [C++](problems/stacks-and-queues/1438-Longest-Continuous-Subarray-With-Absolute-Diff-Less-Than-or-Equal-to-Limit/solution.cpp) |
+| 1441 | [Build an Array With Stack Operations](problems/stacks-and-queues/1441-Build-an-Array-With-Stack-Operations) | Medium | [C++](problems/stacks-and-queues/1441-Build-an-Array-With-Stack-Operations/solution.cpp) |
 | 1475 | [Final Prices With a Special Discount in a Shop](problems/stacks-and-queues/1475-Final-Prices-With-a-Special-Discount-in-a-Shop) | Easy | [C++](problems/stacks-and-queues/1475-Final-Prices-With-a-Special-Discount-in-a-Shop/solution.cpp) |
+| 1541 | [Minimum Insertions to Balance a Parentheses String](problems/stacks-and-queues/1541-Minimum-Insertions-to-Balance-a-Parentheses-String) | Medium | [C++](problems/stacks-and-queues/1541-Minimum-Insertions-to-Balance-a-Parentheses-String/solution.cpp) |
 | 1544 | [Make The String Great](problems/stacks-and-queues/1544-Make-The-String-Great) | Easy | [C++](problems/stacks-and-queues/1544-Make-The-String-Great/solution.cpp) |
+| 1598 | [Crawler Log Folder](problems/stacks-and-queues/1598-Crawler-Log-Folder) | Easy | [C++](problems/stacks-and-queues/1598-Crawler-Log-Folder/solution.cpp) |
+| 1614 | [Maximum Nesting Depth of the Parentheses](problems/stacks-and-queues/1614-Maximum-Nesting-Depth-of-the-Parentheses) | Easy | [C++](problems/stacks-and-queues/1614-Maximum-Nesting-Depth-of-the-Parentheses/solution.cpp) |
 | 1673 | [Find the Most Competitive Subsequence](problems/stacks-and-queues/1673-Find-the-Most-Competitive-Subsequence) | Medium | [C++](problems/stacks-and-queues/1673-Find-the-Most-Competitive-Subsequence/solution.cpp) |
+| 1700 | [Number of Students Unable to Eat Lunch](problems/stacks-and-queues/1700-Number-of-Students-Unable-to-Eat-Lunch) | Easy | [C++](problems/stacks-and-queues/1700-Number-of-Students-Unable-to-Eat-Lunch/solution.cpp) |
 | 1762 | [Buildings With an Ocean View](problems/stacks-and-queues/1762-Buildings-With-an-Ocean-View) | Medium | [C++](problems/stacks-and-queues/1762-Buildings-With-an-Ocean-View/solution.cpp) |
 | 1792 | [Maximum Average Pass Ratio](problems/stacks-and-queues/1792-Maximum-Average-Pass-Ratio) | Medium | [Python](problems/stacks-and-queues/1792-Maximum-Average-Pass-Ratio/solution.py) |
 | 1944 | [Number of Visible People in a Queue](problems/stacks-and-queues/1944-Number-of-Visible-People-in-a-Queue) | Medium | [C++](problems/stacks-and-queues/1944-Number-of-Visible-People-in-a-Queue/solution.cpp) |
 | 1962 | [Remove Stones to Minimize the Total](problems/stacks-and-queues/1962-Remove-Stones-to-Minimize-the-Total) | Medium | [C++](problems/stacks-and-queues/1962-Remove-Stones-to-Minimize-the-Total/solution.cpp) |
+| 2104 | [Sum of Subarray Ranges](problems/stacks-and-queues/2104-Sum-of-Subarray-Ranges) | Medium | [C++](problems/stacks-and-queues/2104-Sum-of-Subarray-Ranges/solution.cpp) |
+| 2211 | [Count Collisions on a Road](problems/stacks-and-queues/2211-Count-Collisions-on-a-Road) | Medium | [C++](problems/stacks-and-queues/2211-Count-Collisions-on-a-Road/solution.cpp) |
 | 2281 | [Sum of Total Strength of Wizards](problems/stacks-and-queues/2281-Sum-of-Total-Strength-of-Wizards) | Hard | [C++](problems/stacks-and-queues/2281-Sum-of-Total-Strength-of-Wizards/solution.cpp) |
 | 2390 | [Removing Stars From a String](problems/stacks-and-queues/2390-Removing-Stars-From-a-String) | Medium | [C++](problems/stacks-and-queues/2390-Removing-Stars-From-a-String/solution.cpp) |
+| 2434 | [Using a Robot to Print the Lexicographically Smallest String](problems/stacks-and-queues/2434-Using-a-Robot-to-Print-the-Lexicographically-Smallest-String) | Medium | [C++](problems/stacks-and-queues/2434-Using-a-Robot-to-Print-the-Lexicographically-Smallest-String/solution.cpp) |
+| 2696 | [Minimum String Length After Removing Substrings](problems/stacks-and-queues/2696-Minimum-String-Length-After-Removing-Substrings) | Easy | [C++](problems/stacks-and-queues/2696-Minimum-String-Length-After-Removing-Substrings/solution.cpp) |
+| 2751 | [Robot Collisions](problems/stacks-and-queues/2751-Robot-Collisions) | Hard | [C++](problems/stacks-and-queues/2751-Robot-Collisions/solution.cpp) |
 
 </details>
 
 <details>
-<summary>Binary Trees & DFS (80)</summary>
+<summary>Binary Trees & DFS (95)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -513,14 +573,29 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 988 | [Smallest String Starting From Leaf](problems/binary-trees/0988-Smallest-String-Starting-From-Leaf) | Medium | [C++](problems/binary-trees/0988-Smallest-String-Starting-From-Leaf/solution.cpp) |
 | 993 | [Cousins in Binary Tree](problems/binary-trees/0993-Cousins-in-Binary-Tree) | Easy | [C++](problems/binary-trees/0993-Cousins-in-Binary-Tree/solution.cpp) |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](problems/binary-trees/1008-Construct-Binary-Search-Tree-from-Preorder-Traversal) | Medium | [C++](problems/binary-trees/1008-Construct-Binary-Search-Tree-from-Preorder-Traversal/solution.cpp) |
+| 1022 | [Sum of Root To Leaf Binary Numbers](problems/binary-trees/1022-Sum-of-Root-To-Leaf-Binary-Numbers) | Easy | [C++](problems/binary-trees/1022-Sum-of-Root-To-Leaf-Binary-Numbers/solution.cpp) |
 | 1026 | [Maximum Difference Between Node and Ancestor](problems/binary-trees/1026-Maximum-Difference-Between-Node-and-Ancestor) | Medium | [C++](problems/binary-trees/1026-Maximum-Difference-Between-Node-and-Ancestor/solution.cpp) |
+| 1028 | [Recover a Tree From Preorder Traversal](problems/binary-trees/1028-Recover-a-Tree-From-Preorder-Traversal) | Hard | [C++](problems/binary-trees/1028-Recover-a-Tree-From-Preorder-Traversal/solution.cpp) |
+| 1038 | [Binary Search Tree to Greater Sum Tree](problems/binary-trees/1038-Binary-Search-Tree-to-Greater-Sum-Tree) | Medium | [C++](problems/binary-trees/1038-Binary-Search-Tree-to-Greater-Sum-Tree/solution.cpp) |
+| 1110 | [Delete Nodes And Return Forest](problems/binary-trees/1110-Delete-Nodes-And-Return-Forest) | Medium | [C++](problems/binary-trees/1110-Delete-Nodes-And-Return-Forest/solution.cpp) |
+| 1123 | [Lowest Common Ancestor of Deepest Leaves](problems/binary-trees/1123-Lowest-Common-Ancestor-of-Deepest-Leaves) | Medium | [C++](problems/binary-trees/1123-Lowest-Common-Ancestor-of-Deepest-Leaves/solution.cpp) |
+| 1161 | [Maximum Level Sum of a Binary Tree](problems/binary-trees/1161-Maximum-Level-Sum-of-a-Binary-Tree) | Medium | [C++](problems/binary-trees/1161-Maximum-Level-Sum-of-a-Binary-Tree/solution.cpp) |
+| 1302 | [Deepest Leaves Sum](problems/binary-trees/1302-Deepest-Leaves-Sum) | Medium | [C++](problems/binary-trees/1302-Deepest-Leaves-Sum/solution.cpp) |
+| 1305 | [All Elements in Two Binary Search Trees](problems/binary-trees/1305-All-Elements-in-Two-Binary-Search-Trees) | Medium | [C++](problems/binary-trees/1305-All-Elements-in-Two-Binary-Search-Trees/solution.cpp) |
+| 1315 | [Sum of Nodes with Even Valued Grandparent](problems/binary-trees/1315-Sum-of-Nodes-with-Even-Valued-Grandparent) | Medium | [C++](problems/binary-trees/1315-Sum-of-Nodes-with-Even-Valued-Grandparent/solution.cpp) |
+| 1325 | [Delete Leaves With a Given Value](problems/binary-trees/1325-Delete-Leaves-With-a-Given-Value) | Medium | [C++](problems/binary-trees/1325-Delete-Leaves-With-a-Given-Value/solution.cpp) |
+| 1339 | [Maximum Product of Splitted Binary Tree](problems/binary-trees/1339-Maximum-Product-of-Splitted-Binary-Tree) | Medium | [C++](problems/binary-trees/1339-Maximum-Product-of-Splitted-Binary-Tree/solution.cpp) |
+| 1367 | [Linked List in Binary Tree](problems/binary-trees/1367-Linked-List-in-Binary-Tree) | Medium | [C++](problems/binary-trees/1367-Linked-List-in-Binary-Tree/solution.cpp) |
 | 1372 | [Longest ZigZag Path in a Binary Tree](problems/binary-trees/1372-Longest-ZigZag-Path-in-a-Binary-Tree) | Medium | [C++](problems/binary-trees/1372-Longest-ZigZag-Path-in-a-Binary-Tree/solution.cpp) |
+| 1379 | [Find a Corresponding Node of a Binary Tree in a Clone of That Tree](problems/binary-trees/1379-Find-a-Corresponding-Node-of-a-Binary-Tree-in-a-Clone-of-That-Tree) | Easy | [C++](problems/binary-trees/1379-Find-a-Corresponding-Node-of-a-Binary-Tree-in-a-Clone-of-That-Tree/solution.cpp) |
+| 1382 | [Balance a Binary Search Tree](problems/binary-trees/1382-Balance-a-Binary-Search-Tree) | Medium | [C++](problems/binary-trees/1382-Balance-a-Binary-Search-Tree/solution.cpp) |
 | 1448 | [Count Good Nodes in Binary Tree](problems/binary-trees/1448-Count-Good-Nodes-in-Binary-Tree) | Medium | [C++](problems/binary-trees/1448-Count-Good-Nodes-in-Binary-Tree/solution.cpp) |
+| 1457 | [Pseudo Palindromic Paths in a Binary Tree](problems/binary-trees/1457-Pseudo-Palindromic-Paths-in-a-Binary-Tree) | Medium | [C++](problems/binary-trees/1457-Pseudo-Palindromic-Paths-in-a-Binary-Tree/solution.cpp) |
 
 </details>
 
 <details>
-<summary>Graphs (75)</summary>
+<summary>Graphs (90)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -589,21 +664,36 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1306 | [Jump Game III](problems/graphs/1306-Jump-Game-III) | Medium | [C++](problems/graphs/1306-Jump-Game-III/solution.cpp) |
 | 1319 | [Number of Operations to Make Network Connected](problems/graphs/1319-Number-of-Operations-to-Make-Network-Connected) | Medium | [C++](problems/graphs/1319-Number-of-Operations-to-Make-Network-Connected/solution.cpp) |
 | 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](problems/graphs/1334-Find-the-City-With-the-Smallest-Number-of-Neighbors-at-a-Threshold-Distance) | Medium | [C++](problems/graphs/1334-Find-the-City-With-the-Smallest-Number-of-Neighbors-at-a-Threshold-Distance/solution.cpp) |
+| 1361 | [Validate Binary Tree Nodes](problems/graphs/1361-Validate-Binary-Tree-Nodes) | Medium | [C++](problems/graphs/1361-Validate-Binary-Tree-Nodes/solution.cpp) |
+| 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](problems/graphs/1368-Minimum-Cost-to-Make-at-Least-One-Valid-Path-in-a-Grid) | Hard | [C++](problems/graphs/1368-Minimum-Cost-to-Make-at-Least-One-Valid-Path-in-a-Grid/solution.cpp) |
 | 1376 | [Time Needed to Inform All Employees](problems/graphs/1376-Time-Needed-to-Inform-All-Employees) | Medium | [C++](problems/graphs/1376-Time-Needed-to-Inform-All-Employees/solution.cpp) |
+| 1443 | [Minimum Time to Collect All Apples in a Tree](problems/graphs/1443-Minimum-Time-to-Collect-All-Apples-in-a-Tree) | Medium | [C++](problems/graphs/1443-Minimum-Time-to-Collect-All-Apples-in-a-Tree/solution.cpp) |
 | 1462 | [Course Schedule IV](problems/graphs/1462-Course-Schedule-IV) | Medium | [C++](problems/graphs/1462-Course-Schedule-IV/solution.cpp) |
 | 1466 | [Reorder Routes to Make All Paths Lead to the City Zero](problems/graphs/1466-Reorder-Routes-to-Make-All-Paths-Lead-to-the-City-Zero) | Medium | [C++](problems/graphs/1466-Reorder-Routes-to-Make-All-Paths-Lead-to-the-City-Zero/solution.cpp) |
+| 1489 | [Find Critical and Pseudo Critical Edges in Minimum Spanning Tree](problems/graphs/1489-Find-Critical-and-Pseudo-Critical-Edges-in-Minimum-Spanning-Tree) | Hard | [C++](problems/graphs/1489-Find-Critical-and-Pseudo-Critical-Edges-in-Minimum-Spanning-Tree/solution.cpp) |
 | 1514 | [Path with Maximum Probability](problems/graphs/1514-Path-with-Maximum-Probability) | Medium | [C++](problems/graphs/1514-Path-with-Maximum-Probability/solution.cpp) |
+| 1519 | [Number of Nodes in the Sub Tree With the Same Label](problems/graphs/1519-Number-of-Nodes-in-the-Sub-Tree-With-the-Same-Label) | Medium | [C++](problems/graphs/1519-Number-of-Nodes-in-the-Sub-Tree-With-the-Same-Label/solution.cpp) |
 | 1557 | [Minimum Number of Vertices to Reach All Nodes](problems/graphs/1557-Minimum-Number-of-Vertices-to-Reach-All-Nodes) | Medium | [C++](problems/graphs/1557-Minimum-Number-of-Vertices-to-Reach-All-Nodes/solution.cpp) |
+| 1559 | [Detect Cycles in 2D Grid](problems/graphs/1559-Detect-Cycles-in-2D-Grid) | Medium | [C++](problems/graphs/1559-Detect-Cycles-in-2D-Grid/solution.cpp) |
 | 1579 | [Remove Max Number of Edges to Keep Graph Fully Traversable](problems/graphs/1579-Remove-Max-Number-of-Edges-to-Keep-Graph-Fully-Traversable) | Hard | [C++](problems/graphs/1579-Remove-Max-Number-of-Edges-to-Keep-Graph-Fully-Traversable/solution.cpp) |
 | 1584 | [Min Cost to Connect All Points](problems/graphs/1584-Min-Cost-to-Connect-All-Points) | Medium | [C++](problems/graphs/1584-Min-Cost-to-Connect-All-Points/solution.cpp) |
+| 1615 | [Maximal Network Rank](problems/graphs/1615-Maximal-Network-Rank) | Medium | [C++](problems/graphs/1615-Maximal-Network-Rank/solution.cpp) |
 | 1631 | [Path With Minimum Effort](problems/graphs/1631-Path-With-Minimum-Effort) | Medium | [C++](problems/graphs/1631-Path-With-Minimum-Effort/solution.cpp) |
+| 1697 | [Checking Existence of Edge Length Limited Paths](problems/graphs/1697-Checking-Existence-of-Edge-Length-Limited-Paths) | Hard | [C++](problems/graphs/1697-Checking-Existence-of-Edge-Length-Limited-Paths/solution.cpp) |
+| 1786 | [Number of Restricted Paths From First to Last Node](problems/graphs/1786-Number-of-Restricted-Paths-From-First-to-Last-Node) | Medium | [C++](problems/graphs/1786-Number-of-Restricted-Paths-From-First-to-Last-Node/solution.cpp) |
 | 1791 | [Find Center of Star Graph](problems/graphs/1791-Find-Center-of-Star-Graph) | Easy | [C++](problems/graphs/1791-Find-Center-of-Star-Graph/solution.cpp) |
+| 1905 | [Count Sub Islands](problems/graphs/1905-Count-Sub-Islands) | Medium | [C++](problems/graphs/1905-Count-Sub-Islands/solution.cpp) |
+| 1926 | [Nearest Exit from Entrance in Maze](problems/graphs/1926-Nearest-Exit-from-Entrance-in-Maze) | Medium | [C++](problems/graphs/1926-Nearest-Exit-from-Entrance-in-Maze/solution.cpp) |
 | 1971 | [Find if Path Exists in Graph](problems/graphs/1971-Find-if-Path-Exists-in-Graph) | Easy | [C++](problems/graphs/1971-Find-if-Path-Exists-in-Graph/solution.cpp) |
+| 1976 | [Number of Ways to Arrive at Destination](problems/graphs/1976-Number-of-Ways-to-Arrive-at-Destination) | Medium | [C++](problems/graphs/1976-Number-of-Ways-to-Arrive-at-Destination/solution.cpp) |
+| 2050 | [Parallel Courses III](problems/graphs/2050-Parallel-Courses-III) | Hard | [C++](problems/graphs/2050-Parallel-Courses-III/solution.cpp) |
+| 2101 | [Detonate the Maximum Bombs](problems/graphs/2101-Detonate-the-Maximum-Bombs) | Medium | [C++](problems/graphs/2101-Detonate-the-Maximum-Bombs/solution.cpp) |
+| 2192 | [All Ancestors of a Node in a Directed Acyclic Graph](problems/graphs/2192-All-Ancestors-of-a-Node-in-a-Directed-Acyclic-Graph) | Medium | [C++](problems/graphs/2192-All-Ancestors-of-a-Node-in-a-Directed-Acyclic-Graph/solution.cpp) |
 
 </details>
 
 <details>
-<summary>Dynamic Programming & Backtracking (142)</summary>
+<summary>Dynamic Programming & Backtracking (172)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -698,12 +788,16 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 718 | [Maximum Length of Repeated Subarray](problems/dp-and-backtracking/0718-Maximum-Length-of-Repeated-Subarray) | Medium | [C++](problems/dp-and-backtracking/0718-Maximum-Length-of-Repeated-Subarray/solution.cpp) |
 | 740 | [Delete and Earn](problems/dp-and-backtracking/0740-Delete-and-Earn) | Medium | [C++](problems/dp-and-backtracking/0740-Delete-and-Earn/solution.cpp) |
 | 746 | [Min Cost Climbing Stairs](problems/dp-and-backtracking/0746-Min-Cost-Climbing-Stairs) | Easy | [C++](problems/dp-and-backtracking/0746-Min-Cost-Climbing-Stairs/solution.cpp) |
+| 784 | [Letter Case Permutation](problems/dp-and-backtracking/0784-Letter-Case-Permutation) | Medium | [C++](problems/dp-and-backtracking/0784-Letter-Case-Permutation/solution.cpp) |
 | 790 | [Domino and Tromino Tiling](problems/dp-and-backtracking/0790-Domino-and-Tromino-Tiling) | Medium | [C++](problems/dp-and-backtracking/0790-Domino-and-Tromino-Tiling/solution.cpp) |
+| 799 | [Champagne Tower](problems/dp-and-backtracking/0799-Champagne-Tower) | Medium | [C++](problems/dp-and-backtracking/0799-Champagne-Tower/solution.cpp) |
 | 801 | [Minimum Swaps To Make Sequences Increasing](problems/dp-and-backtracking/0801-Minimum-Swaps-To-Make-Sequences-Increasing) | Medium | [C++](problems/dp-and-backtracking/0801-Minimum-Swaps-To-Make-Sequences-Increasing/solution.cpp) |
+| 808 | [Soup Servings](problems/dp-and-backtracking/0808-Soup-Servings) | Medium | [C++](problems/dp-and-backtracking/0808-Soup-Servings/solution.cpp) |
 | 813 | [Largest Sum of Averages](problems/dp-and-backtracking/0813-Largest-Sum-of-Averages) | Medium | [C++](problems/dp-and-backtracking/0813-Largest-Sum-of-Averages/solution.cpp) |
 | 837 | [New 21 Game](problems/dp-and-backtracking/0837-New-21-Game) | Medium | [C++](problems/dp-and-backtracking/0837-New-21-Game/solution.cpp) |
 | 877 | [Stone Game](problems/dp-and-backtracking/0877-Stone-Game) | Medium | [C++](problems/dp-and-backtracking/0877-Stone-Game/solution.cpp) |
 | 879 | [Profitable Schemes](problems/dp-and-backtracking/0879-Profitable-Schemes) | Hard | [C++](problems/dp-and-backtracking/0879-Profitable-Schemes/solution.cpp) |
+| 894 | [All Possible Full Binary Trees](problems/dp-and-backtracking/0894-All-Possible-Full-Binary-Trees) | Medium | [C++](problems/dp-and-backtracking/0894-All-Possible-Full-Binary-Trees/solution.cpp) |
 | 902 | [Numbers At Most N Given Digit Set](problems/dp-and-backtracking/0902-Numbers-At-Most-N-Given-Digit-Set) | Hard | [C++](problems/dp-and-backtracking/0902-Numbers-At-Most-N-Given-Digit-Set/solution.cpp) |
 | 918 | [Maximum Sum Circular Subarray](problems/dp-and-backtracking/0918-Maximum-Sum-Circular-Subarray) | Medium | [C++](problems/dp-and-backtracking/0918-Maximum-Sum-Circular-Subarray/solution.cpp) |
 | 920 | [Number of Music Playlists](problems/dp-and-backtracking/0920-Number-of-Music-Playlists) | Hard | [C++](problems/dp-and-backtracking/0920-Number-of-Music-Playlists/solution.cpp) |
@@ -712,8 +806,11 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 940 | [Distinct Subsequences II](problems/dp-and-backtracking/0940-Distinct-Subsequences-II) | Hard | [C++](problems/dp-and-backtracking/0940-Distinct-Subsequences-II/solution.cpp) |
 | 956 | [Tallest Billboard](problems/dp-and-backtracking/0956-Tallest-Billboard) | Hard | [C++](problems/dp-and-backtracking/0956-Tallest-Billboard/solution.cpp) |
 | 960 | [Delete Columns to Make Sorted III](problems/dp-and-backtracking/0960-Delete-Columns-to-Make-Sorted-III) | Hard | [C++](problems/dp-and-backtracking/0960-Delete-Columns-to-Make-Sorted-III/solution.cpp) |
+| 975 | [Odd Even Jump](problems/dp-and-backtracking/0975-Odd-Even-Jump) | Hard | [C++](problems/dp-and-backtracking/0975-Odd-Even-Jump/solution.cpp) |
+| 980 | [Unique Paths III](problems/dp-and-backtracking/0980-Unique-Paths-III) | Hard | [C++](problems/dp-and-backtracking/0980-Unique-Paths-III/solution.cpp) |
 | 983 | [Minimum Cost For Tickets](problems/dp-and-backtracking/0983-Minimum-Cost-For-Tickets) | Medium | [C++](problems/dp-and-backtracking/0983-Minimum-Cost-For-Tickets/solution.cpp) |
 | 1000 | [Minimum Cost to Merge Stones](problems/dp-and-backtracking/1000-Minimum-Cost-to-Merge-Stones) | Hard | [C++](problems/dp-and-backtracking/1000-Minimum-Cost-to-Merge-Stones/solution.cpp) |
+| 1014 | [Best Sightseeing Pair](problems/dp-and-backtracking/1014-Best-Sightseeing-Pair) | Medium | [C++](problems/dp-and-backtracking/1014-Best-Sightseeing-Pair/solution.cpp) |
 | 1025 | [Divisor Game](problems/dp-and-backtracking/1025-Divisor-Game) | Easy | [C++](problems/dp-and-backtracking/1025-Divisor-Game/solution.cpp) |
 | 1027 | [Longest Arithmetic Subsequence](problems/dp-and-backtracking/1027-Longest-Arithmetic-Subsequence) | Medium | [C++](problems/dp-and-backtracking/1027-Longest-Arithmetic-Subsequence/solution.cpp) |
 | 1035 | [Uncrossed Lines](problems/dp-and-backtracking/1035-Uncrossed-Lines) | Medium | [C++](problems/dp-and-backtracking/1035-Uncrossed-Lines/solution.cpp) |
@@ -721,39 +818,62 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1043 | [Partition Array for Maximum Sum](problems/dp-and-backtracking/1043-Partition-Array-for-Maximum-Sum) | Medium | [C++](problems/dp-and-backtracking/1043-Partition-Array-for-Maximum-Sum/solution.cpp) |
 | 1048 | [Longest String Chain](problems/dp-and-backtracking/1048-Longest-String-Chain) | Medium | [C++](problems/dp-and-backtracking/1048-Longest-String-Chain/solution.cpp) |
 | 1049 | [Last Stone Weight II](problems/dp-and-backtracking/1049-Last-Stone-Weight-II) | Medium | [C++](problems/dp-and-backtracking/1049-Last-Stone-Weight-II/solution.cpp) |
+| 1079 | [Letter Tile Possibilities](problems/dp-and-backtracking/1079-Letter-Tile-Possibilities) | Medium | [C++](problems/dp-and-backtracking/1079-Letter-Tile-Possibilities/solution.cpp) |
 | 1092 | [Shortest Common Supersequence](problems/dp-and-backtracking/1092-Shortest-Common-Supersequence) | Hard | [C++](problems/dp-and-backtracking/1092-Shortest-Common-Supersequence/solution.cpp) |
 | 1105 | [Filling Bookcase Shelves](problems/dp-and-backtracking/1105-Filling-Bookcase-Shelves) | Medium | [C++](problems/dp-and-backtracking/1105-Filling-Bookcase-Shelves/solution.cpp) |
 | 1130 | [Minimum Cost Tree From Leaf Values](problems/dp-and-backtracking/1130-Minimum-Cost-Tree-From-Leaf-Values) | Medium | [C++](problems/dp-and-backtracking/1130-Minimum-Cost-Tree-From-Leaf-Values/solution.cpp) |
 | 1137 | [N th Tribonacci Number](problems/dp-and-backtracking/1137-N-th-Tribonacci-Number) | Easy | [C++](problems/dp-and-backtracking/1137-N-th-Tribonacci-Number/solution.cpp) |
+| 1139 | [Largest 1 Bordered Square](problems/dp-and-backtracking/1139-Largest-1-Bordered-Square) | Medium | [C++](problems/dp-and-backtracking/1139-Largest-1-Bordered-Square/solution.cpp) |
 | 1140 | [Stone Game II](problems/dp-and-backtracking/1140-Stone-Game-II) | Medium | [C++](problems/dp-and-backtracking/1140-Stone-Game-II/solution.cpp) |
 | 1143 | [Longest Common Subsequence](problems/dp-and-backtracking/1143-Longest-Common-Subsequence) | Medium | [C++](problems/dp-and-backtracking/1143-Longest-Common-Subsequence/solution.cpp) |
 | 1155 | [Number of Dice Rolls With Target Sum](problems/dp-and-backtracking/1155-Number-of-Dice-Rolls-With-Target-Sum) | Medium | [C++](problems/dp-and-backtracking/1155-Number-of-Dice-Rolls-With-Target-Sum/solution.cpp) |
 | 1187 | [Make Array Strictly Increasing](problems/dp-and-backtracking/1187-Make-Array-Strictly-Increasing) | Hard | [C++](problems/dp-and-backtracking/1187-Make-Array-Strictly-Increasing/solution.cpp) |
 | 1218 | [Longest Arithmetic Subsequence of Given Difference](problems/dp-and-backtracking/1218-Longest-Arithmetic-Subsequence-of-Given-Difference) | Medium | [C++](problems/dp-and-backtracking/1218-Longest-Arithmetic-Subsequence-of-Given-Difference/solution.cpp) |
 | 1220 | [Count Vowels Permutation](problems/dp-and-backtracking/1220-Count-Vowels-Permutation) | Medium | [C++](problems/dp-and-backtracking/1220-Count-Vowels-Permutation/solution.cpp) |
+| 1223 | [Dice Roll Simulation](problems/dp-and-backtracking/1223-Dice-Roll-Simulation) | Hard | [C++](problems/dp-and-backtracking/1223-Dice-Roll-Simulation/solution.cpp) |
 | 1235 | [Maximum Profit in Job Scheduling](problems/dp-and-backtracking/1235-Maximum-Profit-in-Job-Scheduling) | Hard | [C++](problems/dp-and-backtracking/1235-Maximum-Profit-in-Job-Scheduling/solution.cpp) |
+| 1255 | [Maximum Score Words Formed by Letters](problems/dp-and-backtracking/1255-Maximum-Score-Words-Formed-by-Letters) | Hard | [C++](problems/dp-and-backtracking/1255-Maximum-Score-Words-Formed-by-Letters/solution.cpp) |
 | 1262 | [Greatest Sum Divisible by Three](problems/dp-and-backtracking/1262-Greatest-Sum-Divisible-by-Three) | Medium | [C++](problems/dp-and-backtracking/1262-Greatest-Sum-Divisible-by-Three/solution.cpp) |
+| 1269 | [Number of Ways to Stay in the Same Place After Some Steps](problems/dp-and-backtracking/1269-Number-of-Ways-to-Stay-in-the-Same-Place-After-Some-Steps) | Hard | [C++](problems/dp-and-backtracking/1269-Number-of-Ways-to-Stay-in-the-Same-Place-After-Some-Steps/solution.cpp) |
 | 1277 | [Count Square Submatrices with All Ones](problems/dp-and-backtracking/1277-Count-Square-Submatrices-with-All-Ones) | Medium | [C++](problems/dp-and-backtracking/1277-Count-Square-Submatrices-with-All-Ones/solution.cpp) |
+| 1289 | [Minimum Falling Path Sum II](problems/dp-and-backtracking/1289-Minimum-Falling-Path-Sum-II) | Hard | [C++](problems/dp-and-backtracking/1289-Minimum-Falling-Path-Sum-II/solution.cpp) |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](problems/dp-and-backtracking/1312-Minimum-Insertion-Steps-to-Make-a-String-Palindrome) | Medium | [C++](problems/dp-and-backtracking/1312-Minimum-Insertion-Steps-to-Make-a-String-Palindrome/solution.cpp) |
 | 1335 | [Minimum Difficulty of a Job Schedule](problems/dp-and-backtracking/1335-Minimum-Difficulty-of-a-Job-Schedule) | Hard | [C++](problems/dp-and-backtracking/1335-Minimum-Difficulty-of-a-Job-Schedule/solution.cpp) |
+| 1340 | [Jump Game V](problems/dp-and-backtracking/1340-Jump-Game-V) | Hard | [C++](problems/dp-and-backtracking/1340-Jump-Game-V/solution.cpp) |
 | 1359 | [Count All Valid Pickup and Delivery Options](problems/dp-and-backtracking/1359-Count-All-Valid-Pickup-and-Delivery-Options) | Hard | [C++](problems/dp-and-backtracking/1359-Count-All-Valid-Pickup-and-Delivery-Options/solution.cpp) |
+| 1387 | [Sort Integers by The Power Value](problems/dp-and-backtracking/1387-Sort-Integers-by-The-Power-Value) | Medium | [C++](problems/dp-and-backtracking/1387-Sort-Integers-by-The-Power-Value/solution.cpp) |
 | 1402 | [Reducing Dishes](problems/dp-and-backtracking/1402-Reducing-Dishes) | Hard | [C++](problems/dp-and-backtracking/1402-Reducing-Dishes/solution.cpp) |
+| 1406 | [Stone Game III](problems/dp-and-backtracking/1406-Stone-Game-III) | Hard | [C++](problems/dp-and-backtracking/1406-Stone-Game-III/solution.cpp) |
 | 1411 | [Number of Ways to Paint N 3 Grid](problems/dp-and-backtracking/1411-Number-of-Ways-to-Paint-N-3-Grid) | Hard | [C++](problems/dp-and-backtracking/1411-Number-of-Ways-to-Paint-N-3-Grid/solution.cpp) |
 | 1416 | [Restore The Array](problems/dp-and-backtracking/1416-Restore-The-Array) | Hard | [C++](problems/dp-and-backtracking/1416-Restore-The-Array/solution.cpp) |
 | 1420 | [Build Array Where You Can Find The Maximum Exactly K Comparisons](problems/dp-and-backtracking/1420-Build-Array-Where-You-Can-Find-The-Maximum-Exactly-K-Comparisons) | Hard | [C++](problems/dp-and-backtracking/1420-Build-Array-Where-You-Can-Find-The-Maximum-Exactly-K-Comparisons/solution.cpp) |
+| 1434 | [Number of Ways to Wear Different Hats to Each Other](problems/dp-and-backtracking/1434-Number-of-Ways-to-Wear-Different-Hats-to-Each-Other) | Hard | [C++](problems/dp-and-backtracking/1434-Number-of-Ways-to-Wear-Different-Hats-to-Each-Other/solution.cpp) |
+| 1444 | [Number of Ways of Cutting a Pizza](problems/dp-and-backtracking/1444-Number-of-Ways-of-Cutting-a-Pizza) | Hard | [C++](problems/dp-and-backtracking/1444-Number-of-Ways-of-Cutting-a-Pizza/solution.cpp) |
 | 1458 | [Max Dot Product of Two Subsequences](problems/dp-and-backtracking/1458-Max-Dot-Product-of-Two-Subsequences) | Hard | [C++](problems/dp-and-backtracking/1458-Max-Dot-Product-of-Two-Subsequences/solution.cpp) |
 | 1463 | [Cherry Pickup II](problems/dp-and-backtracking/1463-Cherry-Pickup-II) | Hard | [C++](problems/dp-and-backtracking/1463-Cherry-Pickup-II/solution.cpp) |
+| 1473 | [Paint House III](problems/dp-and-backtracking/1473-Paint-House-III) | Hard | [C++](problems/dp-and-backtracking/1473-Paint-House-III/solution.cpp) |
+| 1510 | [Stone Game IV](problems/dp-and-backtracking/1510-Stone-Game-IV) | Hard | [C++](problems/dp-and-backtracking/1510-Stone-Game-IV/solution.cpp) |
+| 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](problems/dp-and-backtracking/1526-Minimum-Number-of-Increments-on-Subarrays-to-Form-a-Target-Array) | Hard | [C++](problems/dp-and-backtracking/1526-Minimum-Number-of-Increments-on-Subarrays-to-Form-a-Target-Array/solution.cpp) |
 | 1547 | [Minimum Cost to Cut a Stick](problems/dp-and-backtracking/1547-Minimum-Cost-to-Cut-a-Stick) | Hard | [C++](problems/dp-and-backtracking/1547-Minimum-Cost-to-Cut-a-Stick/solution.cpp) |
 | 1575 | [Count All Possible Routes](problems/dp-and-backtracking/1575-Count-All-Possible-Routes) | Hard | [C++](problems/dp-and-backtracking/1575-Count-All-Possible-Routes/solution.cpp) |
+| 1594 | [Maximum Non Negative Product in a Matrix](problems/dp-and-backtracking/1594-Maximum-Non-Negative-Product-in-a-Matrix) | Medium | [C++](problems/dp-and-backtracking/1594-Maximum-Non-Negative-Product-in-a-Matrix/solution.cpp) |
 | 1626 | [Best Team With No Conflicts](problems/dp-and-backtracking/1626-Best-Team-With-No-Conflicts) | Medium | [C++](problems/dp-and-backtracking/1626-Best-Team-With-No-Conflicts/solution.cpp) |
 | 1639 | [Number of Ways to Form a Target String Given a Dictionary](problems/dp-and-backtracking/1639-Number-of-Ways-to-Form-a-Target-String-Given-a-Dictionary) | Hard | [C++](problems/dp-and-backtracking/1639-Number-of-Ways-to-Form-a-Target-String-Given-a-Dictionary/solution.cpp) |
-| 1770 | [Maximum Score from Performing Multiplication Operations](problems/dp-and-backtracking/1770-Maximum-Score-from-Performing-Multiplication-Operations) | Medium | [C++](problems/dp-and-backtracking/1770-Maximum-Score-from-Performing-Multiplication-Operations/solution.cpp) |
+| 1641 | [Count Sorted Vowel Strings](problems/dp-and-backtracking/1641-Count-Sorted-Vowel-Strings) | Medium | [C++](problems/dp-and-backtracking/1641-Count-Sorted-Vowel-Strings/solution.cpp) |
+| 1696 | [Jump Game VI](problems/dp-and-backtracking/1696-Jump-Game-VI) | Medium | [C++](problems/dp-and-backtracking/1696-Jump-Game-VI/solution.cpp) |
+| 1749 | [Maximum Absolute Sum of Any Subarray](problems/dp-and-backtracking/1749-Maximum-Absolute-Sum-of-Any-Subarray) | Medium | [C++](problems/dp-and-backtracking/1749-Maximum-Absolute-Sum-of-Any-Subarray/solution.cpp) |
+| 1770 | [Maximum Score from Performing Multiplication Operations](problems/dp-and-backtracking/1770-Maximum-Score-from-Performing-Multiplication-Operations) | Hard | [C++](problems/dp-and-backtracking/1770-Maximum-Score-from-Performing-Multiplication-Operations/solution.cpp) |
+| 1774 | [Closest Dessert Cost](problems/dp-and-backtracking/1774-Closest-Dessert-Cost) | Medium | [C++](problems/dp-and-backtracking/1774-Closest-Dessert-Cost/solution.cpp) |
+| 1824 | [Minimum Sideway Jumps](problems/dp-and-backtracking/1824-Minimum-Sideway-Jumps) | Medium | [C++](problems/dp-and-backtracking/1824-Minimum-Sideway-Jumps/solution.cpp) |
 | 1937 | [Maximum Number of Points with Cost](problems/dp-and-backtracking/1937-Maximum-Number-of-Points-with-Cost) | Medium | [C++](problems/dp-and-backtracking/1937-Maximum-Number-of-Points-with-Cost/solution.cpp) |
+| 1986 | [Minimum Number of Work Sessions to Finish the Tasks](problems/dp-and-backtracking/1986-Minimum-Number-of-Work-Sessions-to-Finish-the-Tasks) | Medium | [C++](problems/dp-and-backtracking/1986-Minimum-Number-of-Work-Sessions-to-Finish-the-Tasks/solution.cpp) |
+| 2140 | [Solving Questions With Brainpower](problems/dp-and-backtracking/2140-Solving-Questions-With-Brainpower) | Medium | [C++](problems/dp-and-backtracking/2140-Solving-Questions-With-Brainpower/solution.cpp) |
+| 2369 | [Check if There is a Valid Partition For The Array](problems/dp-and-backtracking/2369-Check-if-There-is-a-Valid-Partition-For-The-Array) | Medium | [C++](problems/dp-and-backtracking/2369-Check-if-There-is-a-Valid-Partition-For-The-Array/solution.cpp) |
 
 </details>
 
 <details>
-<summary>Greedy & Intervals (59)</summary>
+<summary>Greedy & Intervals (69)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -788,6 +908,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 948 | [Bag of Tokens](problems/greedy-and-sorting/0948-Bag-of-Tokens) | Medium | [C++](problems/greedy-and-sorting/0948-Bag-of-Tokens/solution.cpp) |
 | 955 | [Delete Columns to Make Sorted II](problems/greedy-and-sorting/0955-Delete-Columns-to-Make-Sorted-II) | Medium | [C++](problems/greedy-and-sorting/0955-Delete-Columns-to-Make-Sorted-II/solution.cpp) |
 | 984 | [String Without AAA or BBB](problems/greedy-and-sorting/0984-String-Without-AAA-or-BBB) | Medium | [C++](problems/greedy-and-sorting/0984-String-Without-AAA-or-BBB/solution.cpp) |
+| 991 | [Broken Calculator](problems/greedy-and-sorting/0991-Broken-Calculator) | Medium | [C++](problems/greedy-and-sorting/0991-Broken-Calculator/solution.cpp) |
 | 1007 | [Minimum Domino Rotations For Equal Row](problems/greedy-and-sorting/1007-Minimum-Domino-Rotations-For-Equal-Row) | Medium | [C++](problems/greedy-and-sorting/1007-Minimum-Domino-Rotations-For-Equal-Row/solution.cpp) |
 | 1024 | [Video Stitching](problems/greedy-and-sorting/1024-Video-Stitching) | Medium | [C++](problems/greedy-and-sorting/1024-Video-Stitching/solution.cpp) |
 | 1029 | [Two City Scheduling](problems/greedy-and-sorting/1029-Two-City-Scheduling) | Medium | [C++](problems/greedy-and-sorting/1029-Two-City-Scheduling/solution.cpp) |
@@ -799,28 +920,37 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1326 | [Minimum Number of Taps to Open to Water a Garden](problems/greedy-and-sorting/1326-Minimum-Number-of-Taps-to-Open-to-Water-a-Garden) | Hard | [C++](problems/greedy-and-sorting/1326-Minimum-Number-of-Taps-to-Open-to-Water-a-Garden/solution.cpp) |
 | 1338 | [Reduce Array Size to The Half](problems/greedy-and-sorting/1338-Reduce-Array-Size-to-The-Half) | Medium | [C++](problems/greedy-and-sorting/1338-Reduce-Array-Size-to-The-Half/solution.cpp) |
 | 1353 | [Maximum Number of Events That Can Be Attended](problems/greedy-and-sorting/1353-Maximum-Number-of-Events-That-Can-Be-Attended) | Medium | [C++](problems/greedy-and-sorting/1353-Maximum-Number-of-Events-That-Can-Be-Attended/solution.cpp) |
-| 1383 | [Maximum Performance of a Team](problems/greedy-and-sorting/1383-Maximum-Performance-of-a-Team) | Hard | [C++](problems/greedy-and-sorting/1383-Maximum-Performance-of-a-Team/solution.cpp) |
+| 1383 | [Maximum Performance of a Team](problems/greedy-and-sorting/1383-Maximum-Performance-of-a-Team) | Medium | [C++](problems/greedy-and-sorting/1383-Maximum-Performance-of-a-Team/solution.cpp) |
 | 1400 | [Construct K Palindrome Strings](problems/greedy-and-sorting/1400-Construct-K-Palindrome-Strings) | Medium | [C++](problems/greedy-and-sorting/1400-Construct-K-Palindrome-Strings/solution.cpp) |
+| 1403 | [Minimum Subsequence in Non Increasing Order](problems/greedy-and-sorting/1403-Minimum-Subsequence-in-Non-Increasing-Order) | Easy | [C++](problems/greedy-and-sorting/1403-Minimum-Subsequence-in-Non-Increasing-Order/solution.cpp) |
 | 1405 | [Longest Happy String](problems/greedy-and-sorting/1405-Longest-Happy-String) | Medium | [C++](problems/greedy-and-sorting/1405-Longest-Happy-String/solution.cpp) |
+| 1414 | [Find the Minimum Number of Fibonacci Numbers Whose Sum Is K](problems/greedy-and-sorting/1414-Find-the-Minimum-Number-of-Fibonacci-Numbers-Whose-Sum-Is-K) | Medium | [C++](problems/greedy-and-sorting/1414-Find-the-Minimum-Number-of-Fibonacci-Numbers-Whose-Sum-Is-K/solution.cpp) |
 | 1481 | [Least Number of Unique Integers after K Removals](problems/greedy-and-sorting/1481-Least-Number-of-Unique-Integers-after-K-Removals) | Medium | [C++](problems/greedy-and-sorting/1481-Least-Number-of-Unique-Integers-after-K-Removals/solution.cpp) |
 | 1561 | [Maximum Number of Coins You Can Get](problems/greedy-and-sorting/1561-Maximum-Number-of-Coins-You-Can-Get) | Medium | [C++](problems/greedy-and-sorting/1561-Maximum-Number-of-Coins-You-Can-Get/solution.cpp) |
+| 1578 | [Minimum Time to Make Rope Colorful](problems/greedy-and-sorting/1578-Minimum-Time-to-Make-Rope-Colorful) | Medium | [C++](problems/greedy-and-sorting/1578-Minimum-Time-to-Make-Rope-Colorful/solution.cpp) |
+| 1605 | [Find Valid Matrix Given Row and Column Sums](problems/greedy-and-sorting/1605-Find-Valid-Matrix-Given-Row-and-Column-Sums) | Medium | [C++](problems/greedy-and-sorting/1605-Find-Valid-Matrix-Given-Row-and-Column-Sums/solution.cpp) |
 | 1642 | [Furthest Building You Can Reach](problems/greedy-and-sorting/1642-Furthest-Building-You-Can-Reach) | Medium | [C++](problems/greedy-and-sorting/1642-Furthest-Building-You-Can-Reach/solution.cpp) |
 | 1647 | [Minimum Deletions to Make Character Frequencies Unique](problems/greedy-and-sorting/1647-Minimum-Deletions-to-Make-Character-Frequencies-Unique) | Medium | [C++](problems/greedy-and-sorting/1647-Minimum-Deletions-to-Make-Character-Frequencies-Unique/solution.cpp) |
 | 1663 | [Smallest String With A Given Numeric Value](problems/greedy-and-sorting/1663-Smallest-String-With-A-Given-Numeric-Value) | Medium | [C++](problems/greedy-and-sorting/1663-Smallest-String-With-A-Given-Numeric-Value/solution.cpp) |
 | 1710 | [Maximum Units on a Truck](problems/greedy-and-sorting/1710-Maximum-Units-on-a-Truck) | Easy | [C++](problems/greedy-and-sorting/1710-Maximum-Units-on-a-Truck/solution.cpp) |
+| 1717 | [Maximum Score From Removing Substrings](problems/greedy-and-sorting/1717-Maximum-Score-From-Removing-Substrings) | Medium | [C++](problems/greedy-and-sorting/1717-Maximum-Score-From-Removing-Substrings/solution.cpp) |
 | 1733 | [Minimum Number of People to Teach](problems/greedy-and-sorting/1733-Minimum-Number-of-People-to-Teach) | Medium | [C++](problems/greedy-and-sorting/1733-Minimum-Number-of-People-to-Teach/solution.cpp) |
 | 1833 | [Maximum Ice Cream Bars](problems/greedy-and-sorting/1833-Maximum-Ice-Cream-Bars) | Easy | [C++](problems/greedy-and-sorting/1833-Maximum-Ice-Cream-Bars/solution.cpp) |
+| 1834 | [Single Threaded CPU](problems/greedy-and-sorting/1834-Single-Threaded-CPU) | Medium | [C++](problems/greedy-and-sorting/1834-Single-Threaded-CPU/solution.cpp) |
 | 1846 | [Maximum Element After Decreasing and Rearranging](problems/greedy-and-sorting/1846-Maximum-Element-After-Decreasing-and-Rearranging) | Medium | [C++](problems/greedy-and-sorting/1846-Maximum-Element-After-Decreasing-and-Rearranging/solution.cpp) |
 | 1899 | [Merge Triplets to Form Target Triplet](problems/greedy-and-sorting/1899-Merge-Triplets-to-Form-Target-Triplet) | Medium | [C++](problems/greedy-and-sorting/1899-Merge-Triplets-to-Form-Target-Triplet/solution.cpp) |
+| 1921 | [Eliminate Maximum Number of Monsters](problems/greedy-and-sorting/1921-Eliminate-Maximum-Number-of-Monsters) | Medium | [C++](problems/greedy-and-sorting/1921-Eliminate-Maximum-Number-of-Monsters/solution.cpp) |
 | 1963 | [Minimum Number of Swaps to Make the String Balanced](problems/greedy-and-sorting/1963-Minimum-Number-of-Swaps-to-Make-the-String-Balanced) | Medium | [C++](problems/greedy-and-sorting/1963-Minimum-Number-of-Swaps-to-Make-the-String-Balanced/solution.cpp) |
+| 2007 | [Find Original Array From Doubled Array](problems/greedy-and-sorting/2007-Find-Original-Array-From-Doubled-Array) | Medium | [C++](problems/greedy-and-sorting/2007-Find-Original-Array-From-Doubled-Array/solution.cpp) |
 | 2136 | [Earliest Possible Day of Full Bloom](problems/greedy-and-sorting/2136-Earliest-Possible-Day-of-Full-Bloom) | Hard | [C++](problems/greedy-and-sorting/2136-Earliest-Possible-Day-of-Full-Bloom/solution.cpp) |
+| 2279 | [Maximum Bags With Full Capacity of Rocks](problems/greedy-and-sorting/2279-Maximum-Bags-With-Full-Capacity-of-Rocks) | Medium | [C++](problems/greedy-and-sorting/2279-Maximum-Bags-With-Full-Capacity-of-Rocks/solution.cpp) |
 | 3025 | [Find the Number of Ways to Place People I](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I) | Medium | [C++](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I/solution.cpp), [Python](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I/solution.py), [Java](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I/solution.java), [JS](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I/solution.js) |
 | 3027 | [Find the Number of Ways to Place People II](problems/greedy-and-sorting/3027-Find-the-Number-of-Ways-to-Place-People-II) | Hard | [C++](problems/greedy-and-sorting/3027-Find-the-Number-of-Ways-to-Place-People-II/solution.cpp) |
 
 </details>
 
 <details>
-<summary>Math & Bit Manipulation (73)</summary>
+<summary>Math & Bit Manipulation (83)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -886,11 +1016,21 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1175 | [Prime Arrangements](problems/math-and-bits/1175-Prime-Arrangements) | Easy | [C++](problems/math-and-bits/1175-Prime-Arrangements/solution.cpp) |
 | 1250 | [Check If It Is a Good Array](problems/math-and-bits/1250-Check-If-It-Is-a-Good-Array) | Medium | [C++](problems/math-and-bits/1250-Check-If-It-Is-a-Good-Array/solution.cpp) |
 | 1310 | [XOR Queries of a Subarray](problems/math-and-bits/1310-XOR-Queries-of-a-Subarray) | Medium | [C++](problems/math-and-bits/1310-XOR-Queries-of-a-Subarray/solution.cpp) |
+| 1318 | [Minimum Flips to Make a OR b Equal to c](problems/math-and-bits/1318-Minimum-Flips-to-Make-a-OR-b-Equal-to-c) | Medium | [C++](problems/math-and-bits/1318-Minimum-Flips-to-Make-a-OR-b-Equal-to-c/solution.cpp) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](problems/math-and-bits/1342-Number-of-Steps-to-Reduce-a-Number-to-Zero) | Easy | [C++](problems/math-and-bits/1342-Number-of-Steps-to-Reduce-a-Number-to-Zero/solution.cpp) |
+| 1442 | [Count Triplets That Can Form Two Arrays of Equal XOR](problems/math-and-bits/1442-Count-Triplets-That-Can-Form-Two-Arrays-of-Equal-XOR) | Medium | [C++](problems/math-and-bits/1442-Count-Triplets-That-Can-Form-Two-Arrays-of-Equal-XOR/solution.cpp) |
+| 1486 | [XOR Operation in an Array](problems/math-and-bits/1486-XOR-Operation-in-an-Array) | Easy | [C++](problems/math-and-bits/1486-XOR-Operation-in-an-Array/solution.cpp) |
 | 1492 | [The kth Factor of n](problems/math-and-bits/1492-The-kth-Factor-of-n) | Medium | [C++](problems/math-and-bits/1492-The-kth-Factor-of-n/solution.cpp) |
+| 1512 | [Number of Good Pairs](problems/math-and-bits/1512-Number-of-Good-Pairs) | Easy | [C++](problems/math-and-bits/1512-Number-of-Good-Pairs/solution.cpp) |
+| 1523 | [Count Odd Numbers in an Interval Range](problems/math-and-bits/1523-Count-Odd-Numbers-in-an-Interval-Range) | Easy | [C++](problems/math-and-bits/1523-Count-Odd-Numbers-in-an-Interval-Range/solution.cpp) |
+| 1680 | [Concatenation of Consecutive Binary Numbers](problems/math-and-bits/1680-Concatenation-of-Consecutive-Binary-Numbers) | Medium | [C++](problems/math-and-bits/1680-Concatenation-of-Consecutive-Binary-Numbers/solution.cpp) |
+| 1720 | [Decode XORed Array](problems/math-and-bits/1720-Decode-XORed-Array) | Easy | [C++](problems/math-and-bits/1720-Decode-XORed-Array/solution.cpp) |
 | 1823 | [Find the Winner of the Circular Game](problems/math-and-bits/1823-Find-the-Winner-of-the-Circular-Game) | Medium | [C++](problems/math-and-bits/1823-Find-the-Winner-of-the-Circular-Game/solution.cpp) |
+| 1829 | [Maximum XOR for Each Query](problems/math-and-bits/1829-Maximum-XOR-for-Each-Query) | Medium | [C++](problems/math-and-bits/1829-Maximum-XOR-for-Each-Query/solution.cpp) |
 | 1922 | [Count Good Numbers](problems/math-and-bits/1922-Count-Good-Numbers) | Medium | [C++](problems/math-and-bits/1922-Count-Good-Numbers/solution.cpp) |
+| 2001 | [Number of Pairs of Interchangeable Rectangles](problems/math-and-bits/2001-Number-of-Pairs-of-Interchangeable-Rectangles) | Medium | [C++](problems/math-and-bits/2001-Number-of-Pairs-of-Interchangeable-Rectangles/solution.cpp) |
 | 2197 | [Replace Non Coprime Numbers in Array](problems/math-and-bits/2197-Replace-Non-Coprime-Numbers-in-Array) | Hard | [C++ (2)](problems/math-and-bits/2197-Replace-Non-Coprime-Numbers-in-Array) |
+| 2433 | [Find The Original Array of Prefix Xor](problems/math-and-bits/2433-Find-The-Original-Array-of-Prefix-Xor) | Medium | [C++](problems/math-and-bits/2433-Find-The-Original-Array-of-Prefix-Xor/solution.cpp) |
 | 2749 | [Minimum Operations to Make the Integer Zero](problems/math-and-bits/2749-Minimum-Operations-to-Make-the-Integer-Zero) | Medium | [C++](problems/math-and-bits/2749-Minimum-Operations-to-Make-the-Integer-Zero/solution.cpp) |
 | 2750 | [Ways to Split Array Into Good Subarrays](problems/math-and-bits/2750-Ways-to-Split-Array-Into-Good-Subarrays) | Medium | [C++](problems/math-and-bits/2750-Ways-to-Split-Array-Into-Good-Subarrays/solution.cpp) |
 | 2843 | [Count Symmetric Integers](problems/math-and-bits/2843-Count-Symmetric-Integers) | Easy | [C++](problems/math-and-bits/2843-Count-Symmetric-Integers/solution.cpp) |
@@ -944,7 +1084,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 </details>
 
 <details>
-<summary>SQL (38)</summary>
+<summary>SQL (48)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -985,12 +1125,22 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1251 | [Average Selling Price](problems/sql/1251-Average-Selling-Price) | Easy | [SQL](problems/sql/1251-Average-Selling-Price/solution.sql) |
 | 1280 | [Students and Examinations](problems/sql/1280-Students-and-Examinations) | Easy | [SQL](problems/sql/1280-Students-and-Examinations/solution.sql) |
 | 1321 | [Restaurant Growth](problems/sql/1321-Restaurant-Growth) | Medium | [SQL](problems/sql/1321-Restaurant-Growth/solution.sql) |
+| 1327 | [List the Products Ordered in a Period](problems/sql/1327-List-the-Products-Ordered-in-a-Period) | Easy | [SQL](problems/sql/1327-List-the-Products-Ordered-in-a-Period/solution.sql) |
+| 1341 | [Movie Rating](problems/sql/1341-Movie-Rating) | Medium | [SQL](problems/sql/1341-Movie-Rating/solution.sql) |
+| 1378 | [Replace Employee ID With The Unique Identifier](problems/sql/1378-Replace-Employee-ID-With-The-Unique-Identifier) | Easy | [SQL](problems/sql/1378-Replace-Employee-ID-With-The-Unique-Identifier/solution.sql) |
+| 1484 | [Group Sold Products By The Date](problems/sql/1484-Group-Sold-Products-By-The-Date) | Easy | [SQL](problems/sql/1484-Group-Sold-Products-By-The-Date/solution.sql) |
+| 1517 | [Find Users With Valid E Mails](problems/sql/1517-Find-Users-With-Valid-E-Mails) | Easy | [SQL](problems/sql/1517-Find-Users-With-Valid-E-Mails/solution.sql) |
+| 1527 | [Patients With a Condition](problems/sql/1527-Patients-With-a-Condition) | Easy | [SQL](problems/sql/1527-Patients-With-a-Condition/solution.sql) |
+| 1581 | [Customer Who Visited but Did Not Make Any Transactions](problems/sql/1581-Customer-Who-Visited-but-Did-Not-Make-Any-Transactions) | Easy | [SQL](problems/sql/1581-Customer-Who-Visited-but-Did-Not-Make-Any-Transactions/solution.sql) |
+| 1633 | [Percentage of Users Attended a Contest](problems/sql/1633-Percentage-of-Users-Attended-a-Contest) | Easy | [SQL](problems/sql/1633-Percentage-of-Users-Attended-a-Contest/solution.sql) |
+| 1661 | [Average Time of Process per Machine](problems/sql/1661-Average-Time-of-Process-per-Machine) | Easy | [SQL](problems/sql/1661-Average-Time-of-Process-per-Machine/solution.sql) |
+| 1667 | [Fix Names in a Table](problems/sql/1667-Fix-Names-in-a-Table) | Easy | [SQL](problems/sql/1667-Fix-Names-in-a-Table/solution.sql) |
 | 1757 | [Recyclable Low Fat Products](problems/sql/1757-Recyclable-Low-Fat-Products) | Easy | [SQL](problems/sql/1757-Recyclable-Low-Fat-Products/solution.sql), [Notes](problems/sql/1757-Recyclable-Low-Fat-Products/problem.md) |
 
 </details>
 
 <details>
-<summary>All 855 Problems (1 - 3516)</summary>
+<summary>All 1005 Problems (1 - 3516)</summary>
 
 | # | Problem | Difficulty | Solutions |
 | ---: | --- | :---: | --- |
@@ -1275,6 +1425,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 328 | [Odd Even Linked List](problems/linked-lists/0328-Odd-Even-Linked-List) | Medium | [C++](problems/linked-lists/0328-Odd-Even-Linked-List/solution.cpp) |
 | 329 | [Longest Increasing Path in a Matrix](problems/graphs/0329-Longest-Increasing-Path-in-a-Matrix) | Hard | [C++](problems/graphs/0329-Longest-Increasing-Path-in-a-Matrix/solution.cpp) |
 | 330 | [Patching Array](problems/greedy-and-sorting/0330-Patching-Array) | Hard | [C++](problems/greedy-and-sorting/0330-Patching-Array/solution.cpp) |
+| 331 | [Verify Preorder Serialization of a Binary Tree](problems/stacks-and-queues/0331-Verify-Preorder-Serialization-of-a-Binary-Tree) | Medium | [C++](problems/stacks-and-queues/0331-Verify-Preorder-Serialization-of-a-Binary-Tree/solution.cpp) |
 | 332 | [Reconstruct Itinerary](problems/graphs/0332-Reconstruct-Itinerary) | Hard | [C++](problems/graphs/0332-Reconstruct-Itinerary/solution.cpp) |
 | 334 | [Increasing Triplet Subsequence](problems/arrays-and-strings/0334-Increasing-Triplet-Subsequence) | Medium | [C++](problems/arrays-and-strings/0334-Increasing-Triplet-Subsequence/solution.cpp) |
 | 337 | [House Robber III](problems/dp-and-backtracking/0337-House-Robber-III) | Medium | [C++](problems/dp-and-backtracking/0337-House-Robber-III/solution.cpp) |
@@ -1316,6 +1467,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 382 | [Linked List Random Node](problems/linked-lists/0382-Linked-List-Random-Node) | Medium | [C++](problems/linked-lists/0382-Linked-List-Random-Node/solution.cpp) |
 | 383 | [Ransom Note](problems/arrays-and-strings/0383-Ransom-Note) | Easy | [C++](problems/arrays-and-strings/0383-Ransom-Note/solution.cpp) |
 | 384 | [Shuffle an Array](problems/design/0384-Shuffle-an-Array) | Medium | [C++](problems/design/0384-Shuffle-an-Array/solution.cpp) |
+| 385 | [Mini Parser](problems/stacks-and-queues/0385-Mini-Parser) | Medium | [C++](problems/stacks-and-queues/0385-Mini-Parser/solution.cpp) |
 | 388 | [Longest Absolute File Path](problems/stacks-and-queues/0388-Longest-Absolute-File-Path) | Medium | [C++](problems/stacks-and-queues/0388-Longest-Absolute-File-Path/solution.cpp) |
 | 390 | [Elimination Game](problems/math-and-bits/0390-Elimination-Game) | Medium | [C++](problems/math-and-bits/0390-Elimination-Game/solution.cpp) |
 | 392 | [Is Subsequence](problems/two-pointers-and-sliding-window/0392-Is-Subsequence) | Medium | [C++](problems/two-pointers-and-sliding-window/0392-Is-Subsequence/solution.cpp) |
@@ -1482,6 +1634,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 698 | [Partition to K Equal Sum Subsets](problems/dp-and-backtracking/0698-Partition-to-K-Equal-Sum-Subsets) | Medium | [C++](problems/dp-and-backtracking/0698-Partition-to-K-Equal-Sum-Subsets/solution.cpp) |
 | 700 | [Search in a Binary Search Tree](problems/binary-trees/0700-Search-in-a-Binary-Search-Tree) | Easy | [C++](problems/binary-trees/0700-Search-in-a-Binary-Search-Tree/solution.cpp) |
 | 701 | [Insert into a Binary Search Tree](problems/binary-trees/0701-Insert-into-a-Binary-Search-Tree) | Medium | [C++](problems/binary-trees/0701-Insert-into-a-Binary-Search-Tree/solution.cpp) |
+| 702 | [Search in a Sorted Array of Unknown Size](problems/binary-search/0702-Search-in-a-Sorted-Array-of-Unknown-Size) | Medium | [C++](problems/binary-search/0702-Search-in-a-Sorted-Array-of-Unknown-Size/solution.cpp) |
 | 703 | [Kth Largest Element in a Stream](problems/stacks-and-queues/0703-Kth-Largest-Element-in-a-Stream) | Easy | [C++](problems/stacks-and-queues/0703-Kth-Largest-Element-in-a-Stream/solution.cpp) |
 | 704 | [Binary Search](problems/binary-search/0704-Binary-Search) | Easy | [C++](problems/binary-search/0704-Binary-Search/solution.cpp) |
 | 705 | [Design HashSet](problems/stacks-and-queues/0705-Design-HashSet) | Easy | [C++](problems/stacks-and-queues/0705-Design-HashSet/solution.cpp) |
@@ -1523,16 +1676,19 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 780 | [Reaching Points](problems/math-and-bits/0780-Reaching-Points) | Hard | [C++](problems/math-and-bits/0780-Reaching-Points/solution.cpp) |
 | 781 | [Rabbits in Forest](problems/math-and-bits/0781-Rabbits-in-Forest) | Medium | [C++](problems/math-and-bits/0781-Rabbits-in-Forest/solution.cpp) |
 | 783 | [Minimum Distance Between BST Nodes](problems/binary-trees/0783-Minimum-Distance-Between-BST-Nodes) | Easy | [C++](problems/binary-trees/0783-Minimum-Distance-Between-BST-Nodes/solution.cpp) |
+| 784 | [Letter Case Permutation](problems/dp-and-backtracking/0784-Letter-Case-Permutation) | Medium | [C++](problems/dp-and-backtracking/0784-Letter-Case-Permutation/solution.cpp) |
 | 785 | [Is Graph Bipartite](problems/graphs/0785-Is-Graph-Bipartite) | Medium | [C++](problems/graphs/0785-Is-Graph-Bipartite/solution.cpp) |
 | 786 | [K th Smallest Prime Fraction](problems/binary-search/0786-K-th-Smallest-Prime-Fraction) | Medium | [C++](problems/binary-search/0786-K-th-Smallest-Prime-Fraction/solution.cpp) |
 | 787 | [Cheapest Flights Within K Stops](problems/graphs/0787-Cheapest-Flights-Within-K-Stops) | Medium | [C++](problems/graphs/0787-Cheapest-Flights-Within-K-Stops/solution.cpp) |
 | 790 | [Domino and Tromino Tiling](problems/dp-and-backtracking/0790-Domino-and-Tromino-Tiling) | Medium | [C++](problems/dp-and-backtracking/0790-Domino-and-Tromino-Tiling/solution.cpp) |
 | 796 | [Rotate String](problems/arrays-and-strings/0796-Rotate-String) | Easy | [C++](problems/arrays-and-strings/0796-Rotate-String/solution.cpp) |
 | 797 | [All Paths From Source to Target](problems/graphs/0797-All-Paths-From-Source-to-Target) | Medium | [C++](problems/graphs/0797-All-Paths-From-Source-to-Target/solution.cpp) |
+| 799 | [Champagne Tower](problems/dp-and-backtracking/0799-Champagne-Tower) | Medium | [C++](problems/dp-and-backtracking/0799-Champagne-Tower/solution.cpp) |
 | 801 | [Minimum Swaps To Make Sequences Increasing](problems/dp-and-backtracking/0801-Minimum-Swaps-To-Make-Sequences-Increasing) | Medium | [C++](problems/dp-and-backtracking/0801-Minimum-Swaps-To-Make-Sequences-Increasing/solution.cpp) |
 | 802 | [Find Eventual Safe States](problems/graphs/0802-Find-Eventual-Safe-States) | Medium | [C++](problems/graphs/0802-Find-Eventual-Safe-States/solution.cpp) |
 | 803 | [Bricks Falling When Hit](problems/graphs/0803-Bricks-Falling-When-Hit) | Hard | [C++](problems/graphs/0803-Bricks-Falling-When-Hit/solution.cpp) |
 | 806 | [Number of Lines To Write String](problems/arrays-and-strings/0806-Number-of-Lines-To-Write-String) | Easy | [C++](problems/arrays-and-strings/0806-Number-of-Lines-To-Write-String/solution.cpp) |
+| 808 | [Soup Servings](problems/dp-and-backtracking/0808-Soup-Servings) | Medium | [C++](problems/dp-and-backtracking/0808-Soup-Servings/solution.cpp) |
 | 813 | [Largest Sum of Averages](problems/dp-and-backtracking/0813-Largest-Sum-of-Averages) | Medium | [C++](problems/dp-and-backtracking/0813-Largest-Sum-of-Averages/solution.cpp) |
 | 814 | [Binary Tree Pruning](problems/binary-trees/0814-Binary-Tree-Pruning) | Medium | [C++](problems/binary-trees/0814-Binary-Tree-Pruning/solution.cpp) |
 | 815 | [Bus Routes](problems/graphs/0815-Bus-Routes) | Hard | [C++](problems/graphs/0815-Bus-Routes/solution.cpp) |
@@ -1555,6 +1711,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 853 | [Car Fleet](problems/stacks-and-queues/0853-Car-Fleet) | Medium | [C++](problems/stacks-and-queues/0853-Car-Fleet/solution.cpp) |
 | 856 | [Score of Parentheses](problems/stacks-and-queues/0856-Score-of-Parentheses) | Medium | [C++](problems/stacks-and-queues/0856-Score-of-Parentheses/solution.cpp) |
 | 860 | [Lemonade Change](problems/greedy-and-sorting/0860-Lemonade-Change) | Easy | [C++](problems/greedy-and-sorting/0860-Lemonade-Change/solution.cpp) |
+| 862 | [Shortest Subarray with Sum at Least K](problems/stacks-and-queues/0862-Shortest-Subarray-with-Sum-at-Least-K) | Hard | [C++](problems/stacks-and-queues/0862-Shortest-Subarray-with-Sum-at-Least-K/solution.cpp) |
 | 863 | [All Nodes Distance K in Binary Tree](problems/graphs/0863-All-Nodes-Distance-K-in-Binary-Tree) | Medium | [C++](problems/graphs/0863-All-Nodes-Distance-K-in-Binary-Tree/solution.cpp) |
 | 865 | [Smallest Subtree with all the Deepest Nodes](problems/binary-trees/0865-Smallest-Subtree-with-all-the-Deepest-Nodes) | Medium | [C++](problems/binary-trees/0865-Smallest-Subtree-with-all-the-Deepest-Nodes/solution.cpp) |
 | 866 | [Prime Palindrome](problems/math-and-bits/0866-Prime-Palindrome) | Medium | [C++](problems/math-and-bits/0866-Prime-Palindrome/solution.cpp) |
@@ -1570,6 +1727,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 881 | [Boats to Save People](problems/two-pointers-and-sliding-window/0881-Boats-to-Save-People) | Medium | [C++](problems/two-pointers-and-sliding-window/0881-Boats-to-Save-People/solution.cpp) |
 | 886 | [Possible Bipartition](problems/graphs/0886-Possible-Bipartition) | Medium | [C++](problems/graphs/0886-Possible-Bipartition/solution.cpp) |
 | 889 | [Construct Binary Tree from Preorder and Postorder Traversal](problems/binary-trees/0889-Construct-Binary-Tree-from-Preorder-and-Postorder-Traversal) | Medium | [C++](problems/binary-trees/0889-Construct-Binary-Tree-from-Preorder-and-Postorder-Traversal/solution.cpp) |
+| 894 | [All Possible Full Binary Trees](problems/dp-and-backtracking/0894-All-Possible-Full-Binary-Trees) | Medium | [C++](problems/dp-and-backtracking/0894-All-Possible-Full-Binary-Trees/solution.cpp) |
 | 895 | [Maximum Frequency Stack](problems/stacks-and-queues/0895-Maximum-Frequency-Stack) | Medium | [C++](problems/stacks-and-queues/0895-Maximum-Frequency-Stack/solution.cpp) |
 | 896 | [Monotonic Array](problems/arrays-and-strings/0896-Monotonic-Array) | Easy | [C++](problems/arrays-and-strings/0896-Monotonic-Array/solution.cpp) |
 | 897 | [Increasing Order Search Tree](problems/binary-trees/0897-Increasing-Order-Search-Tree) | Easy | [C++](problems/binary-trees/0897-Increasing-Order-Search-Tree/solution.cpp) |
@@ -1590,6 +1748,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 922 | [Sort Array By Parity II](problems/two-pointers-and-sliding-window/0922-Sort-Array-By-Parity-II) | Easy | [C++](problems/two-pointers-and-sliding-window/0922-Sort-Array-By-Parity-II/solution.cpp) |
 | 924 | [Minimize Malware Spread](problems/graphs/0924-Minimize-Malware-Spread) | Hard | [C++](problems/graphs/0924-Minimize-Malware-Spread/solution.cpp) |
 | 925 | [Long Pressed Name](problems/two-pointers-and-sliding-window/0925-Long-Pressed-Name) | Easy | [C++](problems/two-pointers-and-sliding-window/0925-Long-Pressed-Name/solution.cpp) |
+| 929 | [Unique Email Addresses](problems/arrays-and-strings/0929-Unique-Email-Addresses) | Easy | [C++](problems/arrays-and-strings/0929-Unique-Email-Addresses/solution.cpp) |
 | 930 | [Binary Subarrays With Sum](problems/two-pointers-and-sliding-window/0930-Binary-Subarrays-With-Sum) | Medium | [C++](problems/two-pointers-and-sliding-window/0930-Binary-Subarrays-With-Sum/solution.cpp) |
 | 931 | [Minimum Falling Path Sum](problems/dp-and-backtracking/0931-Minimum-Falling-Path-Sum) | Medium | [C++](problems/dp-and-backtracking/0931-Minimum-Falling-Path-Sum/solution.cpp) |
 | 933 | [Number of Recent Calls](problems/stacks-and-queues/0933-Number-of-Recent-Calls) | Easy | [C++](problems/stacks-and-queues/0933-Number-of-Recent-Calls/solution.cpp) |
@@ -1598,12 +1757,14 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 938 | [Range Sum of BST](problems/binary-trees/0938-Range-Sum-of-BST) | Easy | [C++](problems/binary-trees/0938-Range-Sum-of-BST/solution.cpp) |
 | 939 | [Minimum Area Rectangle](problems/math-and-bits/0939-Minimum-Area-Rectangle) | Medium | [C++](problems/math-and-bits/0939-Minimum-Area-Rectangle/solution.cpp) |
 | 940 | [Distinct Subsequences II](problems/dp-and-backtracking/0940-Distinct-Subsequences-II) | Hard | [C++](problems/dp-and-backtracking/0940-Distinct-Subsequences-II/solution.cpp) |
+| 941 | [Valid Mountain Array](problems/arrays-and-strings/0941-Valid-Mountain-Array) | Easy | [C++](problems/arrays-and-strings/0941-Valid-Mountain-Array/solution.cpp) |
 | 942 | [DI String Match](problems/two-pointers-and-sliding-window/0942-DI-String-Match) | Easy | [C++](problems/two-pointers-and-sliding-window/0942-DI-String-Match/solution.cpp) |
 | 945 | [Minimum Increment to Make Array Unique](problems/greedy-and-sorting/0945-Minimum-Increment-to-Make-Array-Unique) | Medium | [C++](problems/greedy-and-sorting/0945-Minimum-Increment-to-Make-Array-Unique/solution.cpp) |
 | 946 | [Validate Stack Sequences](problems/stacks-and-queues/0946-Validate-Stack-Sequences) | Medium | [C++](problems/stacks-and-queues/0946-Validate-Stack-Sequences/solution.cpp) |
 | 947 | [Most Stones Removed with Same Row or Column](problems/graphs/0947-Most-Stones-Removed-with-Same-Row-or-Column) | Medium | [C++](problems/graphs/0947-Most-Stones-Removed-with-Same-Row-or-Column/solution.cpp) |
 | 948 | [Bag of Tokens](problems/greedy-and-sorting/0948-Bag-of-Tokens) | Medium | [C++](problems/greedy-and-sorting/0948-Bag-of-Tokens/solution.cpp) |
 | 951 | [Flip Equivalent Binary Trees](problems/binary-trees/0951-Flip-Equivalent-Binary-Trees) | Medium | [C++](problems/binary-trees/0951-Flip-Equivalent-Binary-Trees/solution.cpp) |
+| 953 | [Verifying an Alien Dictionary](problems/arrays-and-strings/0953-Verifying-an-Alien-Dictionary) | Easy | [C++](problems/arrays-and-strings/0953-Verifying-an-Alien-Dictionary/solution.cpp) |
 | 955 | [Delete Columns to Make Sorted II](problems/greedy-and-sorting/0955-Delete-Columns-to-Make-Sorted-II) | Medium | [C++](problems/greedy-and-sorting/0955-Delete-Columns-to-Make-Sorted-II/solution.cpp) |
 | 956 | [Tallest Billboard](problems/dp-and-backtracking/0956-Tallest-Billboard) | Hard | [C++](problems/dp-and-backtracking/0956-Tallest-Billboard/solution.cpp) |
 | 958 | [Check Completeness of a Binary Tree](problems/binary-trees/0958-Check-Completeness-of-a-Binary-Tree) | Medium | [C++](problems/binary-trees/0958-Check-Completeness-of-a-Binary-Tree/solution.cpp) |
@@ -1616,37 +1777,49 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 968 | [Binary Tree Cameras](problems/binary-trees/0968-Binary-Tree-Cameras) | Hard | [C++](problems/binary-trees/0968-Binary-Tree-Cameras/solution.cpp) |
 | 973 | [K Closest Points to Origin](problems/stacks-and-queues/0973-K-Closest-Points-to-Origin) | Medium | [C++](problems/stacks-and-queues/0973-K-Closest-Points-to-Origin/solution.cpp) |
 | 974 | [Subarray Sums Divisible by K](problems/arrays-and-strings/0974-Subarray-Sums-Divisible-by-K) | Medium | [C++](problems/arrays-and-strings/0974-Subarray-Sums-Divisible-by-K/solution.cpp) |
+| 975 | [Odd Even Jump](problems/dp-and-backtracking/0975-Odd-Even-Jump) | Hard | [C++](problems/dp-and-backtracking/0975-Odd-Even-Jump/solution.cpp) |
 | 977 | [Squares of a Sorted Array](problems/binary-search/0977-Squares-of-a-Sorted-Array) | Easy | [C++](problems/binary-search/0977-Squares-of-a-Sorted-Array/solution.cpp) |
 | 978 | [Longest Turbulent Subarray](problems/two-pointers-and-sliding-window/0978-Longest-Turbulent-Subarray) | Medium | [C++](problems/two-pointers-and-sliding-window/0978-Longest-Turbulent-Subarray/solution.cpp) |
 | 979 | [Distribute Coins in Binary Tree](problems/binary-trees/0979-Distribute-Coins-in-Binary-Tree) | Medium | [C++](problems/binary-trees/0979-Distribute-Coins-in-Binary-Tree/solution.cpp) |
+| 980 | [Unique Paths III](problems/dp-and-backtracking/0980-Unique-Paths-III) | Hard | [C++](problems/dp-and-backtracking/0980-Unique-Paths-III/solution.cpp) |
 | 981 | [Time Based Key Value Store](problems/binary-search/0981-Time-Based-Key-Value-Store) | Medium | [C++](problems/binary-search/0981-Time-Based-Key-Value-Store/solution.cpp) |
 | 983 | [Minimum Cost For Tickets](problems/dp-and-backtracking/0983-Minimum-Cost-For-Tickets) | Medium | [C++](problems/dp-and-backtracking/0983-Minimum-Cost-For-Tickets/solution.cpp) |
 | 984 | [String Without AAA or BBB](problems/greedy-and-sorting/0984-String-Without-AAA-or-BBB) | Medium | [C++](problems/greedy-and-sorting/0984-String-Without-AAA-or-BBB/solution.cpp) |
+| 985 | [Sum of Even Numbers After Queries](problems/arrays-and-strings/0985-Sum-of-Even-Numbers-After-Queries) | Medium | [C++](problems/arrays-and-strings/0985-Sum-of-Even-Numbers-After-Queries/solution.cpp) |
 | 986 | [Interval List Intersections](problems/two-pointers-and-sliding-window/0986-Interval-List-Intersections) | Medium | [C++](problems/two-pointers-and-sliding-window/0986-Interval-List-Intersections/solution.cpp) |
 | 987 | [Vertical Order Traversal of a Binary Tree](problems/binary-trees/0987-Vertical-Order-Traversal-of-a-Binary-Tree) | Medium | [C++](problems/binary-trees/0987-Vertical-Order-Traversal-of-a-Binary-Tree/solution.cpp) |
 | 988 | [Smallest String Starting From Leaf](problems/binary-trees/0988-Smallest-String-Starting-From-Leaf) | Medium | [C++](problems/binary-trees/0988-Smallest-String-Starting-From-Leaf/solution.cpp) |
+| 989 | [Add to Array Form of Integer](problems/arrays-and-strings/0989-Add-to-Array-Form-of-Integer) | Easy | [C++](problems/arrays-and-strings/0989-Add-to-Array-Form-of-Integer/solution.cpp) |
 | 990 | [Satisfiability of Equality Equations](problems/graphs/0990-Satisfiability-of-Equality-Equations) | Medium | [C++](problems/graphs/0990-Satisfiability-of-Equality-Equations/solution.cpp) |
+| 991 | [Broken Calculator](problems/greedy-and-sorting/0991-Broken-Calculator) | Medium | [C++](problems/greedy-and-sorting/0991-Broken-Calculator/solution.cpp) |
 | 992 | [Subarrays with K Different Integers](problems/two-pointers-and-sliding-window/0992-Subarrays-with-K-Different-Integers) | Hard | [C++](problems/two-pointers-and-sliding-window/0992-Subarrays-with-K-Different-Integers/solution.cpp) |
 | 993 | [Cousins in Binary Tree](problems/binary-trees/0993-Cousins-in-Binary-Tree) | Easy | [C++](problems/binary-trees/0993-Cousins-in-Binary-Tree/solution.cpp) |
 | 994 | [Rotting Oranges](problems/graphs/0994-Rotting-Oranges) | Medium | [C++](problems/graphs/0994-Rotting-Oranges/solution.cpp) |
 | 997 | [Find the Town Judge](problems/graphs/0997-Find-the-Town-Judge) | Easy | [C++](problems/graphs/0997-Find-the-Town-Judge/solution.cpp) |
 | 1000 | [Minimum Cost to Merge Stones](problems/dp-and-backtracking/1000-Minimum-Cost-to-Merge-Stones) | Hard | [C++](problems/dp-and-backtracking/1000-Minimum-Cost-to-Merge-Stones/solution.cpp) |
+| 1002 | [Find Common Characters](problems/arrays-and-strings/1002-Find-Common-Characters) | Easy | [C++](problems/arrays-and-strings/1002-Find-Common-Characters/solution.cpp) |
 | 1003 | [Check If Word Is Valid After Substitutions](problems/stacks-and-queues/1003-Check-If-Word-Is-Valid-After-Substitutions) | Medium | [C++](problems/stacks-and-queues/1003-Check-If-Word-Is-Valid-After-Substitutions/solution.cpp) |
 | 1004 | [Max Consecutive Ones III](problems/two-pointers-and-sliding-window/1004-Max-Consecutive-Ones-III) | Medium | [C++](problems/two-pointers-and-sliding-window/1004-Max-Consecutive-Ones-III/solution.cpp) |
 | 1006 | [Clumsy Factorial](problems/stacks-and-queues/1006-Clumsy-Factorial) | Medium | [C++](problems/stacks-and-queues/1006-Clumsy-Factorial/solution.cpp) |
 | 1007 | [Minimum Domino Rotations For Equal Row](problems/greedy-and-sorting/1007-Minimum-Domino-Rotations-For-Equal-Row) | Medium | [C++](problems/greedy-and-sorting/1007-Minimum-Domino-Rotations-For-Equal-Row/solution.cpp) |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](problems/binary-trees/1008-Construct-Binary-Search-Tree-from-Preorder-Traversal) | Medium | [C++](problems/binary-trees/1008-Construct-Binary-Search-Tree-from-Preorder-Traversal/solution.cpp) |
 | 1011 | [Capacity To Ship Packages Within D Days](problems/binary-search/1011-Capacity-To-Ship-Packages-Within-D-Days) | Medium | [C++](problems/binary-search/1011-Capacity-To-Ship-Packages-Within-D-Days/solution.cpp) |
+| 1013 | [Partition Array Into Three Parts With Equal Sum](problems/arrays-and-strings/1013-Partition-Array-Into-Three-Parts-With-Equal-Sum) | Easy | [C++](problems/arrays-and-strings/1013-Partition-Array-Into-Three-Parts-With-Equal-Sum/solution.cpp) |
+| 1014 | [Best Sightseeing Pair](problems/dp-and-backtracking/1014-Best-Sightseeing-Pair) | Medium | [C++](problems/dp-and-backtracking/1014-Best-Sightseeing-Pair/solution.cpp) |
 | 1015 | [Smallest Integer Divisible by K](problems/math-and-bits/1015-Smallest-Integer-Divisible-by-K) | Medium | [C++](problems/math-and-bits/1015-Smallest-Integer-Divisible-by-K/solution.cpp) |
 | 1017 | [Convert to Base 2](problems/math-and-bits/1017-Convert-to-Base-2) | Medium | [C++](problems/math-and-bits/1017-Convert-to-Base-2/solution.cpp) |
 | 1019 | [Next Greater Node In Linked List](problems/linked-lists/1019-Next-Greater-Node-In-Linked-List) | Medium | [C++](problems/linked-lists/1019-Next-Greater-Node-In-Linked-List/solution.cpp) |
 | 1020 | [Number of Enclaves](problems/graphs/1020-Number-of-Enclaves) | Medium | [C++](problems/graphs/1020-Number-of-Enclaves/solution.cpp) |
+| 1021 | [Remove Outermost Parentheses](problems/stacks-and-queues/1021-Remove-Outermost-Parentheses) | Easy | [C++](problems/stacks-and-queues/1021-Remove-Outermost-Parentheses/solution.cpp) |
+| 1022 | [Sum of Root To Leaf Binary Numbers](problems/binary-trees/1022-Sum-of-Root-To-Leaf-Binary-Numbers) | Easy | [C++](problems/binary-trees/1022-Sum-of-Root-To-Leaf-Binary-Numbers/solution.cpp) |
 | 1024 | [Video Stitching](problems/greedy-and-sorting/1024-Video-Stitching) | Medium | [C++](problems/greedy-and-sorting/1024-Video-Stitching/solution.cpp) |
 | 1025 | [Divisor Game](problems/dp-and-backtracking/1025-Divisor-Game) | Easy | [C++](problems/dp-and-backtracking/1025-Divisor-Game/solution.cpp) |
 | 1026 | [Maximum Difference Between Node and Ancestor](problems/binary-trees/1026-Maximum-Difference-Between-Node-and-Ancestor) | Medium | [C++](problems/binary-trees/1026-Maximum-Difference-Between-Node-and-Ancestor/solution.cpp) |
 | 1027 | [Longest Arithmetic Subsequence](problems/dp-and-backtracking/1027-Longest-Arithmetic-Subsequence) | Medium | [C++](problems/dp-and-backtracking/1027-Longest-Arithmetic-Subsequence/solution.cpp) |
+| 1028 | [Recover a Tree From Preorder Traversal](problems/binary-trees/1028-Recover-a-Tree-From-Preorder-Traversal) | Hard | [C++](problems/binary-trees/1028-Recover-a-Tree-From-Preorder-Traversal/solution.cpp) |
 | 1029 | [Two City Scheduling](problems/greedy-and-sorting/1029-Two-City-Scheduling) | Medium | [C++](problems/greedy-and-sorting/1029-Two-City-Scheduling/solution.cpp) |
 | 1035 | [Uncrossed Lines](problems/dp-and-backtracking/1035-Uncrossed-Lines) | Medium | [C++](problems/dp-and-backtracking/1035-Uncrossed-Lines/solution.cpp) |
+| 1038 | [Binary Search Tree to Greater Sum Tree](problems/binary-trees/1038-Binary-Search-Tree-to-Greater-Sum-Tree) | Medium | [C++](problems/binary-trees/1038-Binary-Search-Tree-to-Greater-Sum-Tree/solution.cpp) |
 | 1039 | [Minimum Score Triangulation of Polygon](problems/dp-and-backtracking/1039-Minimum-Score-Triangulation-of-Polygon) | Medium | [C++](problems/dp-and-backtracking/1039-Minimum-Score-Triangulation-of-Polygon/solution.cpp) |
 | 1042 | [Flower Planting With No Adjacent](problems/graphs/1042-Flower-Planting-With-No-Adjacent) | Medium | [C++](problems/graphs/1042-Flower-Planting-With-No-Adjacent/solution.cpp) |
 | 1043 | [Partition Array for Maximum Sum](problems/dp-and-backtracking/1043-Partition-Array-for-Maximum-Sum) | Medium | [C++](problems/dp-and-backtracking/1043-Partition-Array-for-Maximum-Sum/solution.cpp) |
@@ -1658,10 +1831,14 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1052 | [Grumpy Bookstore Owner](problems/two-pointers-and-sliding-window/1052-Grumpy-Bookstore-Owner) | Medium | [C++](problems/two-pointers-and-sliding-window/1052-Grumpy-Bookstore-Owner/solution.cpp) |
 | 1054 | [Distant Barcodes](problems/greedy-and-sorting/1054-Distant-Barcodes) | Medium | [C++](problems/greedy-and-sorting/1054-Distant-Barcodes/solution.cpp) |
 | 1060 | [Missing Element in Sorted Array](problems/binary-search/1060-Missing-Element-in-Sorted-Array) | Medium | [C++](problems/binary-search/1060-Missing-Element-in-Sorted-Array/solution.cpp) |
+| 1064 | [Fixed Point](problems/binary-search/1064-Fixed-Point) | Easy | [C++](problems/binary-search/1064-Fixed-Point/solution.cpp) |
 | 1068 | [Product Sales Analysis I](problems/sql/1068-Product-Sales-Analysis-I) | Easy | [SQL](problems/sql/1068-Product-Sales-Analysis-I/solution.sql) |
 | 1070 | [Product Sales Analysis III](problems/sql/1070-Product-Sales-Analysis-III) | Medium | [SQL](problems/sql/1070-Product-Sales-Analysis-III/solution.sql) |
 | 1071 | [Greatest Common Divisor of Strings](problems/math-and-bits/1071-Greatest-Common-Divisor-of-Strings) | Easy | [C++](problems/math-and-bits/1071-Greatest-Common-Divisor-of-Strings/solution.cpp) |
 | 1075 | [Project Employees I](problems/sql/1075-Project-Employees-I) | Easy | [SQL](problems/sql/1075-Project-Employees-I/solution.sql) |
+| 1079 | [Letter Tile Possibilities](problems/dp-and-backtracking/1079-Letter-Tile-Possibilities) | Medium | [C++](problems/dp-and-backtracking/1079-Letter-Tile-Possibilities/solution.cpp) |
+| 1081 | [Smallest Subsequence of Distinct Characters](problems/stacks-and-queues/1081-Smallest-Subsequence-of-Distinct-Characters) | Medium | [C++](problems/stacks-and-queues/1081-Smallest-Subsequence-of-Distinct-Characters/solution.cpp) |
+| 1089 | [Duplicate Zeros](problems/arrays-and-strings/1089-Duplicate-Zeros) | Easy | [C++](problems/arrays-and-strings/1089-Duplicate-Zeros/solution.cpp) |
 | 1090 | [Largest Values From Labels](problems/greedy-and-sorting/1090-Largest-Values-From-Labels) | Medium | [C++](problems/greedy-and-sorting/1090-Largest-Values-From-Labels/solution.cpp) |
 | 1091 | [Shortest Path in Binary Matrix](problems/graphs/1091-Shortest-Path-in-Binary-Matrix) | Medium | [C++](problems/graphs/1091-Shortest-Path-in-Binary-Matrix/solution.cpp) |
 | 1092 | [Shortest Common Supersequence](problems/dp-and-backtracking/1092-Shortest-Common-Supersequence) | Hard | [C++](problems/dp-and-backtracking/1092-Shortest-Common-Supersequence/solution.cpp) |
@@ -1669,11 +1846,16 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1095 | [Find in Mountain Array](problems/binary-search/1095-Find-in-Mountain-Array) | Hard | [C++](problems/binary-search/1095-Find-in-Mountain-Array/solution.cpp) |
 | 1105 | [Filling Bookcase Shelves](problems/dp-and-backtracking/1105-Filling-Bookcase-Shelves) | Medium | [C++](problems/dp-and-backtracking/1105-Filling-Bookcase-Shelves/solution.cpp) |
 | 1106 | [Parsing A Boolean Expression](problems/stacks-and-queues/1106-Parsing-A-Boolean-Expression) | Medium | [C++](problems/stacks-and-queues/1106-Parsing-A-Boolean-Expression/solution.cpp) |
+| 1110 | [Delete Nodes And Return Forest](problems/binary-trees/1110-Delete-Nodes-And-Return-Forest) | Medium | [C++](problems/binary-trees/1110-Delete-Nodes-And-Return-Forest/solution.cpp) |
+| 1122 | [Relative Sort Array](problems/arrays-and-strings/1122-Relative-Sort-Array) | Easy | [C++](problems/arrays-and-strings/1122-Relative-Sort-Array/solution.cpp) |
+| 1123 | [Lowest Common Ancestor of Deepest Leaves](problems/binary-trees/1123-Lowest-Common-Ancestor-of-Deepest-Leaves) | Medium | [C++](problems/binary-trees/1123-Lowest-Common-Ancestor-of-Deepest-Leaves/solution.cpp) |
 | 1124 | [Longest Well Performing Interval](problems/stacks-and-queues/1124-Longest-Well-Performing-Interval) | Medium | [C++](problems/stacks-and-queues/1124-Longest-Well-Performing-Interval/solution.cpp) |
+| 1128 | [Number of Equivalent Domino Pairs](problems/arrays-and-strings/1128-Number-of-Equivalent-Domino-Pairs) | Easy | [C++](problems/arrays-and-strings/1128-Number-of-Equivalent-Domino-Pairs/solution.cpp) |
 | 1129 | [Shortest Path with Alternating Colors](problems/graphs/1129-Shortest-Path-with-Alternating-Colors) | Medium | [C++](problems/graphs/1129-Shortest-Path-with-Alternating-Colors/solution.cpp) |
 | 1130 | [Minimum Cost Tree From Leaf Values](problems/dp-and-backtracking/1130-Minimum-Cost-Tree-From-Leaf-Values) | Medium | [C++](problems/dp-and-backtracking/1130-Minimum-Cost-Tree-From-Leaf-Values/solution.cpp) |
 | 1135 | [Connecting Cities With Minimum Cost](problems/graphs/1135-Connecting-Cities-With-Minimum-Cost) | Medium | [C++](problems/graphs/1135-Connecting-Cities-With-Minimum-Cost/solution.cpp) |
 | 1137 | [N th Tribonacci Number](problems/dp-and-backtracking/1137-N-th-Tribonacci-Number) | Easy | [C++](problems/dp-and-backtracking/1137-N-th-Tribonacci-Number/solution.cpp) |
+| 1139 | [Largest 1 Bordered Square](problems/dp-and-backtracking/1139-Largest-1-Bordered-Square) | Medium | [C++](problems/dp-and-backtracking/1139-Largest-1-Bordered-Square/solution.cpp) |
 | 1140 | [Stone Game II](problems/dp-and-backtracking/1140-Stone-Game-II) | Medium | [C++](problems/dp-and-backtracking/1140-Stone-Game-II/solution.cpp) |
 | 1141 | [User Activity for the Past 30 Days I](problems/sql/1141-User-Activity-for-the-Past-30-Days-I) | Easy | [SQL](problems/sql/1141-User-Activity-for-the-Past-30-Days-I/solution.sql), [Notes](problems/sql/1141-User-Activity-for-the-Past-30-Days-I/readme.md) |
 | 1143 | [Longest Common Subsequence](problems/dp-and-backtracking/1143-Longest-Common-Subsequence) | Medium | [C++](problems/dp-and-backtracking/1143-Longest-Common-Subsequence/solution.cpp) |
@@ -1681,22 +1863,28 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1148 | [Article Views I](problems/sql/1148-Article-Views-I) | Easy | [SQL](problems/sql/1148-Article-Views-I/solution.sql) |
 | 1150 | [Check If a Number Is Majority Element in a Sorted Array](problems/binary-search/1150-Check-If-a-Number-Is-Majority-Element-in-a-Sorted-Array) | Easy | [C++](problems/binary-search/1150-Check-If-a-Number-Is-Majority-Element-in-a-Sorted-Array/solution.cpp) |
 | 1155 | [Number of Dice Rolls With Target Sum](problems/dp-and-backtracking/1155-Number-of-Dice-Rolls-With-Target-Sum) | Medium | [C++](problems/dp-and-backtracking/1155-Number-of-Dice-Rolls-With-Target-Sum/solution.cpp) |
+| 1160 | [Find Words That Can Be Formed by Characters](problems/arrays-and-strings/1160-Find-Words-That-Can-Be-Formed-by-Characters) | Easy | [C++](problems/arrays-and-strings/1160-Find-Words-That-Can-Be-Formed-by-Characters/solution.cpp) |
+| 1161 | [Maximum Level Sum of a Binary Tree](problems/binary-trees/1161-Maximum-Level-Sum-of-a-Binary-Tree) | Medium | [C++](problems/binary-trees/1161-Maximum-Level-Sum-of-a-Binary-Tree/solution.cpp) |
 | 1162 | [As Far from Land as Possible](problems/graphs/1162-As-Far-from-Land-as-Possible) | Medium | [C++](problems/graphs/1162-As-Far-from-Land-as-Possible/solution.cpp) |
 | 1171 | [Remove Zero Sum Consecutive Nodes from Linked List](problems/linked-lists/1171-Remove-Zero-Sum-Consecutive-Nodes-from-Linked-List) | Medium | [C++](problems/linked-lists/1171-Remove-Zero-Sum-Consecutive-Nodes-from-Linked-List/solution.cpp) |
 | 1174 | [Immediate Food Delivery II](problems/sql/1174-Immediate-Food-Delivery-II) | Medium | [SQL](problems/sql/1174-Immediate-Food-Delivery-II/solution.sql) |
 | 1175 | [Prime Arrangements](problems/math-and-bits/1175-Prime-Arrangements) | Easy | [C++](problems/math-and-bits/1175-Prime-Arrangements/solution.cpp) |
+| 1184 | [Distance Between Bus Stops](problems/arrays-and-strings/1184-Distance-Between-Bus-Stops) | Easy | [C++](problems/arrays-and-strings/1184-Distance-Between-Bus-Stops/solution.cpp) |
 | 1187 | [Make Array Strictly Increasing](problems/dp-and-backtracking/1187-Make-Array-Strictly-Increasing) | Hard | [C++](problems/dp-and-backtracking/1187-Make-Array-Strictly-Increasing/solution.cpp) |
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](problems/stacks-and-queues/1190-Reverse-Substrings-Between-Each-Pair-of-Parentheses) | Medium | [C++](problems/stacks-and-queues/1190-Reverse-Substrings-Between-Each-Pair-of-Parentheses/solution.cpp) |
 | 1192 | [Critical Connections in a Network](problems/graphs/1192-Critical-Connections-in-a-Network) | Medium | [C++](problems/graphs/1192-Critical-Connections-in-a-Network/solution.cpp) |
 | 1193 | [Monthly Transactions I](problems/sql/1193-Monthly-Transactions-I) | Medium | [SQL](problems/sql/1193-Monthly-Transactions-I/solution.sql) |
+| 1200 | [Minimum Absolute Difference](problems/arrays-and-strings/1200-Minimum-Absolute-Difference) | Easy | [C++](problems/arrays-and-strings/1200-Minimum-Absolute-Difference/solution.cpp) |
 | 1201 | [Ugly Number III](problems/binary-search/1201-Ugly-Number-III) | Medium | [C++](problems/binary-search/1201-Ugly-Number-III/solution.cpp) |
 | 1202 | [Smallest String With Swaps](problems/graphs/1202-Smallest-String-With-Swaps) | Medium | [C++](problems/graphs/1202-Smallest-String-With-Swaps/solution.cpp) |
 | 1207 | [Unique Number of Occurrences](problems/arrays-and-strings/1207-Unique-Number-of-Occurrences) | Easy | [C++](problems/arrays-and-strings/1207-Unique-Number-of-Occurrences/solution.cpp) |
 | 1208 | [Get Equal Substrings Within Budget](problems/two-pointers-and-sliding-window/1208-Get-Equal-Substrings-Within-Budget) | Medium | [C++](problems/two-pointers-and-sliding-window/1208-Get-Equal-Substrings-Within-Budget/solution.cpp) |
 | 1209 | [Remove All Adjacent Duplicates in String II](problems/stacks-and-queues/1209-Remove-All-Adjacent-Duplicates-in-String-II) | Medium | [C++](problems/stacks-and-queues/1209-Remove-All-Adjacent-Duplicates-in-String-II/solution.cpp) |
 | 1211 | [Queries Quality and Percentage](problems/sql/1211-Queries-Quality-and-Percentage) | Easy | [SQL](problems/sql/1211-Queries-Quality-and-Percentage/solution.sql) |
+| 1213 | [Intersection of Three Sorted Arrays](problems/binary-search/1213-Intersection-of-Three-Sorted-Arrays) | Easy | [C++](problems/binary-search/1213-Intersection-of-Three-Sorted-Arrays/solution.cpp) |
 | 1218 | [Longest Arithmetic Subsequence of Given Difference](problems/dp-and-backtracking/1218-Longest-Arithmetic-Subsequence-of-Given-Difference) | Medium | [C++](problems/dp-and-backtracking/1218-Longest-Arithmetic-Subsequence-of-Given-Difference/solution.cpp) |
 | 1220 | [Count Vowels Permutation](problems/dp-and-backtracking/1220-Count-Vowels-Permutation) | Medium | [C++](problems/dp-and-backtracking/1220-Count-Vowels-Permutation/solution.cpp) |
+| 1223 | [Dice Roll Simulation](problems/dp-and-backtracking/1223-Dice-Roll-Simulation) | Hard | [C++](problems/dp-and-backtracking/1223-Dice-Roll-Simulation/solution.cpp) |
 | 1231 | [Divide Chocolate](problems/binary-search/1231-Divide-Chocolate) | Hard | [C++](problems/binary-search/1231-Divide-Chocolate/solution.cpp) |
 | 1234 | [Replace the Substring for Balanced String](problems/two-pointers-and-sliding-window/1234-Replace-the-Substring-for-Balanced-String) | Medium | [C++](problems/two-pointers-and-sliding-window/1234-Replace-the-Substring-for-Balanced-String/solution.cpp) |
 | 1235 | [Maximum Profit in Job Scheduling](problems/dp-and-backtracking/1235-Maximum-Profit-in-Job-Scheduling) | Hard | [C++](problems/dp-and-backtracking/1235-Maximum-Profit-in-Job-Scheduling/solution.cpp) |
@@ -1706,134 +1894,244 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 1250 | [Check If It Is a Good Array](problems/math-and-bits/1250-Check-If-It-Is-a-Good-Array) | Medium | [C++](problems/math-and-bits/1250-Check-If-It-Is-a-Good-Array/solution.cpp) |
 | 1251 | [Average Selling Price](problems/sql/1251-Average-Selling-Price) | Easy | [SQL](problems/sql/1251-Average-Selling-Price/solution.sql) |
 | 1254 | [Number of Closed Islands](problems/graphs/1254-Number-of-Closed-Islands) | Medium | [C++](problems/graphs/1254-Number-of-Closed-Islands/solution.cpp) |
+| 1255 | [Maximum Score Words Formed by Letters](problems/dp-and-backtracking/1255-Maximum-Score-Words-Formed-by-Letters) | Hard | [C++](problems/dp-and-backtracking/1255-Maximum-Score-Words-Formed-by-Letters/solution.cpp) |
+| 1260 | [Shift 2D Grid](problems/arrays-and-strings/1260-Shift-2D-Grid) | Easy | [C++](problems/arrays-and-strings/1260-Shift-2D-Grid/solution.cpp) |
 | 1262 | [Greatest Sum Divisible by Three](problems/dp-and-backtracking/1262-Greatest-Sum-Divisible-by-Three) | Medium | [C++](problems/dp-and-backtracking/1262-Greatest-Sum-Divisible-by-Three/solution.cpp) |
 | 1267 | [Count Servers that Communicate](problems/graphs/1267-Count-Servers-that-Communicate) | Medium | [C++](problems/graphs/1267-Count-Servers-that-Communicate/solution.cpp) |
+| 1269 | [Number of Ways to Stay in the Same Place After Some Steps](problems/dp-and-backtracking/1269-Number-of-Ways-to-Stay-in-the-Same-Place-After-Some-Steps) | Hard | [C++](problems/dp-and-backtracking/1269-Number-of-Ways-to-Stay-in-the-Same-Place-After-Some-Steps/solution.cpp) |
 | 1277 | [Count Square Submatrices with All Ones](problems/dp-and-backtracking/1277-Count-Square-Submatrices-with-All-Ones) | Medium | [C++](problems/dp-and-backtracking/1277-Count-Square-Submatrices-with-All-Ones/solution.cpp) |
 | 1280 | [Students and Examinations](problems/sql/1280-Students-and-Examinations) | Easy | [SQL](problems/sql/1280-Students-and-Examinations/solution.sql) |
 | 1283 | [Find the Smallest Divisor Given a Threshold](problems/binary-search/1283-Find-the-Smallest-Divisor-Given-a-Threshold) | Medium | [C++](problems/binary-search/1283-Find-the-Smallest-Divisor-Given-a-Threshold/solution.cpp) |
+| 1287 | [Element Appearing More Than 25 In Sorted Array](problems/arrays-and-strings/1287-Element-Appearing-More-Than-25-In-Sorted-Array) | Easy | [C++](problems/arrays-and-strings/1287-Element-Appearing-More-Than-25-In-Sorted-Array/solution.cpp) |
 | 1288 | [Remove Covered Intervals](problems/greedy-and-sorting/1288-Remove-Covered-Intervals) | Medium | [C++](problems/greedy-and-sorting/1288-Remove-Covered-Intervals/solution.cpp) |
+| 1289 | [Minimum Falling Path Sum II](problems/dp-and-backtracking/1289-Minimum-Falling-Path-Sum-II) | Hard | [C++](problems/dp-and-backtracking/1289-Minimum-Falling-Path-Sum-II/solution.cpp) |
 | 1290 | [Convert Binary Number in a Linked List to Integer](problems/linked-lists/1290-Convert-Binary-Number-in-a-Linked-List-to-Integer) | Easy | [C++](problems/linked-lists/1290-Convert-Binary-Number-in-a-Linked-List-to-Integer/solution.cpp) |
 | 1295 | [Find Numbers with Even Number of Digits](problems/arrays-and-strings/1295-Find-Numbers-with-Even-Number-of-Digits) | Easy | [C++](problems/arrays-and-strings/1295-Find-Numbers-with-Even-Number-of-Digits/solution.cpp) |
 | 1300 | [Sum of Mutated Array Closest to Target](problems/binary-search/1300-Sum-of-Mutated-Array-Closest-to-Target) | Medium | [C++](problems/binary-search/1300-Sum-of-Mutated-Array-Closest-to-Target/solution.cpp) |
+| 1302 | [Deepest Leaves Sum](problems/binary-trees/1302-Deepest-Leaves-Sum) | Medium | [C++](problems/binary-trees/1302-Deepest-Leaves-Sum/solution.cpp) |
+| 1304 | [Find N Unique Integers Sum up to Zero](problems/arrays-and-strings/1304-Find-N-Unique-Integers-Sum-up-to-Zero) | Easy | [C++](problems/arrays-and-strings/1304-Find-N-Unique-Integers-Sum-up-to-Zero/solution.cpp) |
+| 1305 | [All Elements in Two Binary Search Trees](problems/binary-trees/1305-All-Elements-in-Two-Binary-Search-Trees) | Medium | [C++](problems/binary-trees/1305-All-Elements-in-Two-Binary-Search-Trees/solution.cpp) |
 | 1306 | [Jump Game III](problems/graphs/1306-Jump-Game-III) | Medium | [C++](problems/graphs/1306-Jump-Game-III/solution.cpp) |
 | 1310 | [XOR Queries of a Subarray](problems/math-and-bits/1310-XOR-Queries-of-a-Subarray) | Medium | [C++](problems/math-and-bits/1310-XOR-Queries-of-a-Subarray/solution.cpp) |
 | 1312 | [Minimum Insertion Steps to Make a String Palindrome](problems/dp-and-backtracking/1312-Minimum-Insertion-Steps-to-Make-a-String-Palindrome) | Medium | [C++](problems/dp-and-backtracking/1312-Minimum-Insertion-Steps-to-Make-a-String-Palindrome/solution.cpp) |
+| 1313 | [Decompress Run Length Encoded List](problems/arrays-and-strings/1313-Decompress-Run-Length-Encoded-List) | Easy | [C++](problems/arrays-and-strings/1313-Decompress-Run-Length-Encoded-List/solution.cpp) |
+| 1315 | [Sum of Nodes with Even Valued Grandparent](problems/binary-trees/1315-Sum-of-Nodes-with-Even-Valued-Grandparent) | Medium | [C++](problems/binary-trees/1315-Sum-of-Nodes-with-Even-Valued-Grandparent/solution.cpp) |
+| 1318 | [Minimum Flips to Make a OR b Equal to c](problems/math-and-bits/1318-Minimum-Flips-to-Make-a-OR-b-Equal-to-c) | Medium | [C++](problems/math-and-bits/1318-Minimum-Flips-to-Make-a-OR-b-Equal-to-c/solution.cpp) |
 | 1319 | [Number of Operations to Make Network Connected](problems/graphs/1319-Number-of-Operations-to-Make-Network-Connected) | Medium | [C++](problems/graphs/1319-Number-of-Operations-to-Make-Network-Connected/solution.cpp) |
 | 1321 | [Restaurant Growth](problems/sql/1321-Restaurant-Growth) | Medium | [SQL](problems/sql/1321-Restaurant-Growth/solution.sql) |
 | 1323 | [Maximum 69 Number](problems/greedy-and-sorting/1323-Maximum-69-Number) | Easy | [C++](problems/greedy-and-sorting/1323-Maximum-69-Number/solution.cpp) |
+| 1325 | [Delete Leaves With a Given Value](problems/binary-trees/1325-Delete-Leaves-With-a-Given-Value) | Medium | [C++](problems/binary-trees/1325-Delete-Leaves-With-a-Given-Value/solution.cpp) |
 | 1326 | [Minimum Number of Taps to Open to Water a Garden](problems/greedy-and-sorting/1326-Minimum-Number-of-Taps-to-Open-to-Water-a-Garden) | Hard | [C++](problems/greedy-and-sorting/1326-Minimum-Number-of-Taps-to-Open-to-Water-a-Garden/solution.cpp) |
+| 1327 | [List the Products Ordered in a Period](problems/sql/1327-List-the-Products-Ordered-in-a-Period) | Easy | [SQL](problems/sql/1327-List-the-Products-Ordered-in-a-Period/solution.sql) |
+| 1331 | [Rank Transform of an Array](problems/arrays-and-strings/1331-Rank-Transform-of-an-Array) | Easy | [C++](problems/arrays-and-strings/1331-Rank-Transform-of-an-Array/solution.cpp) |
 | 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](problems/graphs/1334-Find-the-City-With-the-Smallest-Number-of-Neighbors-at-a-Threshold-Distance) | Medium | [C++](problems/graphs/1334-Find-the-City-With-the-Smallest-Number-of-Neighbors-at-a-Threshold-Distance/solution.cpp) |
 | 1335 | [Minimum Difficulty of a Job Schedule](problems/dp-and-backtracking/1335-Minimum-Difficulty-of-a-Job-Schedule) | Hard | [C++](problems/dp-and-backtracking/1335-Minimum-Difficulty-of-a-Job-Schedule/solution.cpp) |
+| 1337 | [The K Weakest Rows in a Matrix](problems/binary-search/1337-The-K-Weakest-Rows-in-a-Matrix) | Easy | [C++](problems/binary-search/1337-The-K-Weakest-Rows-in-a-Matrix/solution.cpp) |
 | 1338 | [Reduce Array Size to The Half](problems/greedy-and-sorting/1338-Reduce-Array-Size-to-The-Half) | Medium | [C++](problems/greedy-and-sorting/1338-Reduce-Array-Size-to-The-Half/solution.cpp) |
+| 1339 | [Maximum Product of Splitted Binary Tree](problems/binary-trees/1339-Maximum-Product-of-Splitted-Binary-Tree) | Medium | [C++](problems/binary-trees/1339-Maximum-Product-of-Splitted-Binary-Tree/solution.cpp) |
+| 1340 | [Jump Game V](problems/dp-and-backtracking/1340-Jump-Game-V) | Hard | [C++](problems/dp-and-backtracking/1340-Jump-Game-V/solution.cpp) |
+| 1341 | [Movie Rating](problems/sql/1341-Movie-Rating) | Medium | [SQL](problems/sql/1341-Movie-Rating/solution.sql) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](problems/math-and-bits/1342-Number-of-Steps-to-Reduce-a-Number-to-Zero) | Easy | [C++](problems/math-and-bits/1342-Number-of-Steps-to-Reduce-a-Number-to-Zero/solution.cpp) |
+| 1346 | [Check If N and Its Double Exist](problems/arrays-and-strings/1346-Check-If-N-and-Its-Double-Exist) | Easy | [C++](problems/arrays-and-strings/1346-Check-If-N-and-Its-Double-Exist/solution.cpp) |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](problems/binary-search/1351-Count-Negative-Numbers-in-a-Sorted-Matrix) | Easy | [C++](problems/binary-search/1351-Count-Negative-Numbers-in-a-Sorted-Matrix/solution.cpp) |
 | 1352 | [Product of the Last K Numbers](problems/design/1352-Product-of-the-Last-K-Numbers) | Medium | [C++](problems/design/1352-Product-of-the-Last-K-Numbers/solution.cpp) |
 | 1353 | [Maximum Number of Events That Can Be Attended](problems/greedy-and-sorting/1353-Maximum-Number-of-Events-That-Can-Be-Attended) | Medium | [C++](problems/greedy-and-sorting/1353-Maximum-Number-of-Events-That-Can-Be-Attended/solution.cpp) |
 | 1358 | [Number of Substrings Containing All Three Characters](problems/two-pointers-and-sliding-window/1358-Number-of-Substrings-Containing-All-Three-Characters) | Medium | [C++](problems/two-pointers-and-sliding-window/1358-Number-of-Substrings-Containing-All-Three-Characters/solution.cpp) |
 | 1359 | [Count All Valid Pickup and Delivery Options](problems/dp-and-backtracking/1359-Count-All-Valid-Pickup-and-Delivery-Options) | Hard | [C++](problems/dp-and-backtracking/1359-Count-All-Valid-Pickup-and-Delivery-Options/solution.cpp) |
+| 1361 | [Validate Binary Tree Nodes](problems/graphs/1361-Validate-Binary-Tree-Nodes) | Medium | [C++](problems/graphs/1361-Validate-Binary-Tree-Nodes/solution.cpp) |
+| 1365 | [How Many Numbers Are Smaller Than the Current Number](problems/arrays-and-strings/1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number) | Easy | [C++](problems/arrays-and-strings/1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number/solution.cpp) |
+| 1367 | [Linked List in Binary Tree](problems/binary-trees/1367-Linked-List-in-Binary-Tree) | Medium | [C++](problems/binary-trees/1367-Linked-List-in-Binary-Tree/solution.cpp) |
+| 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](problems/graphs/1368-Minimum-Cost-to-Make-at-Least-One-Valid-Path-in-a-Grid) | Hard | [C++](problems/graphs/1368-Minimum-Cost-to-Make-at-Least-One-Valid-Path-in-a-Grid/solution.cpp) |
 | 1372 | [Longest ZigZag Path in a Binary Tree](problems/binary-trees/1372-Longest-ZigZag-Path-in-a-Binary-Tree) | Medium | [C++](problems/binary-trees/1372-Longest-ZigZag-Path-in-a-Binary-Tree/solution.cpp) |
 | 1376 | [Time Needed to Inform All Employees](problems/graphs/1376-Time-Needed-to-Inform-All-Employees) | Medium | [C++](problems/graphs/1376-Time-Needed-to-Inform-All-Employees/solution.cpp) |
+| 1378 | [Replace Employee ID With The Unique Identifier](problems/sql/1378-Replace-Employee-ID-With-The-Unique-Identifier) | Easy | [SQL](problems/sql/1378-Replace-Employee-ID-With-The-Unique-Identifier/solution.sql) |
+| 1379 | [Find a Corresponding Node of a Binary Tree in a Clone of That Tree](problems/binary-trees/1379-Find-a-Corresponding-Node-of-a-Binary-Tree-in-a-Clone-of-That-Tree) | Easy | [C++](problems/binary-trees/1379-Find-a-Corresponding-Node-of-a-Binary-Tree-in-a-Clone-of-That-Tree/solution.cpp) |
 | 1381 | [Design a Stack With Increment Operation](problems/stacks-and-queues/1381-Design-a-Stack-With-Increment-Operation) | Medium | [C++](problems/stacks-and-queues/1381-Design-a-Stack-With-Increment-Operation/solution.cpp) |
-| 1383 | [Maximum Performance of a Team](problems/greedy-and-sorting/1383-Maximum-Performance-of-a-Team) | Hard | [C++](problems/greedy-and-sorting/1383-Maximum-Performance-of-a-Team/solution.cpp) |
+| 1382 | [Balance a Binary Search Tree](problems/binary-trees/1382-Balance-a-Binary-Search-Tree) | Medium | [C++](problems/binary-trees/1382-Balance-a-Binary-Search-Tree/solution.cpp) |
+| 1383 | [Maximum Performance of a Team](problems/greedy-and-sorting/1383-Maximum-Performance-of-a-Team) | Medium | [C++](problems/greedy-and-sorting/1383-Maximum-Performance-of-a-Team/solution.cpp) |
+| 1385 | [Find the Distance Value Between Two Arrays](problems/binary-search/1385-Find-the-Distance-Value-Between-Two-Arrays) | Easy | [C++](problems/binary-search/1385-Find-the-Distance-Value-Between-Two-Arrays/solution.cpp) |
+| 1387 | [Sort Integers by The Power Value](problems/dp-and-backtracking/1387-Sort-Integers-by-The-Power-Value) | Medium | [C++](problems/dp-and-backtracking/1387-Sort-Integers-by-The-Power-Value/solution.cpp) |
 | 1396 | [Design Underground System](problems/design/1396-Design-Underground-System) | Medium | [C++](problems/design/1396-Design-Underground-System/solution.cpp) |
 | 1400 | [Construct K Palindrome Strings](problems/greedy-and-sorting/1400-Construct-K-Palindrome-Strings) | Medium | [C++](problems/greedy-and-sorting/1400-Construct-K-Palindrome-Strings/solution.cpp) |
 | 1402 | [Reducing Dishes](problems/dp-and-backtracking/1402-Reducing-Dishes) | Hard | [C++](problems/dp-and-backtracking/1402-Reducing-Dishes/solution.cpp) |
+| 1403 | [Minimum Subsequence in Non Increasing Order](problems/greedy-and-sorting/1403-Minimum-Subsequence-in-Non-Increasing-Order) | Easy | [C++](problems/greedy-and-sorting/1403-Minimum-Subsequence-in-Non-Increasing-Order/solution.cpp) |
 | 1405 | [Longest Happy String](problems/greedy-and-sorting/1405-Longest-Happy-String) | Medium | [C++](problems/greedy-and-sorting/1405-Longest-Happy-String/solution.cpp) |
+| 1406 | [Stone Game III](problems/dp-and-backtracking/1406-Stone-Game-III) | Hard | [C++](problems/dp-and-backtracking/1406-Stone-Game-III/solution.cpp) |
 | 1411 | [Number of Ways to Paint N 3 Grid](problems/dp-and-backtracking/1411-Number-of-Ways-to-Paint-N-3-Grid) | Hard | [C++](problems/dp-and-backtracking/1411-Number-of-Ways-to-Paint-N-3-Grid/solution.cpp) |
+| 1414 | [Find the Minimum Number of Fibonacci Numbers Whose Sum Is K](problems/greedy-and-sorting/1414-Find-the-Minimum-Number-of-Fibonacci-Numbers-Whose-Sum-Is-K) | Medium | [C++](problems/greedy-and-sorting/1414-Find-the-Minimum-Number-of-Fibonacci-Numbers-Whose-Sum-Is-K/solution.cpp) |
 | 1416 | [Restore The Array](problems/dp-and-backtracking/1416-Restore-The-Array) | Hard | [C++](problems/dp-and-backtracking/1416-Restore-The-Array/solution.cpp) |
 | 1420 | [Build Array Where You Can Find The Maximum Exactly K Comparisons](problems/dp-and-backtracking/1420-Build-Array-Where-You-Can-Find-The-Maximum-Exactly-K-Comparisons) | Hard | [C++](problems/dp-and-backtracking/1420-Build-Array-Where-You-Can-Find-The-Maximum-Exactly-K-Comparisons/solution.cpp) |
+| 1423 | [Maximum Points You Can Obtain from Cards](problems/two-pointers-and-sliding-window/1423-Maximum-Points-You-Can-Obtain-from-Cards) | Medium | [C++](problems/two-pointers-and-sliding-window/1423-Maximum-Points-You-Can-Obtain-from-Cards/solution.cpp) |
 | 1428 | [Leftmost Column with at Least a One](problems/binary-search/1428-Leftmost-Column-with-at-Least-a-One) | Medium | [C++](problems/binary-search/1428-Leftmost-Column-with-at-Least-a-One/solution.cpp) |
+| 1434 | [Number of Ways to Wear Different Hats to Each Other](problems/dp-and-backtracking/1434-Number-of-Ways-to-Wear-Different-Hats-to-Each-Other) | Hard | [C++](problems/dp-and-backtracking/1434-Number-of-Ways-to-Wear-Different-Hats-to-Each-Other/solution.cpp) |
 | 1438 | [Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](problems/stacks-and-queues/1438-Longest-Continuous-Subarray-With-Absolute-Diff-Less-Than-or-Equal-to-Limit) | Medium | [C++](problems/stacks-and-queues/1438-Longest-Continuous-Subarray-With-Absolute-Diff-Less-Than-or-Equal-to-Limit/solution.cpp) |
+| 1441 | [Build an Array With Stack Operations](problems/stacks-and-queues/1441-Build-an-Array-With-Stack-Operations) | Medium | [C++](problems/stacks-and-queues/1441-Build-an-Array-With-Stack-Operations/solution.cpp) |
+| 1442 | [Count Triplets That Can Form Two Arrays of Equal XOR](problems/math-and-bits/1442-Count-Triplets-That-Can-Form-Two-Arrays-of-Equal-XOR) | Medium | [C++](problems/math-and-bits/1442-Count-Triplets-That-Can-Form-Two-Arrays-of-Equal-XOR/solution.cpp) |
+| 1443 | [Minimum Time to Collect All Apples in a Tree](problems/graphs/1443-Minimum-Time-to-Collect-All-Apples-in-a-Tree) | Medium | [C++](problems/graphs/1443-Minimum-Time-to-Collect-All-Apples-in-a-Tree/solution.cpp) |
+| 1444 | [Number of Ways of Cutting a Pizza](problems/dp-and-backtracking/1444-Number-of-Ways-of-Cutting-a-Pizza) | Hard | [C++](problems/dp-and-backtracking/1444-Number-of-Ways-of-Cutting-a-Pizza/solution.cpp) |
 | 1448 | [Count Good Nodes in Binary Tree](problems/binary-trees/1448-Count-Good-Nodes-in-Binary-Tree) | Medium | [C++](problems/binary-trees/1448-Count-Good-Nodes-in-Binary-Tree/solution.cpp) |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](problems/two-pointers-and-sliding-window/1456-Maximum-Number-of-Vowels-in-a-Substring-of-Given-Length) | Medium | [C++](problems/two-pointers-and-sliding-window/1456-Maximum-Number-of-Vowels-in-a-Substring-of-Given-Length/solution.cpp) |
+| 1457 | [Pseudo Palindromic Paths in a Binary Tree](problems/binary-trees/1457-Pseudo-Palindromic-Paths-in-a-Binary-Tree) | Medium | [C++](problems/binary-trees/1457-Pseudo-Palindromic-Paths-in-a-Binary-Tree/solution.cpp) |
 | 1458 | [Max Dot Product of Two Subsequences](problems/dp-and-backtracking/1458-Max-Dot-Product-of-Two-Subsequences) | Hard | [C++](problems/dp-and-backtracking/1458-Max-Dot-Product-of-Two-Subsequences/solution.cpp) |
 | 1462 | [Course Schedule IV](problems/graphs/1462-Course-Schedule-IV) | Medium | [C++](problems/graphs/1462-Course-Schedule-IV/solution.cpp) |
 | 1463 | [Cherry Pickup II](problems/dp-and-backtracking/1463-Cherry-Pickup-II) | Hard | [C++](problems/dp-and-backtracking/1463-Cherry-Pickup-II/solution.cpp) |
 | 1466 | [Reorder Routes to Make All Paths Lead to the City Zero](problems/graphs/1466-Reorder-Routes-to-Make-All-Paths-Lead-to-the-City-Zero) | Medium | [C++](problems/graphs/1466-Reorder-Routes-to-Make-All-Paths-Lead-to-the-City-Zero/solution.cpp) |
 | 1472 | [Design Browser History](problems/design/1472-Design-Browser-History) | Medium | [C++](problems/design/1472-Design-Browser-History/solution.cpp) |
+| 1473 | [Paint House III](problems/dp-and-backtracking/1473-Paint-House-III) | Hard | [C++](problems/dp-and-backtracking/1473-Paint-House-III/solution.cpp) |
 | 1474 | [Delete N Nodes After M Nodes of a Linked List](problems/linked-lists/1474-Delete-N-Nodes-After-M-Nodes-of-a-Linked-List) | Medium | [C++](problems/linked-lists/1474-Delete-N-Nodes-After-M-Nodes-of-a-Linked-List/solution.cpp) |
 | 1475 | [Final Prices With a Special Discount in a Shop](problems/stacks-and-queues/1475-Final-Prices-With-a-Special-Discount-in-a-Shop) | Easy | [C++](problems/stacks-and-queues/1475-Final-Prices-With-a-Special-Discount-in-a-Shop/solution.cpp) |
 | 1480 | [Running Sum of 1d Array](problems/arrays-and-strings/1480-Running-Sum-of-1d-Array) | Easy | [C++](problems/arrays-and-strings/1480-Running-Sum-of-1d-Array/solution.cpp) |
 | 1481 | [Least Number of Unique Integers after K Removals](problems/greedy-and-sorting/1481-Least-Number-of-Unique-Integers-after-K-Removals) | Medium | [C++](problems/greedy-and-sorting/1481-Least-Number-of-Unique-Integers-after-K-Removals/solution.cpp) |
 | 1482 | [Minimum Number of Days to Make m Bouquets](problems/binary-search/1482-Minimum-Number-of-Days-to-Make-m-Bouquets) | Medium | [C++](problems/binary-search/1482-Minimum-Number-of-Days-to-Make-m-Bouquets/solution.cpp) |
+| 1484 | [Group Sold Products By The Date](problems/sql/1484-Group-Sold-Products-By-The-Date) | Easy | [SQL](problems/sql/1484-Group-Sold-Products-By-The-Date/solution.sql) |
+| 1486 | [XOR Operation in an Array](problems/math-and-bits/1486-XOR-Operation-in-an-Array) | Easy | [C++](problems/math-and-bits/1486-XOR-Operation-in-an-Array/solution.cpp) |
+| 1489 | [Find Critical and Pseudo Critical Edges in Minimum Spanning Tree](problems/graphs/1489-Find-Critical-and-Pseudo-Critical-Edges-in-Minimum-Spanning-Tree) | Hard | [C++](problems/graphs/1489-Find-Critical-and-Pseudo-Critical-Edges-in-Minimum-Spanning-Tree/solution.cpp) |
 | 1492 | [The kth Factor of n](problems/math-and-bits/1492-The-kth-Factor-of-n) | Medium | [C++](problems/math-and-bits/1492-The-kth-Factor-of-n/solution.cpp) |
 | 1493 | [Longest Subarray of 1s After Deleting One Element](problems/two-pointers-and-sliding-window/1493-Longest-Subarray-of-1s-After-Deleting-One-Element) | Medium | [C++](problems/two-pointers-and-sliding-window/1493-Longest-Subarray-of-1s-After-Deleting-One-Element/solution.cpp) |
+| 1498 | [Number of Subsequences That Satisfy the Given Sum Condition](problems/two-pointers-and-sliding-window/1498-Number-of-Subsequences-That-Satisfy-the-Given-Sum-Condition) | Medium | [C++](problems/two-pointers-and-sliding-window/1498-Number-of-Subsequences-That-Satisfy-the-Given-Sum-Condition/solution.cpp) |
+| 1510 | [Stone Game IV](problems/dp-and-backtracking/1510-Stone-Game-IV) | Hard | [C++](problems/dp-and-backtracking/1510-Stone-Game-IV/solution.cpp) |
+| 1512 | [Number of Good Pairs](problems/math-and-bits/1512-Number-of-Good-Pairs) | Easy | [C++](problems/math-and-bits/1512-Number-of-Good-Pairs/solution.cpp) |
 | 1514 | [Path with Maximum Probability](problems/graphs/1514-Path-with-Maximum-Probability) | Medium | [C++](problems/graphs/1514-Path-with-Maximum-Probability/solution.cpp) |
+| 1517 | [Find Users With Valid E Mails](problems/sql/1517-Find-Users-With-Valid-E-Mails) | Easy | [SQL](problems/sql/1517-Find-Users-With-Valid-E-Mails/solution.sql) |
+| 1519 | [Number of Nodes in the Sub Tree With the Same Label](problems/graphs/1519-Number-of-Nodes-in-the-Sub-Tree-With-the-Same-Label) | Medium | [C++](problems/graphs/1519-Number-of-Nodes-in-the-Sub-Tree-With-the-Same-Label/solution.cpp) |
+| 1523 | [Count Odd Numbers in an Interval Range](problems/math-and-bits/1523-Count-Odd-Numbers-in-an-Interval-Range) | Easy | [C++](problems/math-and-bits/1523-Count-Odd-Numbers-in-an-Interval-Range/solution.cpp) |
+| 1526 | [Minimum Number of Increments on Subarrays to Form a Target Array](problems/dp-and-backtracking/1526-Minimum-Number-of-Increments-on-Subarrays-to-Form-a-Target-Array) | Hard | [C++](problems/dp-and-backtracking/1526-Minimum-Number-of-Increments-on-Subarrays-to-Form-a-Target-Array/solution.cpp) |
+| 1527 | [Patients With a Condition](problems/sql/1527-Patients-With-a-Condition) | Easy | [SQL](problems/sql/1527-Patients-With-a-Condition/solution.sql) |
+| 1533 | [Find the Index of the Large Integer](problems/binary-search/1533-Find-the-Index-of-the-Large-Integer) | Hard | [C++](problems/binary-search/1533-Find-the-Index-of-the-Large-Integer/solution.cpp) |
 | 1539 | [Kth Missing Positive Number](problems/binary-search/1539-Kth-Missing-Positive-Number) | Easy | [C++](problems/binary-search/1539-Kth-Missing-Positive-Number/solution.cpp) |
+| 1541 | [Minimum Insertions to Balance a Parentheses String](problems/stacks-and-queues/1541-Minimum-Insertions-to-Balance-a-Parentheses-String) | Medium | [C++](problems/stacks-and-queues/1541-Minimum-Insertions-to-Balance-a-Parentheses-String/solution.cpp) |
 | 1544 | [Make The String Great](problems/stacks-and-queues/1544-Make-The-String-Great) | Easy | [C++](problems/stacks-and-queues/1544-Make-The-String-Great/solution.cpp) |
 | 1547 | [Minimum Cost to Cut a Stick](problems/dp-and-backtracking/1547-Minimum-Cost-to-Cut-a-Stick) | Hard | [C++](problems/dp-and-backtracking/1547-Minimum-Cost-to-Cut-a-Stick/solution.cpp) |
 | 1552 | [Magnetic Force Between Two Balls](problems/binary-search/1552-Magnetic-Force-Between-Two-Balls) | Medium | [C++](problems/binary-search/1552-Magnetic-Force-Between-Two-Balls/solution.cpp) |
 | 1557 | [Minimum Number of Vertices to Reach All Nodes](problems/graphs/1557-Minimum-Number-of-Vertices-to-Reach-All-Nodes) | Medium | [C++](problems/graphs/1557-Minimum-Number-of-Vertices-to-Reach-All-Nodes/solution.cpp) |
+| 1559 | [Detect Cycles in 2D Grid](problems/graphs/1559-Detect-Cycles-in-2D-Grid) | Medium | [C++](problems/graphs/1559-Detect-Cycles-in-2D-Grid/solution.cpp) |
 | 1561 | [Maximum Number of Coins You Can Get](problems/greedy-and-sorting/1561-Maximum-Number-of-Coins-You-Can-Get) | Medium | [C++](problems/greedy-and-sorting/1561-Maximum-Number-of-Coins-You-Can-Get/solution.cpp) |
+| 1574 | [Shortest Subarray to be Removed to Make Array Sorted](problems/two-pointers-and-sliding-window/1574-Shortest-Subarray-to-be-Removed-to-Make-Array-Sorted) | Medium | [C++](problems/two-pointers-and-sliding-window/1574-Shortest-Subarray-to-be-Removed-to-Make-Array-Sorted/solution.cpp) |
 | 1575 | [Count All Possible Routes](problems/dp-and-backtracking/1575-Count-All-Possible-Routes) | Hard | [C++](problems/dp-and-backtracking/1575-Count-All-Possible-Routes/solution.cpp) |
+| 1578 | [Minimum Time to Make Rope Colorful](problems/greedy-and-sorting/1578-Minimum-Time-to-Make-Rope-Colorful) | Medium | [C++](problems/greedy-and-sorting/1578-Minimum-Time-to-Make-Rope-Colorful/solution.cpp) |
 | 1579 | [Remove Max Number of Edges to Keep Graph Fully Traversable](problems/graphs/1579-Remove-Max-Number-of-Edges-to-Keep-Graph-Fully-Traversable) | Hard | [C++](problems/graphs/1579-Remove-Max-Number-of-Edges-to-Keep-Graph-Fully-Traversable/solution.cpp) |
+| 1581 | [Customer Who Visited but Did Not Make Any Transactions](problems/sql/1581-Customer-Who-Visited-but-Did-Not-Make-Any-Transactions) | Easy | [SQL](problems/sql/1581-Customer-Who-Visited-but-Did-Not-Make-Any-Transactions/solution.sql) |
 | 1584 | [Min Cost to Connect All Points](problems/graphs/1584-Min-Cost-to-Connect-All-Points) | Medium | [C++](problems/graphs/1584-Min-Cost-to-Connect-All-Points/solution.cpp) |
+| 1594 | [Maximum Non Negative Product in a Matrix](problems/dp-and-backtracking/1594-Maximum-Non-Negative-Product-in-a-Matrix) | Medium | [C++](problems/dp-and-backtracking/1594-Maximum-Non-Negative-Product-in-a-Matrix/solution.cpp) |
+| 1598 | [Crawler Log Folder](problems/stacks-and-queues/1598-Crawler-Log-Folder) | Easy | [C++](problems/stacks-and-queues/1598-Crawler-Log-Folder/solution.cpp) |
 | 1603 | [Design Parking System](problems/design/1603-Design-Parking-System) | Easy | [C++](problems/design/1603-Design-Parking-System/solution.cpp) |
+| 1605 | [Find Valid Matrix Given Row and Column Sums](problems/greedy-and-sorting/1605-Find-Valid-Matrix-Given-Row-and-Column-Sums) | Medium | [C++](problems/greedy-and-sorting/1605-Find-Valid-Matrix-Given-Row-and-Column-Sums/solution.cpp) |
 | 1608 | [Special Array With X Elements Greater Than or Equal X](problems/binary-search/1608-Special-Array-With-X-Elements-Greater-Than-or-Equal-X) | Easy | [C++](problems/binary-search/1608-Special-Array-With-X-Elements-Greater-Than-or-Equal-X/solution.cpp) |
+| 1614 | [Maximum Nesting Depth of the Parentheses](problems/stacks-and-queues/1614-Maximum-Nesting-Depth-of-the-Parentheses) | Easy | [C++](problems/stacks-and-queues/1614-Maximum-Nesting-Depth-of-the-Parentheses/solution.cpp) |
+| 1615 | [Maximal Network Rank](problems/graphs/1615-Maximal-Network-Rank) | Medium | [C++](problems/graphs/1615-Maximal-Network-Rank/solution.cpp) |
 | 1626 | [Best Team With No Conflicts](problems/dp-and-backtracking/1626-Best-Team-With-No-Conflicts) | Medium | [C++](problems/dp-and-backtracking/1626-Best-Team-With-No-Conflicts/solution.cpp) |
 | 1631 | [Path With Minimum Effort](problems/graphs/1631-Path-With-Minimum-Effort) | Medium | [C++](problems/graphs/1631-Path-With-Minimum-Effort/solution.cpp) |
+| 1633 | [Percentage of Users Attended a Contest](problems/sql/1633-Percentage-of-Users-Attended-a-Contest) | Easy | [SQL](problems/sql/1633-Percentage-of-Users-Attended-a-Contest/solution.sql) |
+| 1634 | [Add Two Polynomials Represented as Linked Lists](problems/linked-lists/1634-Add-Two-Polynomials-Represented-as-Linked-Lists) | Medium | [C++](problems/linked-lists/1634-Add-Two-Polynomials-Represented-as-Linked-Lists/solution.cpp) |
 | 1639 | [Number of Ways to Form a Target String Given a Dictionary](problems/dp-and-backtracking/1639-Number-of-Ways-to-Form-a-Target-String-Given-a-Dictionary) | Hard | [C++](problems/dp-and-backtracking/1639-Number-of-Ways-to-Form-a-Target-String-Given-a-Dictionary/solution.cpp) |
+| 1641 | [Count Sorted Vowel Strings](problems/dp-and-backtracking/1641-Count-Sorted-Vowel-Strings) | Medium | [C++](problems/dp-and-backtracking/1641-Count-Sorted-Vowel-Strings/solution.cpp) |
 | 1642 | [Furthest Building You Can Reach](problems/greedy-and-sorting/1642-Furthest-Building-You-Can-Reach) | Medium | [C++](problems/greedy-and-sorting/1642-Furthest-Building-You-Can-Reach/solution.cpp) |
 | 1647 | [Minimum Deletions to Make Character Frequencies Unique](problems/greedy-and-sorting/1647-Minimum-Deletions-to-Make-Character-Frequencies-Unique) | Medium | [C++](problems/greedy-and-sorting/1647-Minimum-Deletions-to-Make-Character-Frequencies-Unique/solution.cpp) |
 | 1657 | [Determine if Two Strings Are Close](problems/arrays-and-strings/1657-Determine-if-Two-Strings-Are-Close) | Medium | [C++](problems/arrays-and-strings/1657-Determine-if-Two-Strings-Are-Close/solution.cpp) |
+| 1658 | [Minimum Operations to Reduce X to Zero](problems/two-pointers-and-sliding-window/1658-Minimum-Operations-to-Reduce-X-to-Zero) | Medium | [C++](problems/two-pointers-and-sliding-window/1658-Minimum-Operations-to-Reduce-X-to-Zero/solution.cpp) |
+| 1661 | [Average Time of Process per Machine](problems/sql/1661-Average-Time-of-Process-per-Machine) | Easy | [SQL](problems/sql/1661-Average-Time-of-Process-per-Machine/solution.sql) |
 | 1663 | [Smallest String With A Given Numeric Value](problems/greedy-and-sorting/1663-Smallest-String-With-A-Given-Numeric-Value) | Medium | [C++](problems/greedy-and-sorting/1663-Smallest-String-With-A-Given-Numeric-Value/solution.cpp) |
+| 1667 | [Fix Names in a Table](problems/sql/1667-Fix-Names-in-a-Table) | Easy | [SQL](problems/sql/1667-Fix-Names-in-a-Table/solution.sql) |
 | 1669 | [Merge In Between Linked Lists](problems/linked-lists/1669-Merge-In-Between-Linked-Lists) | Medium | [C++](problems/linked-lists/1669-Merge-In-Between-Linked-Lists/solution.cpp) |
 | 1672 | [Richest Customer Wealth](problems/arrays-and-strings/1672-Richest-Customer-Wealth) | Easy | [C++](problems/arrays-and-strings/1672-Richest-Customer-Wealth/solution.cpp) |
 | 1673 | [Find the Most Competitive Subsequence](problems/stacks-and-queues/1673-Find-the-Most-Competitive-Subsequence) | Medium | [C++](problems/stacks-and-queues/1673-Find-the-Most-Competitive-Subsequence/solution.cpp) |
 | 1679 | [Max Number of K Sum Pairs](problems/two-pointers-and-sliding-window/1679-Max-Number-of-K-Sum-Pairs) | Medium | [C++ (2)](problems/two-pointers-and-sliding-window/1679-Max-Number-of-K-Sum-Pairs) |
+| 1680 | [Concatenation of Consecutive Binary Numbers](problems/math-and-bits/1680-Concatenation-of-Consecutive-Binary-Numbers) | Medium | [C++](problems/math-and-bits/1680-Concatenation-of-Consecutive-Binary-Numbers/solution.cpp) |
+| 1695 | [Maximum Erasure Value](problems/two-pointers-and-sliding-window/1695-Maximum-Erasure-Value) | Medium | [C++](problems/two-pointers-and-sliding-window/1695-Maximum-Erasure-Value/solution.cpp) |
+| 1696 | [Jump Game VI](problems/dp-and-backtracking/1696-Jump-Game-VI) | Medium | [C++](problems/dp-and-backtracking/1696-Jump-Game-VI/solution.cpp) |
+| 1697 | [Checking Existence of Edge Length Limited Paths](problems/graphs/1697-Checking-Existence-of-Edge-Length-Limited-Paths) | Hard | [C++](problems/graphs/1697-Checking-Existence-of-Edge-Length-Limited-Paths/solution.cpp) |
+| 1700 | [Number of Students Unable to Eat Lunch](problems/stacks-and-queues/1700-Number-of-Students-Unable-to-Eat-Lunch) | Easy | [C++](problems/stacks-and-queues/1700-Number-of-Students-Unable-to-Eat-Lunch/solution.cpp) |
 | 1710 | [Maximum Units on a Truck](problems/greedy-and-sorting/1710-Maximum-Units-on-a-Truck) | Easy | [C++](problems/greedy-and-sorting/1710-Maximum-Units-on-a-Truck/solution.cpp) |
+| 1717 | [Maximum Score From Removing Substrings](problems/greedy-and-sorting/1717-Maximum-Score-From-Removing-Substrings) | Medium | [C++](problems/greedy-and-sorting/1717-Maximum-Score-From-Removing-Substrings/solution.cpp) |
+| 1720 | [Decode XORed Array](problems/math-and-bits/1720-Decode-XORed-Array) | Easy | [C++](problems/math-and-bits/1720-Decode-XORed-Array/solution.cpp) |
 | 1721 | [Swapping Nodes in a Linked List](problems/linked-lists/1721-Swapping-Nodes-in-a-Linked-List) | Medium | [C++](problems/linked-lists/1721-Swapping-Nodes-in-a-Linked-List/solution.cpp) |
 | 1732 | [Find the Highest Altitude](problems/arrays-and-strings/1732-Find-the-Highest-Altitude) | Easy | [C++](problems/arrays-and-strings/1732-Find-the-Highest-Altitude/solution.cpp) |
 | 1733 | [Minimum Number of People to Teach](problems/greedy-and-sorting/1733-Minimum-Number-of-People-to-Teach) | Medium | [C++](problems/greedy-and-sorting/1733-Minimum-Number-of-People-to-Teach/solution.cpp) |
+| 1749 | [Maximum Absolute Sum of Any Subarray](problems/dp-and-backtracking/1749-Maximum-Absolute-Sum-of-Any-Subarray) | Medium | [C++](problems/dp-and-backtracking/1749-Maximum-Absolute-Sum-of-Any-Subarray/solution.cpp) |
+| 1750 | [Minimum Length of String After Deleting Similar Ends](problems/two-pointers-and-sliding-window/1750-Minimum-Length-of-String-After-Deleting-Similar-Ends) | Medium | [C++](problems/two-pointers-and-sliding-window/1750-Minimum-Length-of-String-After-Deleting-Similar-Ends/solution.cpp) |
 | 1757 | [Recyclable Low Fat Products](problems/sql/1757-Recyclable-Low-Fat-Products) | Easy | [SQL](problems/sql/1757-Recyclable-Low-Fat-Products/solution.sql), [Notes](problems/sql/1757-Recyclable-Low-Fat-Products/problem.md) |
 | 1760 | [Minimum Limit of Balls in a Bag](problems/binary-search/1760-Minimum-Limit-of-Balls-in-a-Bag) | Medium | [C++](problems/binary-search/1760-Minimum-Limit-of-Balls-in-a-Bag/solution.cpp) |
 | 1762 | [Buildings With an Ocean View](problems/stacks-and-queues/1762-Buildings-With-an-Ocean-View) | Medium | [C++](problems/stacks-and-queues/1762-Buildings-With-an-Ocean-View/solution.cpp) |
-| 1770 | [Maximum Score from Performing Multiplication Operations](problems/dp-and-backtracking/1770-Maximum-Score-from-Performing-Multiplication-Operations) | Medium | [C++](problems/dp-and-backtracking/1770-Maximum-Score-from-Performing-Multiplication-Operations/solution.cpp) |
+| 1770 | [Maximum Score from Performing Multiplication Operations](problems/dp-and-backtracking/1770-Maximum-Score-from-Performing-Multiplication-Operations) | Hard | [C++](problems/dp-and-backtracking/1770-Maximum-Score-from-Performing-Multiplication-Operations/solution.cpp) |
+| 1774 | [Closest Dessert Cost](problems/dp-and-backtracking/1774-Closest-Dessert-Cost) | Medium | [C++](problems/dp-and-backtracking/1774-Closest-Dessert-Cost/solution.cpp) |
+| 1786 | [Number of Restricted Paths From First to Last Node](problems/graphs/1786-Number-of-Restricted-Paths-From-First-to-Last-Node) | Medium | [C++](problems/graphs/1786-Number-of-Restricted-Paths-From-First-to-Last-Node/solution.cpp) |
 | 1791 | [Find Center of Star Graph](problems/graphs/1791-Find-Center-of-Star-Graph) | Easy | [C++](problems/graphs/1791-Find-Center-of-Star-Graph/solution.cpp) |
 | 1792 | [Maximum Average Pass Ratio](problems/stacks-and-queues/1792-Maximum-Average-Pass-Ratio) | Medium | [Python](problems/stacks-and-queues/1792-Maximum-Average-Pass-Ratio/solution.py) |
 | 1802 | [Maximum Value at a Given Index in a Bounded Array](problems/binary-search/1802-Maximum-Value-at-a-Given-Index-in-a-Bounded-Array) | Medium | [C++](problems/binary-search/1802-Maximum-Value-at-a-Given-Index-in-a-Bounded-Array/solution.cpp) |
 | 1823 | [Find the Winner of the Circular Game](problems/math-and-bits/1823-Find-the-Winner-of-the-Circular-Game) | Medium | [C++](problems/math-and-bits/1823-Find-the-Winner-of-the-Circular-Game/solution.cpp) |
+| 1824 | [Minimum Sideway Jumps](problems/dp-and-backtracking/1824-Minimum-Sideway-Jumps) | Medium | [C++](problems/dp-and-backtracking/1824-Minimum-Sideway-Jumps/solution.cpp) |
+| 1829 | [Maximum XOR for Each Query](problems/math-and-bits/1829-Maximum-XOR-for-Each-Query) | Medium | [C++](problems/math-and-bits/1829-Maximum-XOR-for-Each-Query/solution.cpp) |
 | 1833 | [Maximum Ice Cream Bars](problems/greedy-and-sorting/1833-Maximum-Ice-Cream-Bars) | Easy | [C++](problems/greedy-and-sorting/1833-Maximum-Ice-Cream-Bars/solution.cpp) |
+| 1834 | [Single Threaded CPU](problems/greedy-and-sorting/1834-Single-Threaded-CPU) | Medium | [C++](problems/greedy-and-sorting/1834-Single-Threaded-CPU/solution.cpp) |
+| 1836 | [Remove Duplicates From an Unsorted Linked List](problems/linked-lists/1836-Remove-Duplicates-From-an-Unsorted-Linked-List) | Medium | [C++](problems/linked-lists/1836-Remove-Duplicates-From-an-Unsorted-Linked-List/solution.cpp) |
+| 1838 | [Frequency of the Most Frequent Element](problems/two-pointers-and-sliding-window/1838-Frequency-of-the-Most-Frequent-Element) | Medium | [C++](problems/two-pointers-and-sliding-window/1838-Frequency-of-the-Most-Frequent-Element/solution.cpp) |
 | 1846 | [Maximum Element After Decreasing and Rearranging](problems/greedy-and-sorting/1846-Maximum-Element-After-Decreasing-and-Rearranging) | Medium | [C++](problems/greedy-and-sorting/1846-Maximum-Element-After-Decreasing-and-Rearranging/solution.cpp) |
+| 1855 | [Maximum Distance Between a Pair of Values](problems/binary-search/1855-Maximum-Distance-Between-a-Pair-of-Values) | Medium | [C++](problems/binary-search/1855-Maximum-Distance-Between-a-Pair-of-Values/solution.cpp) |
 | 1870 | [Minimum Speed to Arrive on Time](problems/binary-search/1870-Minimum-Speed-to-Arrive-on-Time) | Medium | [C++](problems/binary-search/1870-Minimum-Speed-to-Arrive-on-Time/solution.cpp) |
 | 1898 | [Maximum Number of Removable Characters](problems/binary-search/1898-Maximum-Number-of-Removable-Characters) | Medium | [C++](problems/binary-search/1898-Maximum-Number-of-Removable-Characters/solution.cpp) |
 | 1899 | [Merge Triplets to Form Target Triplet](problems/greedy-and-sorting/1899-Merge-Triplets-to-Form-Target-Triplet) | Medium | [C++](problems/greedy-and-sorting/1899-Merge-Triplets-to-Form-Target-Triplet/solution.cpp) |
+| 1905 | [Count Sub Islands](problems/graphs/1905-Count-Sub-Islands) | Medium | [C++](problems/graphs/1905-Count-Sub-Islands/solution.cpp) |
 | 1912 | [Design Movie Rental System](problems/design/1912-Design-Movie-Rental-System) | Hard | [C++](problems/design/1912-Design-Movie-Rental-System/solution.cpp) |
+| 1921 | [Eliminate Maximum Number of Monsters](problems/greedy-and-sorting/1921-Eliminate-Maximum-Number-of-Monsters) | Medium | [C++](problems/greedy-and-sorting/1921-Eliminate-Maximum-Number-of-Monsters/solution.cpp) |
 | 1922 | [Count Good Numbers](problems/math-and-bits/1922-Count-Good-Numbers) | Medium | [C++](problems/math-and-bits/1922-Count-Good-Numbers/solution.cpp) |
+| 1926 | [Nearest Exit from Entrance in Maze](problems/graphs/1926-Nearest-Exit-from-Entrance-in-Maze) | Medium | [C++](problems/graphs/1926-Nearest-Exit-from-Entrance-in-Maze/solution.cpp) |
 | 1935 | [Maximum Number of Words You Can Type](problems/arrays-and-strings/1935-Maximum-Number-of-Words-You-Can-Type) | Easy | [C++ (2)](problems/arrays-and-strings/1935-Maximum-Number-of-Words-You-Can-Type), [Notes](problems/arrays-and-strings/1935-Maximum-Number-of-Words-You-Can-Type/readme.md) |
 | 1937 | [Maximum Number of Points with Cost](problems/dp-and-backtracking/1937-Maximum-Number-of-Points-with-Cost) | Medium | [C++](problems/dp-and-backtracking/1937-Maximum-Number-of-Points-with-Cost/solution.cpp) |
 | 1944 | [Number of Visible People in a Queue](problems/stacks-and-queues/1944-Number-of-Visible-People-in-a-Queue) | Medium | [C++](problems/stacks-and-queues/1944-Number-of-Visible-People-in-a-Queue/solution.cpp) |
 | 1962 | [Remove Stones to Minimize the Total](problems/stacks-and-queues/1962-Remove-Stones-to-Minimize-the-Total) | Medium | [C++](problems/stacks-and-queues/1962-Remove-Stones-to-Minimize-the-Total/solution.cpp) |
 | 1963 | [Minimum Number of Swaps to Make the String Balanced](problems/greedy-and-sorting/1963-Minimum-Number-of-Swaps-to-Make-the-String-Balanced) | Medium | [C++](problems/greedy-and-sorting/1963-Minimum-Number-of-Swaps-to-Make-the-String-Balanced/solution.cpp) |
 | 1971 | [Find if Path Exists in Graph](problems/graphs/1971-Find-if-Path-Exists-in-Graph) | Easy | [C++](problems/graphs/1971-Find-if-Path-Exists-in-Graph/solution.cpp) |
+| 1976 | [Number of Ways to Arrive at Destination](problems/graphs/1976-Number-of-Ways-to-Arrive-at-Destination) | Medium | [C++](problems/graphs/1976-Number-of-Ways-to-Arrive-at-Destination/solution.cpp) |
+| 1986 | [Minimum Number of Work Sessions to Finish the Tasks](problems/dp-and-backtracking/1986-Minimum-Number-of-Work-Sessions-to-Finish-the-Tasks) | Medium | [C++](problems/dp-and-backtracking/1986-Minimum-Number-of-Work-Sessions-to-Finish-the-Tasks/solution.cpp) |
+| 2001 | [Number of Pairs of Interchangeable Rectangles](problems/math-and-bits/2001-Number-of-Pairs-of-Interchangeable-Rectangles) | Medium | [C++](problems/math-and-bits/2001-Number-of-Pairs-of-Interchangeable-Rectangles/solution.cpp) |
+| 2007 | [Find Original Array From Doubled Array](problems/greedy-and-sorting/2007-Find-Original-Array-From-Doubled-Array) | Medium | [C++](problems/greedy-and-sorting/2007-Find-Original-Array-From-Doubled-Array/solution.cpp) |
+| 2024 | [Maximize the Confusion of an Exam](problems/two-pointers-and-sliding-window/2024-Maximize-the-Confusion-of-an-Exam) | Medium | [C++](problems/two-pointers-and-sliding-window/2024-Maximize-the-Confusion-of-an-Exam/solution.cpp) |
 | 2034 | [Stock Price Fluctuation](problems/design/2034-Stock-Price-Fluctuation) | Medium | [C++](problems/design/2034-Stock-Price-Fluctuation/solution.cpp) |
+| 2046 | [Sort Linked List Already Sorted Using Absolute Values](problems/linked-lists/2046-Sort-Linked-List-Already-Sorted-Using-Absolute-Values) | Medium | [C++](problems/linked-lists/2046-Sort-Linked-List-Already-Sorted-Using-Absolute-Values/solution.cpp) |
+| 2050 | [Parallel Courses III](problems/graphs/2050-Parallel-Courses-III) | Hard | [C++](problems/graphs/2050-Parallel-Courses-III/solution.cpp) |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](problems/linked-lists/2058-Find-the-Minimum-and-Maximum-Number-of-Nodes-Between-Critical-Points) | Medium | [C++](problems/linked-lists/2058-Find-the-Minimum-and-Maximum-Number-of-Nodes-Between-Critical-Points/solution.cpp) |
 | 2064 | [Minimized Maximum of Products Distributed to Any Store](problems/binary-search/2064-Minimized-Maximum-of-Products-Distributed-to-Any-Store) | Medium | [C++](problems/binary-search/2064-Minimized-Maximum-of-Products-Distributed-to-Any-Store/solution.cpp) |
 | 2070 | [Most Beautiful Item for Each Query](problems/binary-search/2070-Most-Beautiful-Item-for-Each-Query) | Medium | [C++](problems/binary-search/2070-Most-Beautiful-Item-for-Each-Query/solution.cpp) |
 | 2074 | [Reverse Nodes in Even Length Groups](problems/linked-lists/2074-Reverse-Nodes-in-Even-Length-Groups) | Medium | [C++](problems/linked-lists/2074-Reverse-Nodes-in-Even-Length-Groups/solution.cpp) |
+| 2089 | [Find Target Indices After Sorting Array](problems/binary-search/2089-Find-Target-Indices-After-Sorting-Array) | Easy | [C++](problems/binary-search/2089-Find-Target-Indices-After-Sorting-Array/solution.cpp) |
+| 2090 | [K Radius Subarray Averages](problems/two-pointers-and-sliding-window/2090-K-Radius-Subarray-Averages) | Medium | [C++](problems/two-pointers-and-sliding-window/2090-K-Radius-Subarray-Averages/solution.cpp) |
 | 2095 | [Delete the Middle Node of a Linked List](problems/linked-lists/2095-Delete-the-Middle-Node-of-a-Linked-List) | Medium | [C++](problems/linked-lists/2095-Delete-the-Middle-Node-of-a-Linked-List/solution.cpp) |
+| 2101 | [Detonate the Maximum Bombs](problems/graphs/2101-Detonate-the-Maximum-Bombs) | Medium | [C++](problems/graphs/2101-Detonate-the-Maximum-Bombs/solution.cpp) |
+| 2104 | [Sum of Subarray Ranges](problems/stacks-and-queues/2104-Sum-of-Subarray-Ranges) | Medium | [C++](problems/stacks-and-queues/2104-Sum-of-Subarray-Ranges/solution.cpp) |
 | 2130 | [Maximum Twin Sum of a Linked List](problems/linked-lists/2130-Maximum-Twin-Sum-of-a-Linked-List) | Medium | [C++](problems/linked-lists/2130-Maximum-Twin-Sum-of-a-Linked-List/solution.cpp) |
 | 2136 | [Earliest Possible Day of Full Bloom](problems/greedy-and-sorting/2136-Earliest-Possible-Day-of-Full-Bloom) | Hard | [C++](problems/greedy-and-sorting/2136-Earliest-Possible-Day-of-Full-Bloom/solution.cpp) |
+| 2140 | [Solving Questions With Brainpower](problems/dp-and-backtracking/2140-Solving-Questions-With-Brainpower) | Medium | [C++](problems/dp-and-backtracking/2140-Solving-Questions-With-Brainpower/solution.cpp) |
 | 2181 | [Merge Nodes in Between Zeros](problems/linked-lists/2181-Merge-Nodes-in-Between-Zeros) | Medium | [C++](problems/linked-lists/2181-Merge-Nodes-in-Between-Zeros/solution.cpp) |
 | 2187 | [Minimum Time to Complete Trips](problems/binary-search/2187-Minimum-Time-to-Complete-Trips) | Medium | [C++](problems/binary-search/2187-Minimum-Time-to-Complete-Trips/solution.cpp) |
+| 2192 | [All Ancestors of a Node in a Directed Acyclic Graph](problems/graphs/2192-All-Ancestors-of-a-Node-in-a-Directed-Acyclic-Graph) | Medium | [C++](problems/graphs/2192-All-Ancestors-of-a-Node-in-a-Directed-Acyclic-Graph/solution.cpp) |
 | 2197 | [Replace Non Coprime Numbers in Array](problems/math-and-bits/2197-Replace-Non-Coprime-Numbers-in-Array) | Hard | [C++ (2)](problems/math-and-bits/2197-Replace-Non-Coprime-Numbers-in-Array) |
+| 2211 | [Count Collisions on a Road](problems/stacks-and-queues/2211-Count-Collisions-on-a-Road) | Medium | [C++](problems/stacks-and-queues/2211-Count-Collisions-on-a-Road/solution.cpp) |
 | 2215 | [Find the Difference of Two Arrays](problems/arrays-and-strings/2215-Find-the-Difference-of-Two-Arrays) | Easy | [C++](problems/arrays-and-strings/2215-Find-the-Difference-of-Two-Arrays/solution.cpp) |
 | 2226 | [Maximum Candies Allocated to K Children](problems/binary-search/2226-Maximum-Candies-Allocated-to-K-Children) | Medium | [C++](problems/binary-search/2226-Maximum-Candies-Allocated-to-K-Children/solution.cpp) |
 | 2264 | [Largest 3 Same Digit Number in String](problems/arrays-and-strings/2264-Largest-3-Same-Digit-Number-in-String) | Easy | [C++](problems/arrays-and-strings/2264-Largest-3-Same-Digit-Number-in-String/solution.cpp) |
+| 2279 | [Maximum Bags With Full Capacity of Rocks](problems/greedy-and-sorting/2279-Maximum-Bags-With-Full-Capacity-of-Rocks) | Medium | [C++](problems/greedy-and-sorting/2279-Maximum-Bags-With-Full-Capacity-of-Rocks/solution.cpp) |
 | 2281 | [Sum of Total Strength of Wizards](problems/stacks-and-queues/2281-Sum-of-Total-Strength-of-Wizards) | Hard | [C++](problems/stacks-and-queues/2281-Sum-of-Total-Strength-of-Wizards/solution.cpp) |
 | 2300 | [Successful Pairs of Spells and Potions](problems/binary-search/2300-Successful-Pairs-of-Spells-and-Potions) | Medium | [C++](problems/binary-search/2300-Successful-Pairs-of-Spells-and-Potions/solution.cpp) |
 | 2326 | [Spiral Matrix IV](problems/linked-lists/2326-Spiral-Matrix-IV) | Medium | [C++](problems/linked-lists/2326-Spiral-Matrix-IV/solution.cpp) |
 | 2349 | [Design a Number Container System](problems/design/2349-Design-a-Number-Container-System) | Medium | [C++](problems/design/2349-Design-a-Number-Container-System/solution.cpp) |
 | 2352 | [Equal Row and Column Pairs](problems/arrays-and-strings/2352-Equal-Row-and-Column-Pairs) | Medium | [C++](problems/arrays-and-strings/2352-Equal-Row-and-Column-Pairs/solution.cpp) |
 | 2353 | [Design a Food Rating System](problems/design/2353-Design-a-Food-Rating-System) | Medium | [C++](problems/design/2353-Design-a-Food-Rating-System/sol.cpp) |
+| 2369 | [Check if There is a Valid Partition For The Array](problems/dp-and-backtracking/2369-Check-if-There-is-a-Valid-Partition-For-The-Array) | Medium | [C++](problems/dp-and-backtracking/2369-Check-if-There-is-a-Valid-Partition-For-The-Array/solution.cpp) |
+| 2389 | [Longest Subsequence With Limited Sum](problems/binary-search/2389-Longest-Subsequence-With-Limited-Sum) | Easy | [C++](problems/binary-search/2389-Longest-Subsequence-With-Limited-Sum/solution.cpp) |
 | 2390 | [Removing Stars From a String](problems/stacks-and-queues/2390-Removing-Stars-From-a-String) | Medium | [C++](problems/stacks-and-queues/2390-Removing-Stars-From-a-String/solution.cpp) |
+| 2433 | [Find The Original Array of Prefix Xor](problems/math-and-bits/2433-Find-The-Original-Array-of-Prefix-Xor) | Medium | [C++](problems/math-and-bits/2433-Find-The-Original-Array-of-Prefix-Xor/solution.cpp) |
+| 2434 | [Using a Robot to Print the Lexicographically Smallest String](problems/stacks-and-queues/2434-Using-a-Robot-to-Print-the-Lexicographically-Smallest-String) | Medium | [C++](problems/stacks-and-queues/2434-Using-a-Robot-to-Print-the-Lexicographically-Smallest-String/solution.cpp) |
 | 2439 | [Minimize Maximum of Array](problems/binary-search/2439-Minimize-Maximum-of-Array) | Medium | [C++](problems/binary-search/2439-Minimize-Maximum-of-Array/solution.cpp) |
+| 2461 | [Maximum Sum of Distinct Subarrays With Length K](problems/two-pointers-and-sliding-window/2461-Maximum-Sum-of-Distinct-Subarrays-With-Length-K) | Medium | [C++](problems/two-pointers-and-sliding-window/2461-Maximum-Sum-of-Distinct-Subarrays-With-Length-K/solution.cpp) |
 | 2487 | [Remove Nodes From Linked List](problems/linked-lists/2487-Remove-Nodes-From-Linked-List) | Medium | [C++](problems/linked-lists/2487-Remove-Nodes-From-Linked-List/solution.cpp) |
 | 2517 | [Maximum Tastiness of Candy Basket](problems/binary-search/2517-Maximum-Tastiness-of-Candy-Basket) | Medium | [C++](problems/binary-search/2517-Maximum-Tastiness-of-Candy-Basket/solution.cpp) |
+| 2529 | [Maximum Count of Positive Integer and Negative Integer](problems/binary-search/2529-Maximum-Count-of-Positive-Integer-and-Negative-Integer) | Easy | [C++](problems/binary-search/2529-Maximum-Count-of-Positive-Integer-and-Negative-Integer/solution.cpp) |
 | 2560 | [House Robber IV](problems/binary-search/2560-House-Robber-IV) | Medium | [C++](problems/binary-search/2560-House-Robber-IV/solution.cpp) |
 | 2594 | [Minimum Time to Repair Cars](problems/binary-search/2594-Minimum-Time-to-Repair-Cars) | Medium | [C++](problems/binary-search/2594-Minimum-Time-to-Repair-Cars/solution.cpp) |
+| 2696 | [Minimum String Length After Removing Substrings](problems/stacks-and-queues/2696-Minimum-String-Length-After-Removing-Substrings) | Easy | [C++](problems/stacks-and-queues/2696-Minimum-String-Length-After-Removing-Substrings/solution.cpp) |
 | 2749 | [Minimum Operations to Make the Integer Zero](problems/math-and-bits/2749-Minimum-Operations-to-Make-the-Integer-Zero) | Medium | [C++](problems/math-and-bits/2749-Minimum-Operations-to-Make-the-Integer-Zero/solution.cpp) |
 | 2750 | [Ways to Split Array Into Good Subarrays](problems/math-and-bits/2750-Ways-to-Split-Array-Into-Good-Subarrays) | Medium | [C++](problems/math-and-bits/2750-Ways-to-Split-Array-Into-Good-Subarrays/solution.cpp) |
+| 2751 | [Robot Collisions](problems/stacks-and-queues/2751-Robot-Collisions) | Hard | [C++](problems/stacks-and-queues/2751-Robot-Collisions/solution.cpp) |
 | 2785 | [Sort Vowels in a String](problems/arrays-and-strings/2785-Sort-Vowels-in-a-String) | Medium | [C++](problems/arrays-and-strings/2785-Sort-Vowels-in-a-String/solution.cpp), [Notes](problems/arrays-and-strings/2785-Sort-Vowels-in-a-String/readme.md) |
 | 2807 | [Insert Greatest Common Divisors in Linked List](problems/linked-lists/2807-Insert-Greatest-Common-Divisors-in-Linked-List) | Medium | [C++](problems/linked-lists/2807-Insert-Greatest-Common-Divisors-in-Linked-List/solution.cpp) |
 | 2816 | [Double a Number Represented as a Linked List](problems/linked-lists/2816-Double-a-Number-Represented-as-a-Linked-List) | Medium | [C++](problems/linked-lists/2816-Double-a-Number-Represented-as-a-Linked-List/solution.cpp) |
@@ -1841,6 +2139,8 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 | 3005 | [Count Elements With Maximum Frequency](problems/arrays-and-strings/3005-Count-Elements-With-Maximum-Frequency) | Easy | [C++](problems/arrays-and-strings/3005-Count-Elements-With-Maximum-Frequency/solution.cpp) |
 | 3025 | [Find the Number of Ways to Place People I](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I) | Medium | [C++](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I/solution.cpp), [Python](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I/solution.py), [Java](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I/solution.java), [JS](problems/greedy-and-sorting/3025-Find-the-Number-of-Ways-to-Place-People-I/solution.js) |
 | 3027 | [Find the Number of Ways to Place People II](problems/greedy-and-sorting/3027-Find-the-Number-of-Ways-to-Place-People-II) | Hard | [C++](problems/greedy-and-sorting/3027-Find-the-Number-of-Ways-to-Place-People-II/solution.cpp) |
+| 3062 | [Winner of the Linked List Game](problems/linked-lists/3062-Winner-of-the-Linked-List-Game) | Easy | [C++](problems/linked-lists/3062-Winner-of-the-Linked-List-Game/solution.cpp) |
+| 3063 | [Linked List Frequency](problems/linked-lists/3063-Linked-List-Frequency) | Easy | [C++](problems/linked-lists/3063-Linked-List-Frequency/solution.cpp) |
 | 3217 | [Delete Nodes From Linked List Present in Array](problems/linked-lists/3217-Delete-Nodes-From-Linked-List-Present-in-Array) | Medium | [C++](problems/linked-lists/3217-Delete-Nodes-From-Linked-List-Present-in-Array/solution.cpp) |
 | 3272 | [Find the Count of Good Integers](problems/math-and-bits/3272-Find-the-Count-of-Good-Integers) | Hard | [C++](problems/math-and-bits/3272-Find-the-Count-of-Good-Integers/solution.cpp) |
 | 3375 | [Minimum Operations to Make Array Values Equal to K](problems/arrays-and-strings/3375-Minimum-Operations-to-Make-Array-Values-Equal-to-K) | Easy | [C++](problems/arrays-and-strings/3375-Minimum-Operations-to-Make-Array-Values-Equal-to-K/solution.cpp) |
@@ -1856,7 +2156,7 @@ A clean, topic-organized collection of **855 LeetCode solutions**, ready-to-use 
 
 ```text
 .
-├── problems/      # 855 LeetCode problems grouped by topic
+├── problems/      # 1005 LeetCode problems grouped by topic
 ├── templates/     # Copy-paste C++ templates & data structures
 ├── cheatsheets/   # Pattern guides, STL hacks, bit manipulation
 ├── extras/        # Standalone C++ practice snippets

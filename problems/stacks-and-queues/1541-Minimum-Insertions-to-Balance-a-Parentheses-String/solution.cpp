@@ -1,0 +1,21 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+class Solution {
+public:
+    int minInsertions(string s) {
+        int ans = 0, needRight = 0;
+        for (char c : s) {
+            if (c == '(') {
+                if (needRight & 1) { ++ans; --needRight; }
+                needRight += 2;
+            } else {
+                if (--needRight < 0) {
+                    ++ans;
+                    needRight += 2;
+                }
+            }
+        }
+        return ans + needRight;
+    }
+};
